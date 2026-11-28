@@ -1,5 +1,5 @@
 ﻿﻿import type { Metadata } from "next";
-import { Fraunces, IBM_Plex_Mono, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import Script from "next/script";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import Header from "@/components/Header";
@@ -19,25 +19,12 @@ import { DEFAULT_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 import { WebVitals } from "./components/WebVitals";
 import "./globals.css";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-fraunces",
-  display: "swap",
-  weight: ["300", "400", "500", "600"],
-});
-
-const ibmPlexMono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  variable: "--font-ibm-plex-mono",
-  display: "swap",
-  weight: ["400", "500"],
-});
+const inter = localFont({ src: "./fonts/Inter.ttf", weight: "100 900", variable: "--font-inter", display: "swap" });
+const fraunces = localFont({ src: "./fonts/Fraunces.ttf", weight: "300 600", variable: "--font-fraunces", display: "swap" });
+const ibmPlexMono = localFont({ src: [
+  { path: "./fonts/IBMPlexMono-Regular.ttf", weight: "400", style: "normal" },
+  { path: "./fonts/IBMPlexMono-Medium.ttf", weight: "500", style: "normal" },
+], variable: "--font-ibm-plex-mono", display: "swap" });
 
 export const metadata: Metadata = {
   ...defaultSiteMetadata,
