@@ -190,3 +190,8 @@ export async function processWhatsAppWebhook(
   for (const status of statuses) await store.updateMessageStatus(status.messageId, status.status, status.error);
   return { messages: messages.length, statuses: statuses.length };
 }
+
+// Agent-ops owns Web Growth inbound replies unless explicitly opted back in.
+export function legacyWhatsAppRepliesEnabled(workspaceSlug: string, flag?: string): boolean {
+  return workspaceSlug !== "web-growth" || flag?.trim().toLowerCase() === "true";
+}

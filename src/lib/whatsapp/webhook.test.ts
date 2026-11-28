@@ -190,3 +190,16 @@ test("bridge hook runs only after successful nonduplicate persistence", async ()
   await processWhatsAppWebhook(payload, store, undefined, options);
   assert.deepEqual(order, ["persist", "forward", "persist"]);
 });
+
+
+test("Web Growth legacy replies are opt-in and disabled by default", async () => {
+  const { legacyWhatsAppRepliesEnabled } = await import("./webhook");
+  assert.equal(legacyWhatsAppRepliesEnabled("web-growth"), false);
+  assert.equal(legacyWhatsAppRepliesEnabled("web-growth", "false"), false);
+  assert.equal(legacyWhatsAppRepliesEnabled("web-growth", "true"), true);
+  assert.equal(legacyWhatsAppRepliesEnabled("another-workspace", "false"), true);
+  const order: string[] = [];
+  const payload = { object: "whatsapp_business_account", entry: [{ changes: [{ value: { messages: [{ id: "wamid.service", from: "2348000000000", timestamp: "1800000000", type: "text", text: { body: "What services do you offer?" } }], statuses: [{ id: "wamid.out", status: "delivered", timestamp: "1800000001" }] } }] }] };
+  await processWhatsAppWebhook(payload, { async recordInbound() { order.push("persist"); return { duplicate: false }; }, async updateMessageStatus() { order.push("status"); } }, async () => { throw new Error("Unexpected local reply"); }, { onInboundPersisted() { order.push("forward"); }, async shouldUseSafeReply() { return legacyWhatsAppRepliesEnabled("web-growth", "false"); } });
+  assert.deepEqual(order, ["persist", "forward", "status"]);
+});

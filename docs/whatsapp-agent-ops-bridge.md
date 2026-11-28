@@ -8,3 +8,6 @@ Acceptance pending: run npm run test:whatsapp and typecheck; verify missing/wron
 
 
 2026-11-28: Production promotion failed in next/font/google (null reading '1'); all 230 WhatsApp tests passed. Vendored original font families from google/fonts with OFL licenses and switched root layout to next/font/local. Full build and live bridge acceptance pending. No production promotion authorized by this fix.
+
+
+2026-11-28: WA_LEGACY_AUTO_REPLY defaults to false for web-growth; only explicit true restores webhook-local fallback, AI, message/missed-call automation and flow completion automation. Other workspaces unchanged. Inbound persistence, forwarding, campaign opt-out bookkeeping, flow CRM mapping, receipts and notifications remain active. Existing queued jobs, scheduled campaigns and non-webhook triggers are not cancelled by this flag. Preview verification pending; production release requires approval.

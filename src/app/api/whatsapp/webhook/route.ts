@@ -5,7 +5,7 @@ import { loadWhatsAppSettings } from "@/lib/whatsapp/settingsStore";
 import { loadWhatsAppQuickSettings } from "@/lib/whatsapp/quickSettings";
 import { extractWhatsAppCallEvents, storeWhatsAppCallEvents } from "@/lib/whatsapp/callHistory";
 import { ensureWhatsAppConversationOpenedByInbound } from "@/lib/whatsapp/conversationLifecycle";
-import { isValidMetaSignature, parseWhatsAppWebhook, processWhatsAppWebhook, verifyWebhook, type NormalizedIncomingMessage } from "@/lib/whatsapp/webhook";
+import { isValidMetaSignature, parseWhatsAppWebhook, processWhatsAppWebhook, verifyWebhook, legacyWhatsAppRepliesEnabled, type NormalizedIncomingMessage } from "@/lib/whatsapp/webhook";
 import { sendWhatsAppText } from "@/lib/whatsapp/send";
 import { dispatchWhatsAppAutomationEvent, resumeWhatsAppAutomationQuestion } from "@/lib/whatsapp/automationRuntime";
 import { recordWhatsAppCampaignInbound, updateWhatsAppCampaignDeliveryStatus } from "@/lib/whatsapp/campaignRuntime";
@@ -60,6 +60,7 @@ export async function POST(request: Request) {
     if (workspace.status !== "ACTIVE") { console.warn("WhatsApp webhook ignored for suspended workspace", workspace.id); return NextResponse.json({ received: true, ignored: true }); }
 
     return await runWithWhatsAppWorkspace(workspace.id, async () => {
+      const legacyReplies = legacyWhatsAppRepliesEnabled(workspace.slug, process.env.WA_LEGACY_AUTO_REPLY);
       const parsed = parseWhatsAppWebhook(payload); const callEvents = extractWhatsAppCallEvents(payload); const [{ settings }, quickSettings] = await Promise.all([loadWhatsAppSettings({ workspaceId: workspace.id }), loadWhatsAppQuickSettings({ workspaceId: workspace.id })]);
       const result = await processWhatsAppWebhook(payload, createSupabaseWhatsAppStore({ url: supabaseUrl, serviceRoleKey, workspaceId: workspace.id, leadKeywords: settings.leadKeywords }), sendWhatsAppText, {
         leadKeywords: settings.leadKeywords,
@@ -78,7 +79,7 @@ export async function POST(request: Request) {
           });
         },
         shouldUseSafeReply: async (message) => {
-          const campaign = await recordWhatsAppCampaignInbound({ waId: message.waId, messageId: message.messageId, timestamp: message.timestamp, text: message.text }); if (campaign.optedOut) return false;
+          const campaign = await recordWhatsAppCampaignInbound({ waId: message.waId, messageId: message.messageId, timestamp: message.timestamp, text: message.text }); if (campaign.optedOut || !legacyReplies) return false;
           const automation = await dispatchMessageAutomations(message);
           try { await processWhatsAppAIAutomationTags({ waId: message.waId }); } catch (error) { console.error("WhatsApp AI automation bridge failed", error); }
           if (automation.started > 0) return false;
@@ -86,10 +87,10 @@ export async function POST(request: Request) {
           return true;
         },
       });
-      try { const flows = await processWhatsAppStaticFlowWebhook(payload); if (flows.completed) console.info("WhatsApp Flow completions processed", { workspaceId: workspace.id, ...flows }); } catch (error) { console.error("WhatsApp Flow completion processing failed", error); }
+      try { const flows = await processWhatsAppStaticFlowWebhook(payload, { dispatchAutomations: legacyReplies }); if (flows.completed) console.info("WhatsApp Flow completions processed", { workspaceId: workspace.id, ...flows }); } catch (error) { console.error("WhatsApp Flow completion processing failed", error); }
       await Promise.all(parsed.statuses.map(async (status) => { try { await updateWhatsAppCampaignDeliveryStatus(status.messageId, status.status, status.error); } catch (error) { console.error("WhatsApp campaign delivery tracking failed", error); } }));
       try { await storeWhatsAppCallEvents(payload, { workspaceId: workspace.id }); } catch (error) { console.error("WhatsApp call history processing failed", error); }
-      await dispatchMissedCallAutomations(callEvents);
+      if (legacyReplies) await dispatchMissedCallAutomations(callEvents);
       const incomingRinging = callEvents.filter((event) => event.direction === "inbound" && event.status === "ringing");
       if (incomingRinging.length) await Promise.all(incomingRinging.map(async (event) => { try { const id = `call:${String(event.call_id)}:ringing`; const claimed = await claimWhatsAppPushDelivery(id); if (!claimed) return; const name = typeof event.customer_name === "string" && event.customer_name.trim() ? event.customer_name.trim() : typeof event.customer_wa_id === "string" && event.customer_wa_id.trim() ? event.customer_wa_id.trim() : "WhatsApp caller"; await sendWhatsAppPushNotification({ id, title: `Incoming WhatsApp call · ${name}`, body: "Tap to open this workspace and answer or reject the call.", url: `/admin/whatsapp/calls/?call=${encodeURIComponent(String(event.call_id))}` }); } catch (error) { console.error("WhatsApp incoming-call push failed", error); } }));
       if (quickSettings.newMessageAlertsEnabled && parsed.messages.length) await Promise.all(parsed.messages.map(async (message) => { try { const claimed = await claimWhatsAppPushDelivery(message.messageId); if (!claimed) return; await sendWhatsAppPushNotification({ id: message.messageId, title: `New WhatsApp message from ${message.displayName || message.waId}`, body: pushBody(message), url: "/admin/whatsapp/conversations/" }); } catch (error) { console.error("WhatsApp background push failed", error); } }));
