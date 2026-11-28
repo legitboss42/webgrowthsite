@@ -90,7 +90,7 @@ export async function startWhatsAppFlowSubmission(input: { flowId: string; flowT
   return { ok: true as const, submissionId, flowToken, flow };
 }
 
-export async function completeWhatsAppFlowSubmission(input: { flowToken?: string; metaFlowId?: string; flowId?: string; waId?: string; messageId?: string; response: Record<string, unknown>; source?: string }) {
+export async function completeWhatsAppFlowSubmission(input: { flowToken?: string; metaFlowId?: string; flowId?: string; waId?: string; messageId?: string; response: Record<string, unknown>; source?: string; dispatchAutomations?: boolean }) {
   let existing: Record<string, unknown> | undefined;
   if (input.flowToken) {
     const rows = await readWhatsAppRows<Record<string, unknown>>(`whatsapp_flow_submissions?flow_token=eq.${encodeURIComponent(input.flowToken)}&select=*&order=created_at.desc&limit=1`);
@@ -114,14 +114,14 @@ export async function completeWhatsAppFlowSubmission(input: { flowToken?: string
     : await mutateWhatsAppRest({ method: "POST", pathAndQuery: "whatsapp_flow_submissions", body: { id: submissionId, ...row, started_at: now } });
   if (!stored.ok) return { ok: false as const, error: stored.message };
   await audit("COMPLETED", { flow, contactId, conversationId, submissionId, metadata: { fields: Object.keys(input.response), mapped: mapped.mapped, source: input.source || "FLOW_COMPLETION" } });
-  await dispatchWhatsAppAutomationEvent({
+  if (input.dispatchAutomations !== false) await dispatchWhatsAppAutomationEvent({
     type: "WHATSAPP_FLOW_COMPLETED", eventKey: `flow-completed:${submissionId}`, contactId, conversationId, waId: input.waId,
     payload: { flow: { id: flow.id, metaId: flow.metaFlowId || null, name: flow.name, fields: input.response }, submissionId, mappedFields: mapped.mapped, source: input.source || "FLOW_COMPLETION" },
   });
   return { ok: true as const, flow, submissionId, mappedFields: mapped.mapped };
 }
 
-export async function processWhatsAppStaticFlowWebhook(payload: unknown) {
+export async function processWhatsAppStaticFlowWebhook(payload: unknown, options: { dispatchAutomations?: boolean } = {}) {
   const root = object(payload); if (root.object !== "whatsapp_business_account" || !Array.isArray(root.entry)) return { completed: 0 };
   let completed = 0;
   for (const entry of root.entry) {
@@ -134,7 +134,7 @@ export async function processWhatsAppStaticFlowWebhook(payload: unknown) {
         const reply = object(interactive.nfm_reply); const rawJson = text(reply.response_json); if (!rawJson) continue;
         let response: Record<string, unknown>; try { response = object(JSON.parse(rawJson)); } catch { continue; }
         const flowToken = text(response.flow_token) || text(reply.flow_token); delete response.flow_token;
-        const result = await completeWhatsAppFlowSubmission({ flowToken, waId: text(message.from), messageId: text(message.id), response, source: "NFM_REPLY" });
+        const result = await completeWhatsAppFlowSubmission({ flowToken, waId: text(message.from), messageId: text(message.id), response, source: "NFM_REPLY", dispatchAutomations: options.dispatchAutomations });
         if (result.ok) completed += 1;
       }
     }
