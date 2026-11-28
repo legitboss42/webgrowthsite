@@ -5,6 +5,7 @@ import type { WhatsAppLeadKeywordRules } from "./settings";
 
 export type NormalizedIncomingMessage = {
   messageId: string;
+  bridgePayload?: { event_id: string; brand: "webgrowth"; wa_id: string; from_phone: string; contact_name: string; message_type: string; text: string; timestamp: string; context_wa_id: string };
   waId: string;
   displayName?: string;
   text?: string;
@@ -97,6 +98,15 @@ export function parseWhatsAppWebhook(payload: unknown): { messages: NormalizedIn
             : interactive?.title;
         messages.push({
           messageId: item.id,
+          bridgePayload: {
+            event_id: item.id, brand: "webgrowth", wa_id: item.from,
+            from_phone: "+" + item.from.replace(/^\+/, ""),
+            contact_name: names.get(item.from) || "",
+            message_type: item.type || "text",
+            text: String(text?.body || asRecord(item.button)?.text || asRecord(asRecord(item.interactive)?.button_reply)?.title || ""),
+            timestamp: item.timestamp || new Date().toISOString(),
+            context_wa_id: String(asRecord(item.context)?.id || ""),
+          },
           waId: item.from,
           displayName: names.get(item.from),
           text: body,
@@ -159,6 +169,7 @@ export async function processWhatsAppWebhook(
   send?: WhatsAppTextSender,
   options: {
     leadKeywords?: WhatsAppLeadKeywordRules;
+    onInboundPersisted?: (message: NormalizedIncomingMessage) => void;
     shouldUseSafeReply?: (message: NormalizedIncomingMessage) => Promise<boolean>;
   } = {},
 ) {
@@ -166,6 +177,7 @@ export async function processWhatsAppWebhook(
   for (const message of messages) {
     const result = await store.recordInbound(message);
     if (result.duplicate) continue;
+    options.onInboundPersisted?.(message);
     const useSafeReply = options.shouldUseSafeReply ? await options.shouldUseSafeReply(message) : true;
     if (!useSafeReply || !send || message.type !== "text") continue;
     const reply = getSafeReply(message.text, options.leadKeywords);

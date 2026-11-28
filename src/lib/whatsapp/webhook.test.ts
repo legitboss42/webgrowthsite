@@ -53,6 +53,7 @@ test("normalizes an inbound WhatsApp voice note with its media id", () => {
 
   assert.deepEqual(parsed.messages[0], {
     messageId: "wamid.voice",
+    bridgePayload: { event_id: "wamid.voice", brand: "webgrowth", wa_id: "2348000000000", from_phone: "+2348000000000", contact_name: "Ada", message_type: "audio", text: "", timestamp: "1800000000", context_wa_id: "" },
     waId: "2348000000000",
     displayName: "Ada",
     text: undefined,
@@ -174,4 +175,18 @@ test("a message matching an operator spam keyword is stored but never auto-repli
   await processWhatsAppWebhook(payload, store, send, { leadKeywords: { hot: [], warm: [], spam: ["loan"] } });
   assert.equal(replies.length, 1, "the spam keyword must suppress the auto-reply");
   assert.deepEqual(stored, ["wamid.spam", "wamid.spam"], "the message is still recorded either way");
+});
+
+test("bridge hook runs only after successful nonduplicate persistence", async () => {
+  const order: string[] = [];
+  const payload = { object: "whatsapp_business_account", entry: [{ changes: [{ value: { messages: [{ id: "wamid.bridge", from: "2348000000000", timestamp: "1800000000", type: "button", button: { text: "Yes" }, context: { id: "wamid.original" } }] } }] }] };
+  const store = { async recordInbound() { order.push("persist"); return { duplicate: order.length > 2 }; }, async updateMessageStatus() {} };
+  const options = { onInboundPersisted(message: ReturnType<typeof parseWhatsAppWebhook>["messages"][number]) {
+    order.push("forward");
+    assert.equal(message.bridgePayload?.text, "Yes");
+    assert.equal(message.bridgePayload?.context_wa_id, "wamid.original");
+  } };
+  await processWhatsAppWebhook(payload, store, undefined, options);
+  await processWhatsAppWebhook(payload, store, undefined, options);
+  assert.deepEqual(order, ["persist", "forward", "persist"]);
 });

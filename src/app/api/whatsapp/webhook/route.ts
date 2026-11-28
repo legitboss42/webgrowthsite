@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { readWhatsAppRows } from "@/app/admin/whatsapp/data";
 import { createSupabaseWhatsAppStore } from "@/lib/whatsapp/store";
 import { loadWhatsAppSettings } from "@/lib/whatsapp/settingsStore";
@@ -63,6 +63,20 @@ export async function POST(request: Request) {
       const parsed = parseWhatsAppWebhook(payload); const callEvents = extractWhatsAppCallEvents(payload); const [{ settings }, quickSettings] = await Promise.all([loadWhatsAppSettings({ workspaceId: workspace.id }), loadWhatsAppQuickSettings({ workspaceId: workspace.id })]);
       const result = await processWhatsAppWebhook(payload, createSupabaseWhatsAppStore({ url: supabaseUrl, serviceRoleKey, workspaceId: workspace.id, leadKeywords: settings.leadKeywords }), sendWhatsAppText, {
         leadKeywords: settings.leadKeywords,
+        onInboundPersisted: (message) => {
+          const token = process.env.AGENT_OPS_API_TOKEN?.trim();
+          if (workspace.slug !== "web-growth" || !token || !message.bridgePayload) return;
+          const body = JSON.stringify(message.bridgePayload);
+          after(async () => {
+            try {
+              const response = await fetch("https://command.webgrowth.info/ops-wa/inbound", {
+                method: "POST", headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
+                body, signal: AbortSignal.timeout(10000), redirect: "error",
+              });
+              if (!response.ok) console.error("Agent-ops inbound bridge rejected", { status: response.status });
+            } catch { console.error("Agent-ops inbound bridge unavailable"); }
+          });
+        },
         shouldUseSafeReply: async (message) => {
           const campaign = await recordWhatsAppCampaignInbound({ waId: message.waId, messageId: message.messageId, timestamp: message.timestamp, text: message.text }); if (campaign.optedOut) return false;
           const automation = await dispatchMessageAutomations(message);
