@@ -2,7 +2,7 @@
 title: >-
   Website Launch Checklist for Small Businesses (Avoid Expensive Mistakes on Day
   One)
-seoTitle: Website Launch Checklist for Small Businesses That Convert | Web Growth
+seoTitle: "Website Launch Checklist for Small Businesses | Web Growth"
 primaryKeyword: website launch checklist for small business
 searchIntent: Informational - plan and improve a small-business website
 coverAlt: >-

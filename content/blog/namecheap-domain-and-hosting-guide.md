@@ -1,6 +1,6 @@
 ---
 title: "Namecheap for a Small Business: Domain, DNS, Email, and Hosting Decisions"
-seoTitle: "Namecheap for Small Business: A Practical Setup Guide | Web Growth"
+seoTitle: "Namecheap for Small Business: Setup Guide | Web Growth"
 primaryKeyword: "Namecheap for small business websites"
 searchIntent: "Commercial investigation - decide which Namecheap products fit a small-business website"
 coverAlt: "Small business domain and hosting setup showing registrar, DNS, email, and web host"

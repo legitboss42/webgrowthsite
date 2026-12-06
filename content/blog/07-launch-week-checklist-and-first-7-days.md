@@ -1,6 +1,6 @@
 ---
 title: 'Launch Week Checklist and First 7 Days: SEO, QA, and Post-Launch Monitoring'
-seoTitle: Launch Week Checklist and First 7 Days for SEO QA | Web Growth
+seoTitle: "Launch Week Checklist: First 7 Days SEO QA | Web Growth"
 primaryKeyword: website launch week checklist
 searchIntent: Informational - first-hand case study and implementation lessons
 coverAlt: >-

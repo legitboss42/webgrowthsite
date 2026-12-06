@@ -1,6 +1,6 @@
 ---
 title: "Best Web Hosting for a Small Business: Choose by Workload, Not Brand"
-seoTitle: "Best Web Hosting for Small Business: Selection Guide | Web Growth"
+seoTitle: "Best Web Hosting for Small Business Websites | Web Growth"
 primaryKeyword: "best website hosting for small business"
 searchIntent: "Commercial investigation - choose hosting based on website workload and operating needs"
 coverAlt: "Hosting decision matrix for brochure, lead generation, booking, and ecommerce websites"

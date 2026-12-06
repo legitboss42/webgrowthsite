@@ -694,7 +694,7 @@ export const CORE_SERVICE_PAGES: Record<string, ServicePageInput> = {
     title: "Website Audit and Consultation",
     slug: "website-audit",
     serviceParam: "Website Audit & Consultation",
-    seoTitle: "Website Audit Service for SEO, UX, and Conversion Diagnosis | Web Growth",
+    seoTitle: "Website Audit Service: SEO, UX and Conversion | Web Growth",
     seoDescription:
       "Website audit service for businesses that need a practical diagnosis of SEO, trust, speed, mobile UX, and conversion blockers before bigger website changes.",
     metaDescription:

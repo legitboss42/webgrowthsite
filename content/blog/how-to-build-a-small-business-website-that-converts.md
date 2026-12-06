@@ -1,6 +1,6 @@
 ---
 title: "How to Build a Small Business Website That Converts"
-seoTitle: "How to Build a Small Business Website That Converts | Web Growth"
+seoTitle: "How to Build a Small Business Website That Converts"
 primaryKeyword: "small business website that converts"
 searchIntent: "Informational - improve website conversion and lead quality"
 coverAlt: "How to Build a Small Business Website That Converts - practical Web Growth guide visual"

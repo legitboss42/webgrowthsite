@@ -1,6 +1,6 @@
 ---
 title: "Email Marketing for Small Business: Build a Useful First System"
-seoTitle: "Email Marketing for Small Business: Practical Setup Guide | Web Growth"
+seoTitle: "Email Marketing for Small Business: Setup Guide | Web Growth"
 primaryKeyword: "email marketing for small business"
 searchIntent: "Informational - set up a permission-based email capture and follow-up system"
 coverAlt: "Small business email marketing workflow from signup form to follow-up and measurement"

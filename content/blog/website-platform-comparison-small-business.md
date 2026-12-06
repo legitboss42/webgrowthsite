@@ -1,6 +1,6 @@
 ---
 title: "Website Platform Comparison for Small Businesses"
-seoTitle: "Website Platform Comparison for Small Businesses | Web Growth"
+seoTitle: "Website Platform Comparison for Small Business | Web Growth"
 primaryKeyword: "website platform comparison for small business"
 searchIntent: "Commercial investigation - compare options before making a purchase decision"
 coverAlt: "Website Platform Comparison for Small Businesses practical Web Growth guide visual"

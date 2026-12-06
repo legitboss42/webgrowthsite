@@ -1,6 +1,6 @@
 ---
 title: "Small Business SEO Checklist: 12 Checks Before You Publish More Content"
-seoTitle: "Small Business SEO Checklist: 12 Practical Checks | Web Growth"
+seoTitle: "Small Business SEO Checklist: 12 Checks | Web Growth"
 primaryKeyword: "small business SEO checklist"
 searchIntent: "Informational - diagnose and prioritize small-business SEO work"
 coverAlt: "Small business owner reviewing a practical website SEO checklist"

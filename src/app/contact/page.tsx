@@ -26,7 +26,7 @@ const pageDescription =
   "Request a website review from Web Growth. Send your website link or business details and get guidance on clarity, trust, speed, mobile experience, and enquiry flow.";
 
 export const metadata = buildPageMetadata({
-  title: "Contact Web Growth | Website Review, SEO, and Redesign Enquiries",
+  title: "Contact Web Growth | Website Review and SEO Enquiries",
   description: pageDescription,
   path: "/contact/",
   keywords: [

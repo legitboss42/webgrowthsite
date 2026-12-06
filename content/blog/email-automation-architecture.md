@@ -1,7 +1,7 @@
 ---
 slug: email-automation-architecture
 title: 'The Invisible Sales Rep: How to Close Leads Without a Single Phone Call'
-seoTitle: 'Email Automation Architecture: The Invisible Sales Rep | Web Growth'
+seoTitle: "Email Automation Architecture Explained | Web Growth"
 primaryKeyword: email automation architecture
 searchIntent: Informational - design a practical automation workflow
 coverAlt: >-

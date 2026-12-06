@@ -1,6 +1,6 @@
 ---
 title: "Local SEO Basics for a Service Business in Lagos"
-seoTitle: "Local SEO Basics for a Service Business in Lagos | Web Growth"
+seoTitle: "Local SEO for Service Businesses in Lagos | Web Growth"
 primaryKeyword: "local SEO basics for Lagos service business"
 searchIntent: "Informational - improve search visibility with practical steps"
 coverAlt: "Local SEO Basics for a Service Business in Lagos - practical Web Growth guide visual"

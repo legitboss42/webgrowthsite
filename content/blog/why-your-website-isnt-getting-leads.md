@@ -1,6 +1,6 @@
 ---
 title: "Why Your Website Is Not Getting Leads, and What to Fix First"
-seoTitle: "Why Your Website Is Not Getting Leads and What to Fix | Web Growth"
+seoTitle: "Why Your Website Gets No Leads and What to Fix | Web Growth"
 primaryKeyword: "why a website is not getting leads"
 searchIntent: "Informational - improve website conversion and lead quality"
 coverAlt: "Why Your Website Is Not Getting Leads, and What to Fix First - practical Web Growth guide visual"
