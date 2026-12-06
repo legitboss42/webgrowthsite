@@ -215,10 +215,10 @@ If another managed provider meets those standards for your market, the same prot
 
 ## Related technical guides
 
-- [How To Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast)
-- [Best Website Hosting for Small Business Websites](/blog/best-web-hosting-for-small-business-websites)
-- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses)
-- [Website Tracking Setup for Small Businesses](/blog/website-tracking-setup-for-small-businesses)
+- [How To Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast/)
+- [Best Website Hosting for Small Business Websites](/blog/best-web-hosting-for-small-business-websites/)
+- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses/)
+- [Website Tracking Setup for Small Businesses](/blog/website-tracking-setup-for-small-businesses/)
 
 Ready to test a managed cloud setup?
 [Get $25 free Cloudways credit](https://www.cloudways.com/en/?id=2076084)

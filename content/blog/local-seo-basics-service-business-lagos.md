@@ -131,9 +131,9 @@ Consistency usually beats random heavy optimization.
 
 ## Related guides and services
 
-- [Google Business Profile Optimization Checklist](/blog/google-business-profile-optimization-checklist)
-- [Local SEO for Small Business: Google Maps Ranking Guide](/blog/local-seo-for-small-business-google-maps-ranking-guide)
-- [Search Engine Optimisation service](/services/search-engine-optimisation)
+- [Google Business Profile Optimization Checklist](/blog/google-business-profile-optimization-checklist/)
+- [Local SEO for Small Business: Google Maps Ranking Guide](/blog/local-seo-for-small-business-google-maps-ranking-guide/)
+- [Search Engine Optimisation service](/services/search-engine-optimisation/)
 
 ## Local citation and consistency checklist
 

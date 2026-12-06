@@ -98,19 +98,19 @@ If you only want the short version, it is this:
 
 In the earlier parts of the J Luxe series, we covered the full build path:
 
-- [Why We Rebuilt, Not Redesigned (Part 1)](/blog/01-why-we-rebuilt-not-redesigned)
-- [The Audit That Created the Roadmap (Part 2)](/blog/02-the-audit-that-created-the-roadmap)
-- [SEO Migration Without Losing Traffic (Part 3)](/blog/03-seo-migration-without-losing-traffic)
-- [Writing Service Pages That Convert (Part 4)](/blog/04-writing-service-pages-that-convert)
-- [Premium Design Without Slow Pages (Part 5)](/blog/05-premium-design-without-slow-pages)
-- [Next.js Architecture and Build Decisions (Part 6)](/blog/06-nextjs-architecture-and-build-decisions)
-- [Launch Week Checklist and First 7 Days (Part 7)](/blog/07-launch-week-checklist-and-first-7-days)
+- [Why We Rebuilt, Not Redesigned (Part 1)](/blog/01-why-we-rebuilt-not-redesigned/)
+- [The Audit That Created the Roadmap (Part 2)](/blog/02-the-audit-that-created-the-roadmap/)
+- [SEO Migration Without Losing Traffic (Part 3)](/blog/03-seo-migration-without-losing-traffic/)
+- [Writing Service Pages That Convert (Part 4)](/blog/04-writing-service-pages-that-convert/)
+- [Premium Design Without Slow Pages (Part 5)](/blog/05-premium-design-without-slow-pages/)
+- [Next.js Architecture and Build Decisions (Part 6)](/blog/06-nextjs-architecture-and-build-decisions/)
+- [Launch Week Checklist and First 7 Days (Part 7)](/blog/07-launch-week-checklist-and-first-7-days/)
 
 Part 8 is the retrospective.
 
 This is where the case study becomes a reusable website growth playbook.
 
-For the broader before-and-after summary, also see the main [J Luxe Medical Aesthetics case study](/blog/jluxe-medical-aesthetics-case-study).
+For the broader before-and-after summary, also see the main [J Luxe Medical Aesthetics case study](/blog/jluxe-medical-aesthetics-case-study/).
 
 ---
 
@@ -175,7 +175,7 @@ Instead of guessing what to fix first, the project moved through:
 
 That made the work more focused and reduced wasted motion.
 
-If you are planning a similar project, pair this with the broader [small business website redesign checklist](/blog/small-business-website-redesign-checklist).
+If you are planning a similar project, pair this with the broader [small business website redesign checklist](/blog/small-business-website-redesign-checklist/).
 
 ### 3) We treated SEO and conversion as one job
 
@@ -232,7 +232,7 @@ They were designed to help a visitor answer:
 
 That kind of clarity improves conversions and makes commercial pages easier to understand in search results, snippets, and AI summaries.
 
-For businesses trying to improve similar pages, the closest practical reference on this site is the [48-hour website launch page](/launch), which shows how a focused offer can stay clear without becoming cluttered.
+For businesses trying to improve similar pages, the closest practical reference on this site is the [48-hour website launch page](/launch/), which shows how a focused offer can stay clear without becoming cluttered.
 
 ### 2) Better local SEO structure
 
@@ -270,7 +270,7 @@ Teams sometimes overfocus on rankings and underfocus on what happens after the c
 
 That is how traffic grows while leads stay flat.
 
-If that problem sounds familiar, read [Why Your Website Is Not Getting Leads](/blog/why-your-website-isnt-getting-leads).
+If that problem sounds familiar, read [Why Your Website Is Not Getting Leads](/blog/why-your-website-isnt-getting-leads/).
 
 ### 5) Reusable systems instead of one-off fixes
 
@@ -329,7 +329,7 @@ Launch exposes hidden assumptions.
 
 If QA only checks whether the homepage loads, the team misses what actually affects traffic and enquiries.
 
-This is why the [website launch checklist for small businesses](/blog/website-launch-checklist-for-small-businesses) is worth using even on relatively small sites.
+This is why the [website launch checklist for small businesses](/blog/website-launch-checklist-for-small-businesses/) is worth using even on relatively small sites.
 
 ### Mistake 5: forgetting that speed is a trust signal
 
@@ -375,9 +375,9 @@ Pages that answer real pre-sale questions clearly can support both classic SEO a
 
 That is why support pieces like:
 
-- [Homepage Structure That Converts Visitors Into Customers](/blog/homepage-structure-that-converts-visitors-into-customers)
-- [Small Business Website SEO Checklist](/blog/small-business-website-seo-checklist)
-- [How to Build a Small Business Website That Converts](/blog/how-to-build-a-small-business-website-that-converts)
+- [Homepage Structure That Converts Visitors Into Customers](/blog/homepage-structure-that-converts-visitors-into-customers/)
+- [Small Business Website SEO Checklist](/blog/small-business-website-seo-checklist/)
+- [How to Build a Small Business Website That Converts](/blog/how-to-build-a-small-business-website-that-converts/)
 
 are so useful around a commercial site.
 
@@ -425,7 +425,7 @@ That means:
 - cleaner CTA paths
 - better trust sequencing
 
-If you want a compact example of that principle, review [website design in 48 hours](/launch).
+If you want a compact example of that principle, review [website design in 48 hours](/launch/).
 
 ### Step 4: Build the technical layer to support content discipline
 
@@ -498,9 +498,9 @@ That is the difference between a website that looks newer and a website that act
 
 If you want help applying that kind of process to your own business, the cleanest starting point on this site is either:
 
-- [Launch your website in 48 hours](/launch)
-- [Website pricing](/pricing)
-- [Website audit service](/services/website-audit)
+- [Launch your website in 48 hours](/launch/)
+- [Website pricing](/pricing/)
+- [Website audit service](/services/website-audit/)
 
 ---
 
@@ -534,7 +534,7 @@ This completes the 8-part J Luxe rebuild series.
 
 If you are reading this late, the best way to use the series is:
 
-1. start with [Part 1](/blog/01-why-we-rebuilt-not-redesigned)
+1. start with [Part 1](/blog/01-why-we-rebuilt-not-redesigned/)
 2. read through the roadmap in order
 3. save the checklists and playbook sections
 4. apply the sequence to your own rebuild
@@ -577,7 +577,7 @@ If the series helped you think more clearly about SEO, conversion, launch discip
 
 ## Related reads
 
-- [J Luxe Medical Aesthetics Case Study](/blog/jluxe-medical-aesthetics-case-study)
-- [Launch Week Checklist and First 7 Days (Part 7)](/blog/07-launch-week-checklist-and-first-7-days)
-- [Why Your Website Is Not Getting Leads](/blog/why-your-website-isnt-getting-leads)
-- [Website Audit Service](/services/website-audit)
+- [J Luxe Medical Aesthetics Case Study](/blog/jluxe-medical-aesthetics-case-study/)
+- [Launch Week Checklist and First 7 Days (Part 7)](/blog/07-launch-week-checklist-and-first-7-days/)
+- [Why Your Website Is Not Getting Leads](/blog/why-your-website-isnt-getting-leads/)
+- [Website Audit Service](/services/website-audit/)

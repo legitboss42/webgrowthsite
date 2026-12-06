@@ -54,7 +54,7 @@ ctaVariant: consultation
 
 Namecheap can sell a domain, provide DNS, host a website, and supply business email. Those products appear together in one account, but they solve different problems. A small business does not need to buy all of them from the same company.
 
-This guide is specifically about structuring a Namecheap setup safely. If you need to compare hosting types and workloads, use the [small-business hosting guide](/blog/best-web-hosting-for-small-business-websites).
+This guide is specifically about structuring a Namecheap setup safely. If you need to compare hosting types and workloads, use the [small-business hosting guide](/blog/best-web-hosting-for-small-business-websites/).
 
 ## Understand the four separate services
 
@@ -108,7 +108,7 @@ It may be adequate for a small, lightly used site when:
 
 Look beyond the introductory price. Check the renewal price shown at purchase, resource limits, backup retention, migration assistance, email inclusion, cancellation terms, and who handles software updates.
 
-For a Next.js or other application-style build, confirm the exact deployment model before buying traditional shared hosting. A static export and a server-rendered application have different requirements. The [website platform comparison](/blog/website-platform-comparison-small-business) can help settle the platform first.
+For a Next.js or other application-style build, confirm the exact deployment model before buying traditional shared hosting. A static export and a server-rendered application have different requirements. The [website platform comparison](/blog/website-platform-comparison-small-business/) can help settle the platform first.
 
 ## Treat business email as its own decision
 
@@ -137,7 +137,7 @@ Use this order for a new small-business website:
 7. Test website forms and business email from outside the organisation.
 8. Record renewal dates, account owner, support route, and backup procedure.
 
-Run the full [website launch checklist](/blog/website-launch-checklist-for-small-businesses) before announcing the site.
+Run the full [website launch checklist](/blog/website-launch-checklist-for-small-businesses/) before announcing the site.
 
 ## When to change the setup
 
@@ -157,4 +157,4 @@ At the end of a project, the business should have:
 - a list of people with access;
 - confirmation that the live site, SSL, forms, and email work.
 
-Return to the [Web Growth Academy](/blog) for more website planning guides. If you need the domain, DNS, email, and host reviewed as one system, see the [domain and hosting guidance service](/services/domain-registration-hosting-guidance/).
+Return to the [Web Growth Academy](/blog/) for more website planning guides. If you need the domain, DNS, email, and host reviewed as one system, see the [domain and hosting guidance service](/services/domain-registration-hosting-guidance/).

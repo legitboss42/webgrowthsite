@@ -139,6 +139,6 @@ When reviewing performance, separate discovery from business results. Calls, web
 
 Do not repeatedly submit variations. Compare the profile with the real-world business and current Google guidance, gather documents that demonstrate the correct name and location, and use the official appeal route when appropriate. Never create a replacement profile to evade a suspension.
 
-For the wider strategy behind this checklist, read [Local SEO for Small Businesses and Google Maps](/blog/local-seo-for-small-business-google-maps-ranking-guide) and the [Small Business Website SEO Checklist](/blog/small-business-website-seo-checklist). Browse all practical guides in the [Web Growth Academy](/blog).
+For the wider strategy behind this checklist, read [Local SEO for Small Businesses and Google Maps](/blog/local-seo-for-small-business-google-maps-ranking-guide/) and the [Small Business Website SEO Checklist](/blog/small-business-website-seo-checklist/). Browse all practical guides in the [Web Growth Academy](/blog/).
 
-If the profile facts are correct but the setup still needs hands-on work, the [Google Business Profile setup and optimisation service](/services/google-my-business-setup-optimisation) explains the available support.
+If the profile facts are correct but the setup still needs hands-on work, the [Google Business Profile setup and optimisation service](/services/google-my-business-setup-optimisation/) explains the available support.

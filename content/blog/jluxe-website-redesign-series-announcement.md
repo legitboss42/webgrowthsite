@@ -95,7 +95,7 @@ A real rebuild focused on:
 - Next.js architecture and deployment decisions
 - launch checklist execution and post-launch optimization
 
-If you want the final outcome first, read the [J Luxe case study](/blog/jluxe-medical-aesthetics-case-study).  
+If you want the final outcome first, read the [J Luxe case study](/blog/jluxe-medical-aesthetics-case-study/).  
 The completed series goes deeper into the process, decisions, mistakes, and reusable playbook.
 
 ---
@@ -135,7 +135,7 @@ This series is written for:
 - founders choosing between WordPress and a custom Next.js website
 - marketers who need service page copy that converts traffic into enquiries
 
-If you are still in early planning, start with the [small business website redesign checklist](/blog/small-business-website-redesign-checklist), then come back to this series.
+If you are still in early planning, start with the [small business website redesign checklist](/blog/small-business-website-redesign-checklist/), then come back to this series.
 
 ---
 
@@ -145,7 +145,7 @@ Below is the full reading order, with a direct link to every published part.
 
 ![Website growth roadmap visual showing audit, SEO migration, service pages, design, build, and launch](/images/blog/jluxe-series-roadmap.webp)
 
-### [Part 1: Why We Rebuilt, Not Redesigned](/blog/01-why-we-rebuilt-not-redesigned)
+### [Part 1: Why We Rebuilt, Not Redesigned](/blog/01-why-we-rebuilt-not-redesigned/)
 
 We start with the most important strategic decision.
 
@@ -158,7 +158,7 @@ This includes signs your current stack is blocking growth, when a redesign is en
 
 Primary keywords: website redesign, web design, small business website, conversion rate optimization.
 
-### [Part 2: The Audit That Created the Roadmap](/blog/02-the-audit-that-created-the-roadmap)
+### [Part 2: The Audit That Created the Roadmap](/blog/02-the-audit-that-created-the-roadmap/)
 
 No rebuild should start with mockups.
 
@@ -172,7 +172,7 @@ You will also get the prioritization model we used to avoid wasted work and keep
 
 Primary keywords: website audit, technical SEO audit, local SEO audit, website strategy.
 
-### [Part 3: SEO Migration Without Losing Traffic](/blog/03-seo-migration-without-losing-traffic)
+### [Part 3: SEO Migration Without Losing Traffic](/blog/03-seo-migration-without-losing-traffic/)
 
 SEO migration is where most website redesign projects fail.
 
@@ -186,7 +186,7 @@ Primary keywords: SEO migration, website migration SEO, 301 redirects, Google ra
 
 ![SEO migration and technical SEO checklist view with metadata, redirects, and indexing priorities](/images/blog/jluxe-series-seo-migration.webp)
 
-### [Part 4: Writing Service Pages That Convert](/blog/04-writing-service-pages-that-convert)
+### [Part 4: Writing Service Pages That Convert](/blog/04-writing-service-pages-that-convert/)
 
 Traffic does not matter if service pages do not convert.
 
@@ -198,7 +198,7 @@ We will also connect conversion writing to SEO so pages rank and convert togethe
 
 Primary keywords: service pages, conversion rate optimization, landing page copy, website conversion.
 
-### [Part 5: Premium Design Without Slow Pages](/blog/05-premium-design-without-slow-pages)
+### [Part 5: Premium Design Without Slow Pages](/blog/05-premium-design-without-slow-pages/)
 
 Premium web design should not destroy website speed.
 
@@ -212,7 +212,7 @@ Primary keywords: web design, website speed, Core Web Vitals, performance optimi
 
 ![Website speed dashboard highlighting Core Web Vitals performance targets for conversion-focused web design](/images/blog/jluxe-series-speed-design.webp)
 
-### [Part 6: Next.js Architecture and Build Decisions](/blog/06-nextjs-architecture-and-build-decisions)
+### [Part 6: Next.js Architecture and Build Decisions](/blog/06-nextjs-architecture-and-build-decisions/)
 
 Technology choice is strategy.
 
@@ -226,7 +226,7 @@ If you are comparing WordPress themes to a custom Next.js website, this post wil
 
 Primary keywords: Next.js, Next.js website, technical SEO, website architecture.
 
-### [Part 7: Launch Week Checklist and First 7 Days](/blog/07-launch-week-checklist-and-first-7-days)
+### [Part 7: Launch Week Checklist and First 7 Days](/blog/07-launch-week-checklist-and-first-7-days/)
 
 Launch week determines whether momentum compounds or collapses.
 
@@ -239,7 +239,7 @@ You can also review the live reference site at [jluxemedicalaesthetics.com](http
 
 Primary keywords: website launch checklist, SEO checklist, analytics tracking, post-launch optimization.
 
-### [Part 8: Outcomes, Mistakes, and Reusable Playbook](/blog/08-results-mistakes-and-reusable-playbook)
+### [Part 8: Outcomes, Mistakes, and Reusable Playbook](/blog/08-results-mistakes-and-reusable-playbook/)
 
 The final part is the full retrospective.
 
@@ -268,10 +268,10 @@ Each part will include:
 
 The series also links these supporting resources published on Web Growth:
 
-- [Website launch checklist](/blog/website-launch-checklist-for-small-businesses)
-- [Small business website SEO checklist](/blog/small-business-website-seo-checklist)
-- [How to make your website load fast](/blog/how-to-make-your-website-load-fast)
-- [Homepage structure that converts](/blog/homepage-structure-that-converts-visitors-into-customers)
+- [Website launch checklist](/blog/website-launch-checklist-for-small-businesses/)
+- [Small business website SEO checklist](/blog/small-business-website-seo-checklist/)
+- [How to make your website load fast](/blog/how-to-make-your-website-load-fast/)
+- [Homepage structure that converts](/blog/homepage-structure-that-converts-visitors-into-customers/)
 
 ---
 
@@ -316,7 +316,7 @@ Both. Each post is written for business owners and marketers first, with technic
 Because speed affects rankings, user experience, and conversions at the same time. Slow pages leak revenue even when traffic is strong.
 
 ### Where should I start if my current site is underperforming?
-Start with [why your website is not getting leads](/blog/why-your-website-isnt-getting-leads), then review the [website redesign checklist](/blog/small-business-website-redesign-checklist) before rebuilding.
+Start with [why your website is not getting leads](/blog/why-your-website-isnt-getting-leads/), then review the [website redesign checklist](/blog/small-business-website-redesign-checklist/) before rebuilding.
 
 ---
 
@@ -326,6 +326,6 @@ If you want this process applied to your business, start with the [website redes
 
 ## Related reads
 
-- [J Luxe Medical Aesthetics Case Study](/blog/jluxe-medical-aesthetics-case-study)
-- [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist)
-- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses)
+- [J Luxe Medical Aesthetics Case Study](/blog/jluxe-medical-aesthetics-case-study/)
+- [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist/)
+- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses/)

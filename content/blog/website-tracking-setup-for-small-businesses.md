@@ -108,7 +108,7 @@ You need clean tracking.
 
 This is the tracking setup we recommend for small business websites that want better lead attribution, better ad optimization, and fewer expensive guesses.
 
-If you want the faster done-for-you path, start with the [analytics and tracking setup service](/services/analytics-tracking-setup).
+If you want the faster done-for-you path, start with the [analytics and tracking setup service](/services/analytics-tracking-setup/).
 
 ---
 
@@ -131,7 +131,7 @@ That is the minimum viable stack.
 
 Anything below that makes growth slower because every decision becomes a guess.
 
-If your website still has deeper structural problems, pair this with a [website audit](/services/website-audit) before scaling traffic.
+If your website still has deeper structural problems, pair this with a [website audit](/services/website-audit/) before scaling traffic.
 
 ---
 
@@ -153,7 +153,7 @@ Tracking breaks quietly all the time.
 
 That is why tracking should be treated as infrastructure, not decoration.
 
-The same way we check redirects, forms, and mobile layout during launch week, we also check tracking behavior. That is covered in more detail in the [launch week checklist and first 7 days](/blog/07-launch-week-checklist-and-first-7-days).
+The same way we check redirects, forms, and mobile layout during launch week, we also check tracking behavior. That is covered in more detail in the [launch week checklist and first 7 days](/blog/07-launch-week-checklist-and-first-7-days/).
 
 ---
 
@@ -215,7 +215,7 @@ You need all three roles covered.
 
 That is why this setup works better than relying on GA4 alone.
 
-If your lead handling after the click is weak, connect this with the [marketing automation build and implementation service](/services/marketing-automation-build-implementation) so enquiries do not go cold after capture.
+If your lead handling after the click is weak, connect this with the [marketing automation build and implementation service](/services/marketing-automation-build-implementation/) so enquiries do not go cold after capture.
 
 ---
 
@@ -274,9 +274,9 @@ Why this matters:
 - WhatsApp clicks show direct enquiry intent
 - booking actions show stronger buying readiness than casual browsing
 
-If you use appointment software, tie the setup into your website properly. That is exactly what the [booking platform setup and integration service](/services/booking-platform-setup-integration) is for.
+If you use appointment software, tie the setup into your website properly. That is exactly what the [booking platform setup and integration service](/services/booking-platform-setup-integration/) is for.
 
-If the leads need routing and pipeline structure after capture, use the [CRM system setup and configuration service](/services/crm-system-setup-configuration).
+If the leads need routing and pipeline structure after capture, use the [CRM system setup and configuration service](/services/crm-system-setup-configuration/).
 
 👉 Track the action closest to real sales progress, not just the easiest button to instrument.
 
@@ -304,7 +304,7 @@ Clarity may reveal that:
 
 This is why conversion optimization without behavioral visibility is half-blind.
 
-If the page itself is weak, fix the page before buying more traffic. Start with the [landing page design service](/services/landing-page-design) or the [homepage structure that converts visitors into customers](/blog/homepage-structure-that-converts-visitors-into-customers) guide.
+If the page itself is weak, fix the page before buying more traffic. Start with the [landing page design service](/services/landing-page-design/) or the [homepage structure that converts visitors into customers](/blog/homepage-structure-that-converts-visitors-into-customers/) guide.
 
 ---
 
@@ -385,7 +385,7 @@ You do not scale confusion.
 
 You fix measurement first.
 
-That is also why a strong tracking setup supports better SEO decisions. Once you know which pages turn traffic into enquiries, you know what to push harder. Pair this with the [small business website SEO checklist](/blog/small-business-website-seo-checklist) if search is part of the growth plan.
+That is also why a strong tracking setup supports better SEO decisions. Once you know which pages turn traffic into enquiries, you know what to push harder. Pair this with the [small business website SEO checklist](/blog/small-business-website-seo-checklist/) if search is part of the growth plan.
 
 ---
 
@@ -408,7 +408,7 @@ That setup gives you:
 - more confidence in what to improve
 - fewer wasted decisions
 
-If you want us to handle the planning, event mapping, implementation, and QA, use the [analytics and tracking setup service](/services/analytics-tracking-setup).
+If you want us to handle the planning, event mapping, implementation, and QA, use the [analytics and tracking setup service](/services/analytics-tracking-setup/).
 
 [BTN|Book a tracking setup audit|/contact?service=Analytics%20and%20Tracking%20Setup%20%28Google%20Analytics%2C%20Meta%20Pixel%2C%20TikTok%20Pixel%29]
 
@@ -447,7 +447,7 @@ You are guessing.
 
 ## Related reads
 
-- [Why Your Website Is Not Getting Leads](/blog/why-your-website-isnt-getting-leads)
-- [Launch Week Checklist and First 7 Days](/blog/07-launch-week-checklist-and-first-7-days)
-- [Homepage Structure That Converts Visitors Into Customers](/blog/homepage-structure-that-converts-visitors-into-customers)
-- [Analytics and Tracking Setup Service](/services/analytics-tracking-setup)
+- [Why Your Website Is Not Getting Leads](/blog/why-your-website-isnt-getting-leads/)
+- [Launch Week Checklist and First 7 Days](/blog/07-launch-week-checklist-and-first-7-days/)
+- [Homepage Structure That Converts Visitors Into Customers](/blog/homepage-structure-that-converts-visitors-into-customers/)
+- [Analytics and Tracking Setup Service](/services/analytics-tracking-setup/)

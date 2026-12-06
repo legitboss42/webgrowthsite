@@ -174,6 +174,6 @@ Deploy one coherent group of changes, purge or warm caches as the production set
 
 Check performance after adding a new marketing tag, changing the hero, publishing a media-heavy page, or updating the booking flow. A monthly review is useful for active sites, but event-based checks catch regressions closer to their cause.
 
-For a CMS-specific diagnostic process, read [How to Audit a Slow WordPress Site](/blog/how-to-audit-slow-wordpress-site). For design trade-offs, see [Premium Design Without Slow Pages](/blog/05-premium-design-without-slow-pages), then add the checks to the [Small Business Website Launch Checklist](/blog/website-launch-checklist-for-small-businesses). Browse all guides in the [Web Growth Academy](/blog).
+For a CMS-specific diagnostic process, read [How to Audit a Slow WordPress Site](/blog/how-to-audit-slow-wordpress-site/). For design trade-offs, see [Premium Design Without Slow Pages](/blog/05-premium-design-without-slow-pages/), then add the checks to the [Small Business Website Launch Checklist](/blog/website-launch-checklist-for-small-businesses/). Browse all guides in the [Web Growth Academy](/blog/).
 
-If the bottleneck has been identified but needs code or infrastructure work, the [performance optimisation service](/services/performance-optimisation) explains the implementation support available.
+If the bottleneck has been identified but needs code or infrastructure work, the [performance optimisation service](/services/performance-optimisation/) explains the implementation support available.

@@ -100,9 +100,9 @@ You need Behavioral Automation.
 
 This is not a "Newsletter." Newsletters are for entertainment. Automations are for Revenue.
 
-When a lead enters my ecosystem (usually by downloading a [Technical Checklist](/blog/stop-using-cheap-hosting)), they are not just getting a file. They are entering a Decision Engine.
+When a lead enters my ecosystem (usually by downloading a [Technical Checklist](/blog/stop-using-cheap-hosting/)), they are not just getting a file. They are entering a Decision Engine.
 
-If you need the opt-in and lead capture assets built first, use the [lead magnet strategy and build service](/services/lead-magnet-strategy-build).
+If you need the opt-in and lead capture assets built first, use the [lead magnet strategy and build service](/services/lead-magnet-strategy-build/).
 
 ---
 
@@ -121,7 +121,7 @@ You must own your domain and authenticate it.
 1. Buy a Professional Domain: Do not use your main website domain for heavy email marketing (protect your root IP). Buy a variation (e.g., get-webgrowth.com). I use Namecheap because they allow advanced DNS manipulation without the headache.
 [Get your dedicated email domain here](https://namecheap.pxf.io/c/6943664/672007/5618) _(affiliate link: Web Growth may earn a commission at no extra cost to you)_
 
-If you want help with the setup side before the automations, use the [domain registration and hosting guidance service](/services/domain-registration-hosting-guidance).
+If you want help with the setup side before the automations, use the [domain registration and hosting guidance service](/services/domain-registration-hosting-guidance/).
 
 2. Authenticate the Records: You must add three specific TXT records to your Namecheap DNS:
 - SPF (Sender Policy Framework): "I approve this server to send email."
@@ -176,7 +176,7 @@ We want a sniper rifle, not a shotgun. MailerLite is the sniper rifle.
 
 I do not use generic "embed forms" that slow down my site. I build custom React components that hit my own API.
 
-This keeps my [Cloudways Server](/blog/stop-using-cheap-hosting) fast and gives me total control over the user experience.
+This keeps my [Cloudways Server](/blog/stop-using-cheap-hosting/) fast and gives me total control over the user experience.
 
 Here is the exact flow I use to connect a Next.js site to MailerLite without slowing the page down.
 
@@ -260,9 +260,9 @@ Build the system once, and it keeps following up for you.
 
 Ready to build your Revenue Engine?
 
-[Apply for a Project Slot](/contact)
+[Apply for a Project Slot](/contact/)
 
-If you want the simpler version first, read the [email marketing for small business guide](/blog/email-marketing-for-small-business).
+If you want the simpler version first, read the [email marketing for small business guide](/blog/email-marketing-for-small-business/).
 
 ---
 

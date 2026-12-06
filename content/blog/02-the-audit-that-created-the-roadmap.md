@@ -79,7 +79,7 @@ Most website redesign projects fail for one reason.
 They start with layout ideas before they start with facts.
 
 In Part 1, I explained why we chose a rebuild instead of a surface redesign:
-[Why We Rebuilt, Not Redesigned](/blog/01-why-we-rebuilt-not-redesigned).
+[Why We Rebuilt, Not Redesigned](/blog/01-why-we-rebuilt-not-redesigned/).
 
 Part 2 is the operational layer.
 
@@ -179,7 +179,7 @@ Some pages did not need complete rewrites.
 They needed cleaner hierarchy, clearer headings, stronger service positioning, and better CTA cadence.
 
 For deeper copy structure, use this guide with this post:
-[High-Converting Service Page Guide](/blog/high-converting-service-page).
+[High-Converting Service Page Guide](/blog/high-converting-service-page/).
 
 ### 3) Content and SEO audit
 
@@ -236,7 +236,7 @@ Every major service page had to route back to trust and proof assets.
 This improved both crawl flow and conversion path continuity.
 
 For baseline checks, pair this with:
-[Small Business Website SEO Checklist](/blog/small-business-website-seo-checklist).
+[Small Business Website SEO Checklist](/blog/small-business-website-seo-checklist/).
 
 #### Migration risk scoring
 
@@ -252,7 +252,7 @@ Pages were flagged by:
 High-risk pages received explicit redirect and validation plans before build work.
 
 Part 3 will cover the full migration protocol:
-[SEO Migration Without Losing Traffic](/blog/03-seo-migration-without-losing-traffic).
+[SEO Migration Without Losing Traffic](/blog/03-seo-migration-without-losing-traffic/).
 
 ### 4) Technical and performance audit
 
@@ -271,7 +271,7 @@ The rule was simple:
 If the team cannot update content and ship confidently, the architecture is not finished.
 
 This stage also fed our performance decisions, later covered in:
-[How to Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast).
+[How to Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast/).
 
 ---
 
@@ -338,7 +338,7 @@ Once scores were complete, roadmap phases became obvious.
 - index and crawl verification
 
 If you want launch operations detail, use:
-[Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses).
+[Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses/).
 
 ---
 
@@ -427,7 +427,7 @@ After the audit, we had:
 That clarity is why this series exists.
 
 If you read the 8-part announcement, you have already seen the roadmap:
-[J Luxe Website Rebuild Series: 8-Part Announcement](/blog/jluxe-website-redesign-series-announcement).
+[J Luxe Website Rebuild Series: 8-Part Announcement](/blog/jluxe-website-redesign-series-announcement/).
 
 This post is the mechanism behind that roadmap.
 
@@ -446,10 +446,10 @@ Run a lightweight version now:
 5. Build your full redesign scope from evidence.
 
 If your current site still feels unclear, start here first:
-[Why Your Website Isn't Getting Leads](/blog/why-your-website-isnt-getting-leads).
+[Why Your Website Isn't Getting Leads](/blog/why-your-website-isnt-getting-leads/).
 
 Then use this companion planning guide:
-[Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist).
+[Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist/).
 
 ---
 
@@ -499,6 +499,6 @@ When the bottleneck is still unclear, a structured [website audit service](/serv
 
 ## Related reads
 
-- [Why We Rebuilt, Not Redesigned (Part 1)](/blog/01-why-we-rebuilt-not-redesigned)
-- [J Luxe Website Rebuild Series: 8-Part Announcement](/blog/jluxe-website-redesign-series-announcement)
-- [J Luxe Medical Aesthetics Case Study](/blog/jluxe-medical-aesthetics-case-study)
+- [Why We Rebuilt, Not Redesigned (Part 1)](/blog/01-why-we-rebuilt-not-redesigned/)
+- [J Luxe Website Rebuild Series: 8-Part Announcement](/blog/jluxe-website-redesign-series-announcement/)
+- [J Luxe Medical Aesthetics Case Study](/blog/jluxe-medical-aesthetics-case-study/)

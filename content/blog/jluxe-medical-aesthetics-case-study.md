@@ -225,7 +225,7 @@ Borrow this sequence:
 3. Tighten service page structure before adding traffic.
 4. Review mobile readability and form flow every release.
 
-If you are planning a similar upgrade, use [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist) and [Homepage Structure for Service Businesses](/blog/homepage-structure-that-converts-visitors-into-customers) before final design sign-off.
+If you are planning a similar upgrade, use [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist/) and [Homepage Structure for Service Businesses](/blog/homepage-structure-that-converts-visitors-into-customers/) before final design sign-off.
 
 ## Final takeaway
 
@@ -247,6 +247,6 @@ The [website redesign service](/services/website-redesign/) applies this evidenc
 
 ## Related guides and next step
 
-- [Website Redesign Cost Breakdown Nigeria](/blog/website-redesign-cost-breakdown-nigeria)
-- [Conversion Audit Checklist Service Homepage](/blog/conversion-audit-checklist-service-homepage)
-- [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist)
+- [Website Redesign Cost Breakdown Nigeria](/blog/website-redesign-cost-breakdown-nigeria/)
+- [Conversion Audit Checklist Service Homepage](/blog/conversion-audit-checklist-service-homepage/)
+- [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist/)
