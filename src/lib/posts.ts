@@ -5,6 +5,10 @@ import { DEFAULT_AUTHOR_ID, DEFAULT_REVIEWER_ID } from "@/lib/authors";
 import { warnOnPostQuality } from "@/lib/contentQuality";
 import routeGovernance from "@/lib/route-governance.json";
 
+export function checklistFileExists(slug: string): boolean {
+  return fs.existsSync(path.join(process.cwd(), "public/resources/checklists", `${slug}.txt`));
+}
+
 export const CATEGORY_ORDER = [
   "Series",
   "Case Study",
@@ -210,7 +214,7 @@ export function getPosts(): Post[] {
       topic: toSafeString(data.topic) || undefined,
       difficulty: toSafeString(data.difficulty) || undefined,
       isCornerstone: toSafeBool(data.isCornerstone, false),
-      checklistAvailable: toSafeBool(data.checklistAvailable, false),
+      checklistAvailable: toSafeBool(data.checklistAvailable, false) && checklistFileExists(slug),
       tags,
       readTime: calculateReadTime(content),
       declaredReadTime: toSafeString(data.readTime || data.readingTime) || undefined,
