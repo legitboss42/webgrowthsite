@@ -1,6 +1,6 @@
 ---
 title: "Website Maintenance Plans: What a Small Business Should Expect Each Month"
-seoTitle: "Small Business Website Maintenance Plan: What to Include"
+seoTitle: "Website Maintenance Plans for Small Businesses: What to Include"
 primaryKeyword: "small business website maintenance plans"
 searchIntent: "Commercial investigation; the reader wants to understand what recurring website care covers and what to ask a provider."
 excerpt: "Learn what to include in a small-business website maintenance plan, what to confirm with a provider, and how to set a useful review routine."
