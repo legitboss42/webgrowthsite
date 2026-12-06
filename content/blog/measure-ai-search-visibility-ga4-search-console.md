@@ -8,7 +8,7 @@ supportingKeywords:
   - "AI Overview impressions"
   - "GA4 AI assistants channel"
 searchIntent: "Informational - measure AI search visibility and identifiable assistant referrals without overstating attribution"
-coverAlt: "Two-path measurement workflow separating Google AI search visibility in Search Console from AI assistant referral traffic in GA4"
+coverAlt: "Two-path workflow separating Google AI search visibility in Search Console from AI assistant referral traffic in GA4"
 excerpt: "Learn what Google Search Console and GA4 can (and cannot) tell you about AI search visibility, assistant referrals, engagement, and enquiries."
 date: "2026-07-13"
 updatedAt: "2026-07-13"
@@ -65,7 +65,7 @@ socialSummary: "AI visibility is not the same as AI referral traffic. Search Con
 
 # How to Measure AI Search Visibility and AI Referral Traffic
 
-![Two-path measurement workflow separating Google AI search visibility in Search Console from AI assistant referral traffic in GA4](/images/blog/ai-search-measurement-search-console-ga4.webp)
+![Two-path workflow separating Google AI search visibility in Search Console from AI assistant referral traffic in GA4](/images/blog/ai-search-measurement-search-console-ga4.webp)
 
 AI search measurement has become easier to start and easier to misrepresent.
 

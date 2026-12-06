@@ -6,10 +6,7 @@ searchIntent: Informational - first-hand case study and implementation lessons
 coverAlt: >-
   J Luxe Website Rebuild Series: 8 Parts on SEO and Conversion - practical Web
   Growth guide visual
-excerpt: >-
-  The completed 8-part series on rebuilding jluxemedicalaesthetics.com, covering
-  SEO migration, service page conversion, launch strategy, and Next.js
-  architecture decisions.
+excerpt: "The completed 8-part series on rebuilding jluxemedicalaesthetics.com: SEO migration, service page conversion, launch strategy and Next.js decisions."
 date: 2026-02-17T00:00:00.000Z
 category: Series
 tags:

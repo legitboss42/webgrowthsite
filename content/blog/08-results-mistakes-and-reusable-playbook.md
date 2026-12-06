@@ -75,7 +75,7 @@ methodologyNote: >-
 
 # Results, Mistakes, and Reusable Playbook (Part 8)
 
-![Website rebuild retrospective board showing SEO results, conversion outcomes, performance metrics, and reusable playbook notes](/images/blog/jluxe-series-results-playbook-cover.webp)
+![Website rebuild retrospective board: SEO results, conversion outcomes, performance metrics and reusable playbook notes](/images/blog/jluxe-series-results-playbook-cover.webp)
 
 This is the final part of the J Luxe rebuild series.
 

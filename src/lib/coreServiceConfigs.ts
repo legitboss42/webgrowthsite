@@ -492,7 +492,7 @@ export const CORE_SERVICE_PAGES: Record<string, ServicePageInput> = {
     serviceParam: "Website Maintenance & Support",
     seoTitle: "Website Maintenance Service | Web Growth",
     seoDescription:
-      "Website maintenance service for businesses that need reliable updates, monitoring, support, and performance hygiene without letting trust or enquiry flow drift over time.",
+      "Website maintenance for businesses that need reliable updates, monitoring, support and performance care, so trust and enquiries don't drift over time.",
     metaDescription:
       "Website maintenance and support service covering updates, reliability checks, and performance hygiene for business-critical websites.",
     keywords: [

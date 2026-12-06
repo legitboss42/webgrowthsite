@@ -7,11 +7,7 @@ searchIntent: Commercial informational - automate blog content into social posts
 coverAlt: >-
   Blog-to-social media automation workflow showing one article becoming Facebook,
   Instagram and TikTok content for Web Growth
-excerpt: >-
-  Publishing one useful article should not create six more manual content jobs.
-  Here is the real Web Growth workflow that turns a new blog post into separate
-  Facebook, Instagram and TikTok video assets while keeping the right human
-  approval step in place.
+excerpt: "How Web Growth turns one new blog post into Facebook, Instagram and TikTok video assets, with a human approval step before anything publishes."
 date: 2026-09-08T00:00:00.000Z
 updatedAt: '2026-09-08'
 lastReviewedAt: '2026-09-08'

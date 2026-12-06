@@ -8,10 +8,7 @@ searchIntent: Informational - first-hand case study and implementation lessons
 coverAlt: >-
   Next.js Architecture and Build Decisions: Technical SEO and Website
   Maintainability - practical Web Growth guide visual
-excerpt: >-
-  Part 6 of the J Luxe rebuild series: the Next.js architecture decisions that
-  improved performance, crawlability, publishing speed, and long-term
-  maintenance during the rebuild.
+excerpt: "Part 6 of the J Luxe rebuild series: the Next.js architecture choices that improved performance, crawlability, publishing speed and maintenance."
 date: 2026-02-23T00:00:00.000Z
 category: Series
 tags:
@@ -76,7 +73,7 @@ methodologyNote: >-
 
 # Next.js Architecture and Build Decisions (Part 6)
 
-![Website architecture roadmap showing routing, content workflow, metadata patterns, and launch-safe build decisions for a small business website rebuild](/images/blog/jluxe-series-nextjs-architecture-cover.webp)
+![Website architecture roadmap: routing, content workflow, metadata patterns and launch-safe build decisions for a rebuild](/images/blog/jluxe-series-nextjs-architecture-cover.webp)
 
 Most website rebuilds do not fail because developers picked the "wrong framework."
 
@@ -281,7 +278,7 @@ Do not optimize for how quickly one page can be hacked together.
 
 Optimize for how cleanly the next 20 edits can ship.
 
-![Technical build board showing reusable components, content templates, and launch-safe systems for a small business website rebuild](/images/blog/jluxe-series-nextjs-build-board.webp)
+![Technical build board: reusable components, content templates and launch-safe systems for a website rebuild](/images/blog/jluxe-series-nextjs-build-board.webp)
 
 ---
 
@@ -345,7 +342,7 @@ If your titles, descriptions, canonicals, and schema are scattered across isolat
 
 For migration context, this connected directly to the process explained in [SEO Migration Without Losing Traffic](/blog/03-seo-migration-without-losing-traffic/).
 
-![Technical SEO system showing metadata generation, canonical logic, structured data, and sitemap workflow for a Next.js website rebuild](/images/blog/jluxe-series-nextjs-seo-system.webp)
+![Technical SEO system: metadata generation, canonical logic, structured data and sitemap workflow for a Next.js rebuild](/images/blog/jluxe-series-nextjs-seo-system.webp)
 
 ---
 

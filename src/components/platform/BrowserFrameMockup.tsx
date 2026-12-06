@@ -39,7 +39,7 @@ export default function BrowserFrameMockup({
         {eyebrow ? (
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-blue-700">{eyebrow}</p>
         ) : null}
-        <h3 className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-slate-950">{title}</h3>
+        <p className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-slate-950">{title}</p>
         <p className="mt-3 max-w-md text-sm leading-7 text-slate-600">{bodyCopy}</p>
 
         <div className="mt-6 space-y-3">

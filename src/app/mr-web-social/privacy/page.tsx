@@ -97,7 +97,7 @@ export default function MrWebSocialPrivacyPage() {
         </p>
         <p>
           Related notices:{" "}
-          <a href="/privacy">Web Growth Privacy Policy</a>
+          <a href="/privacy/">Web Growth Privacy Policy</a>
           {" · "}
           <a href="https://nouncompass.me/privacy-policy">
             NOUNCompass Privacy Policy

@@ -8,10 +8,7 @@ searchIntent: Informational - first-hand case study and implementation lessons
 coverAlt: >-
   The Audit That Created the Roadmap: Website Audit Strategy for SEO and
   Conversion - practical Web Growth guide visual
-excerpt: >-
-  Part 2 of the J Luxe rebuild series: how a structured website audit, technical
-  SEO audit, and conversion audit created a clear rebuild roadmap without wasted
-  redesign work.
+excerpt: "Part 2 of the J Luxe rebuild series: how a website, technical SEO and conversion audit created a clear rebuild roadmap without wasted redesign work."
 date: 2026-02-19T00:00:00.000Z
 category: Series
 tags:

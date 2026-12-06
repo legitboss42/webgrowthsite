@@ -6,10 +6,7 @@ searchIntent: Informational - first-hand case study and implementation lessons
 coverAlt: >-
   Launch Week Checklist and First 7 Days: SEO, QA, and Post-Launch Monitoring -
   practical Web Growth guide visual
-excerpt: >-
-  Part 7 of the J Luxe rebuild series: the exact website launch checklist, SEO
-  QA routine, analytics checks, and first 7-day monitoring process used to avoid
-  launch-week chaos.
+excerpt: "Part 7 of the J Luxe rebuild series: the website launch checklist, SEO QA routine, analytics checks and first 7-day monitoring process we used."
 date: 2026-02-24T00:00:00.000Z
 category: Series
 tags:
@@ -76,7 +73,7 @@ methodologyNote: >-
 
 # Launch Week Checklist and First 7 Days (Part 7)
 
-![Website launch operations board showing redirects, QA checks, analytics validation, indexing tasks, and first-week monitoring workflow](/images/blog/jluxe-series-launch-week-cover.webp)
+![Website launch operations board: redirects, QA checks, analytics validation, indexing tasks and first-week monitoring](/images/blog/jluxe-series-launch-week-cover.webp)
 
 Most website rebuilds do not fail during design.
 

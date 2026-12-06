@@ -8,10 +8,7 @@ searchIntent: Informational - plan and improve a small-business website
 coverAlt: >-
   Website Tracking Setup for Small Businesses (GA4, Meta Pixel, TikTok Pixel,
   and Clarity) - practical Web Growth guide visual
-excerpt: >-
-  Most small business websites collect visits but not answers. This guide shows
-  how to track the pages, buttons, campaigns, and actions that actually generate
-  enquiries.
+excerpt: "Most small business websites collect visits but not answers. Learn how to track the pages, buttons and campaigns that actually generate enquiries."
 date: 2026-02-26T00:00:00.000Z
 category: Strategy
 tags:
@@ -80,7 +77,7 @@ methodologyNote: >-
 
 # Website Tracking Setup for Small Businesses
 
-![Website analytics command center showing GA4, Meta Pixel, TikTok Pixel, Clarity heatmaps, and lead events connected to one dashboard](/images/blog/analytics-tracking-hero-generated.jpg)
+![Website analytics command center: GA4, Meta Pixel, TikTok Pixel, Clarity heatmaps and lead events in one dashboard](/images/blog/analytics-tracking-hero-generated.jpg)
 
 Most small business websites do not have an analytics problem.
 
@@ -178,7 +175,7 @@ If you use Calendly, TidyCal, or another scheduler, the booking journey needs it
 ### 5. Thank-you page or success-state conversion
 This is your cleanest confirmation that the action completed successfully.
 
-![Conversion event map showing form submits, phone taps, WhatsApp clicks, booking actions, and thank-you confirmations feeding one lead score layer](/images/blog/analytics-event-map-generated.jpg)
+![Conversion event map: form submits, phone taps, WhatsApp clicks, booking actions and thank-you confirmations](/images/blog/analytics-event-map-generated.jpg)
 
 If you only track one part of the journey, you undercount leads.
 
@@ -330,7 +327,7 @@ That dashboard should include:
 - booking actions
 - last 7 days vs previous 7 days
 
-![Lead reporting dashboard showing source quality, landing page performance, CTA event totals, booking actions, and a weekly decision summary](/images/blog/analytics-dashboard-generated.jpg)
+![Lead reporting dashboard: source quality, landing page performance, CTA event totals and a weekly decision summary](/images/blog/analytics-dashboard-generated.jpg)
 
 If you cannot read the dashboard in five minutes and know what to do next, it is too complicated.
 
