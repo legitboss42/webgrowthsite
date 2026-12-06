@@ -1,6 +1,6 @@
 ---
 title: "Local SEO Basics for a Service Business in Lagos"
-seoTitle: "Local SEO Basics for a Service Business in Lagos | Web Growth"
+seoTitle: "Local SEO for Service Businesses in Lagos | Web Growth"
 primaryKeyword: "local SEO basics for Lagos service business"
 searchIntent: "Informational - improve search visibility with practical steps"
 coverAlt: "Local SEO Basics for a Service Business in Lagos - practical Web Growth guide visual"
@@ -131,9 +131,9 @@ Consistency usually beats random heavy optimization.
 
 ## Related guides and services
 
-- [Google Business Profile Optimization Checklist](/blog/google-business-profile-optimization-checklist)
-- [Local SEO for Small Business: Google Maps Ranking Guide](/blog/local-seo-for-small-business-google-maps-ranking-guide)
-- [Search Engine Optimisation service](/services/search-engine-optimisation)
+- [Google Business Profile Optimization Checklist](/blog/google-business-profile-optimization-checklist/)
+- [Local SEO for Small Business: Google Maps Ranking Guide](/blog/local-seo-for-small-business-google-maps-ranking-guide/)
+- [Search Engine Optimisation service](/services/search-engine-optimisation/)
 
 ## Local citation and consistency checklist
 

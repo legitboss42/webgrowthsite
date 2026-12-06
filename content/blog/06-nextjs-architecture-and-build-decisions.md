@@ -8,10 +8,7 @@ searchIntent: Informational - first-hand case study and implementation lessons
 coverAlt: >-
   Next.js Architecture and Build Decisions: Technical SEO and Website
   Maintainability - practical Web Growth guide visual
-excerpt: >-
-  Part 6 of the J Luxe rebuild series: the Next.js architecture decisions that
-  improved performance, crawlability, publishing speed, and long-term
-  maintenance during the rebuild.
+excerpt: "Part 6 of the J Luxe rebuild series: the Next.js architecture choices that improved performance, crawlability, publishing speed and maintenance."
 date: 2026-02-23T00:00:00.000Z
 category: Series
 tags:
@@ -76,7 +73,7 @@ methodologyNote: >-
 
 # Next.js Architecture and Build Decisions (Part 6)
 
-![Website architecture roadmap showing routing, content workflow, metadata patterns, and launch-safe build decisions for a small business website rebuild](/images/blog/jluxe-series-nextjs-architecture-cover.webp)
+![Website architecture roadmap: routing, content workflow, metadata patterns and launch-safe build decisions for a rebuild](/images/blog/jluxe-series-nextjs-architecture-cover.webp)
 
 Most website rebuilds do not fail because developers picked the "wrong framework."
 
@@ -86,11 +83,11 @@ That is why Part 6 matters.
 
 In the J Luxe rebuild series so far, we have covered strategy, audit logic, SEO migration, service page conversion, and premium design without slow pages:
 
-- [Why We Rebuilt, Not Redesigned (Part 1)](/blog/01-why-we-rebuilt-not-redesigned)
-- [The Audit That Created the Roadmap (Part 2)](/blog/02-the-audit-that-created-the-roadmap)
-- [SEO Migration Without Losing Traffic (Part 3)](/blog/03-seo-migration-without-losing-traffic)
-- [Writing Service Pages That Convert (Part 4)](/blog/04-writing-service-pages-that-convert)
-- [Premium Design Without Slow Pages (Part 5)](/blog/05-premium-design-without-slow-pages)
+- [Why We Rebuilt, Not Redesigned (Part 1)](/blog/01-why-we-rebuilt-not-redesigned/)
+- [The Audit That Created the Roadmap (Part 2)](/blog/02-the-audit-that-created-the-roadmap/)
+- [SEO Migration Without Losing Traffic (Part 3)](/blog/03-seo-migration-without-losing-traffic/)
+- [Writing Service Pages That Convert (Part 4)](/blog/04-writing-service-pages-that-convert/)
+- [Premium Design Without Slow Pages (Part 5)](/blog/05-premium-design-without-slow-pages/)
 
 Part 6 is the build layer.
 
@@ -281,7 +278,7 @@ Do not optimize for how quickly one page can be hacked together.
 
 Optimize for how cleanly the next 20 edits can ship.
 
-![Technical build board showing reusable components, content templates, and launch-safe systems for a small business website rebuild](/images/blog/jluxe-series-nextjs-build-board.webp)
+![Technical build board: reusable components, content templates and launch-safe systems for a website rebuild](/images/blog/jluxe-series-nextjs-build-board.webp)
 
 ---
 
@@ -343,9 +340,9 @@ Because metadata consistency protects three things at once:
 
 If your titles, descriptions, canonicals, and schema are scattered across isolated templates, every future update becomes riskier.
 
-For migration context, this connected directly to the process explained in [SEO Migration Without Losing Traffic](/blog/03-seo-migration-without-losing-traffic).
+For migration context, this connected directly to the process explained in [SEO Migration Without Losing Traffic](/blog/03-seo-migration-without-losing-traffic/).
 
-![Technical SEO system showing metadata generation, canonical logic, structured data, and sitemap workflow for a Next.js website rebuild](/images/blog/jluxe-series-nextjs-seo-system.webp)
+![Technical SEO system: metadata generation, canonical logic, structured data and sitemap workflow for a Next.js rebuild](/images/blog/jluxe-series-nextjs-seo-system.webp)
 
 ---
 
@@ -592,7 +589,7 @@ Choose technical patterns that make quality easier to repeat.
 That is how architecture supports rankings, conversions, and calmer launches at the same time.
 
 If you want the practical launch side of that, the next post will matter a lot:
-[Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses).
+[Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses/).
 
 ---
 
@@ -642,7 +639,7 @@ For teams that need this architecture implemented rather than assembled from plu
 
 ## Related reads
 
-- [Premium Design Without Slow Pages (Part 5)](/blog/05-premium-design-without-slow-pages)
-- [SEO Migration Without Losing Traffic (Part 3)](/blog/03-seo-migration-without-losing-traffic)
-- [J Luxe Website Rebuild Series: 8-Part Announcement](/blog/jluxe-website-redesign-series-announcement)
-- [How to Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast)
+- [Premium Design Without Slow Pages (Part 5)](/blog/05-premium-design-without-slow-pages/)
+- [SEO Migration Without Losing Traffic (Part 3)](/blog/03-seo-migration-without-losing-traffic/)
+- [J Luxe Website Rebuild Series: 8-Part Announcement](/blog/jluxe-website-redesign-series-announcement/)
+- [How to Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast/)

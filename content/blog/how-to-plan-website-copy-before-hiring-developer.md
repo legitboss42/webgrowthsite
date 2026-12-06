@@ -171,6 +171,6 @@ Microcopy, heading length, and section order may change when the real content is
 
 The underlying promise, proof, qualification, and action should not change without approval. That boundary allows design iteration without accidental fabrication.
 
-Next, use [Homepage Structure That Converts Visitors Into Customers](/blog/homepage-structure-that-converts-visitors-into-customers), the [Local Service Landing Page Wireframe](/blog/landing-page-wireframe-local-service-business), and [Writing Service Pages That Convert](/blog/04-writing-service-pages-that-convert) to shape particular page types. Browse the full [Web Growth Academy](/blog) for related planning guides.
+Next, use [Homepage Structure That Converts Visitors Into Customers](/blog/homepage-structure-that-converts-visitors-into-customers/), the [Local Service Landing Page Wireframe](/blog/landing-page-wireframe-local-service-business/), and [Writing Service Pages That Convert](/blog/04-writing-service-pages-that-convert/) to shape particular page types. Browse the full [Web Growth Academy](/blog/) for related planning guides.
 
-If the existing copy and page structure both need reconsidering, the [website redesign service](/services/website-redesign) describes the implementation scope.
+If the existing copy and page structure both need reconsidering, the [website redesign service](/services/website-redesign/) describes the implementation scope.

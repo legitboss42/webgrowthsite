@@ -3,7 +3,7 @@ import StructuredData from "@/components/StructuredData";
 import { buildPageMetadata, buildProfessionalServiceSchema } from "@/lib/seo";
 
 const pageDescription =
-  "Explore selected Web Growth website projects featuring real responsive screenshots, redesign work, ecommerce builds, landing pages, and product-focused interfaces.";
+  "Selected Web Growth website projects with real responsive screenshots: redesigns, ecommerce builds, landing pages and product-focused interfaces.";
 
 export const metadata = buildPageMetadata({
   title: "Website Case Studies | Web Growth",

@@ -135,11 +135,11 @@ If your numbers do not align, do not launch larger ad budgets yet. Clean data qu
 
 After this setup, use these guides to improve the rest of your measurement and conversion flow:
 
-- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses)
-- [Website Tracking Setup for Small Businesses](/blog/website-tracking-setup-for-small-businesses)
-- [Conversion Audit Checklist for a Service Business Homepage](/blog/conversion-audit-checklist-service-homepage)
+- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses/)
+- [Website Tracking Setup for Small Businesses](/blog/website-tracking-setup-for-small-businesses/)
+- [Conversion Audit Checklist for a Service Business Homepage](/blog/conversion-audit-checklist-service-homepage/)
 
-If you want implementation help, review the [Analytics Tracking Setup service](/services/analytics-tracking-setup).
+If you want implementation help, review the [Analytics Tracking Setup service](/services/analytics-tracking-setup/).
 
 ## Final note
 

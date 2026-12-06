@@ -117,7 +117,7 @@ That is how businesses spend money and still ask the same question 90 days later
 
 "Why are we not getting more leads?"
 
-If that sounds familiar, read this next: [Why Your Website Isn't Getting Leads](/blog/why-your-website-isnt-getting-leads).
+If that sounds familiar, read this next: [Why Your Website Isn't Getting Leads](/blog/why-your-website-isnt-getting-leads/).
 
 ---
 
@@ -252,12 +252,12 @@ For this rebuild, the SEO focus was:
 - launch-safe migration logic to prevent traffic loss
 
 This is why Part 3 in the series is dedicated to migration risk:
-[SEO Migration Without Losing Traffic](/blog/03-seo-migration-without-losing-traffic).
+[SEO Migration Without Losing Traffic](/blog/03-seo-migration-without-losing-traffic/).
 
 If your current foundation is weak, use these first:
 
-- [Small Business Website SEO Checklist](/blog/small-business-website-seo-checklist)
-- [Local SEO for Small Businesses](/blog/local-seo-for-small-business-google-maps-ranking-guide)
+- [Small Business Website SEO Checklist](/blog/small-business-website-seo-checklist/)
+- [Local SEO for Small Businesses](/blog/local-seo-for-small-business-google-maps-ranking-guide/)
 
 ---
 
@@ -282,8 +282,8 @@ Conversion is what turns a website into a sales asset.
 
 If you want the detailed mechanics, pair this with:
 
-- [High-Converting Service Page Guide](/blog/high-converting-service-page)
-- [Homepage Structure That Converts](/blog/homepage-structure-that-converts-visitors-into-customers)
+- [High-Converting Service Page Guide](/blog/high-converting-service-page/)
+- [Homepage Structure That Converts](/blog/homepage-structure-that-converts-visitors-into-customers/)
 
 ---
 
@@ -304,7 +304,7 @@ This is where "website speed" and "conversion rate optimization" meet.
 A slow site feels less trustworthy and bleeds intent.
 
 Use this technical baseline guide alongside the series:
-[How to Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast).
+[How to Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast/).
 
 ---
 
@@ -339,7 +339,7 @@ If you answer yes to 4 or more, rebuild is likely the correct path.
 - Performance and UX fixes keep reappearing after each redesign pass.
 
 For launch risk control, combine this with:
-[Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses).
+[Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses/).
 
 ---
 
@@ -394,6 +394,6 @@ If your current site needs the same strategy-led treatment, review the [website 
 
 ## Related reads
 
-- [J Luxe Website Rebuild Series: 8-Part Announcement](/blog/jluxe-website-redesign-series-announcement)
-- [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist)
-- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses)
+- [J Luxe Website Rebuild Series: 8-Part Announcement](/blog/jluxe-website-redesign-series-announcement/)
+- [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist/)
+- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses/)

@@ -421,7 +421,7 @@ export const NEW_SERVICE_PAGES: Record<string, ServicePageInput> = {
     serviceParam: "Google Business Profile Optimization Lagos",
     seoTitle: "Google Business Profile Optimization Lagos | Web Growth",
     seoDescription:
-      "Google Business Profile optimization in Lagos for service businesses that need better Maps visibility, stronger profile trust signals, and more qualified enquiries.",
+      "Google Business Profile optimization in Lagos for service businesses that need better Maps visibility, stronger trust signals and more qualified enquiries.",
     metaDescription:
       "Google Business Profile optimisation in Lagos to improve profile quality, local relevance, and the clarity of service-area information.",
     keywords: [

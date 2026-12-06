@@ -1,6 +1,6 @@
 ---
 title: "Email Marketing for Small Business: Build a Useful First System"
-seoTitle: "Email Marketing for Small Business: Practical Setup Guide | Web Growth"
+seoTitle: "Email Marketing for Small Business: Setup Guide | Web Growth"
 primaryKeyword: "email marketing for small business"
 searchIntent: "Informational - set up a permission-based email capture and follow-up system"
 coverAlt: "Small business email marketing workflow from signup form to follow-up and measurement"
@@ -127,7 +127,7 @@ For example, a visitor who requests a redesign checklist can receive redesign gu
 
 An email about preparing for a consultation should link to a page that explains that consultation, not a generic homepage. Preserve the same offer language and next action from message to page.
 
-Use the [website copy planning guide](/blog/how-to-plan-website-copy-before-hiring-developer) to clarify page roles, and the [homepage conversion audit](/blog/conversion-audit-checklist-service-homepage) when an important landing page is unclear.
+Use the [website copy planning guide](/blog/how-to-plan-website-copy-before-hiring-developer/) to clarify page roles, and the [homepage conversion audit](/blog/conversion-audit-checklist-service-homepage/) when an important landing page is unclear.
 
 ## Choose a sustainable sending rhythm
 
@@ -154,7 +154,7 @@ Open tracking can be affected by privacy features and automated image loading, s
 - booked consultations or quote requests;
 - sales or renewals when attribution is available.
 
-Use consistent campaign parameters and configure meaningful website events. The [small-business tracking guide](/blog/website-tracking-setup-for-small-businesses) explains the broader setup. Record qualitative feedback too: replies often reveal unclear positioning that a dashboard cannot.
+Use consistent campaign parameters and configure meaningful website events. The [small-business tracking guide](/blog/website-tracking-setup-for-small-businesses/) explains the broader setup. Record qualitative feedback too: replies often reveal unclear positioning that a dashboard cannot.
 
 ## A practical launch checklist
 
@@ -168,4 +168,4 @@ Use consistent campaign parameters and configure meaningful website events. The 
 - Destination pages match their email calls to action.
 - Business outcomes are reviewed alongside delivery metrics.
 
-Return to the [Web Growth Academy](/blog) for related conversion and measurement guides. If you need the capture, automation, and landing-page path designed together, review the [lead magnet strategy service](/services/lead-magnet-strategy-build/).
+Return to the [Web Growth Academy](/blog/) for related conversion and measurement guides. If you need the capture, automation, and landing-page path designed together, review the [lead magnet strategy service](/services/lead-magnet-strategy-build/).

@@ -1,6 +1,6 @@
 ---
 title: "Best Web Hosting for a Small Business: Choose by Workload, Not Brand"
-seoTitle: "Best Web Hosting for Small Business: Selection Guide | Web Growth"
+seoTitle: "Best Web Hosting for Small Business Websites | Web Growth"
 primaryKeyword: "best website hosting for small business"
 searchIntent: "Commercial investigation - choose hosting based on website workload and operating needs"
 coverAlt: "Hosting decision matrix for brochure, lead generation, booking, and ecommerce websites"
@@ -114,7 +114,7 @@ Before migrating, capture:
 4. error logs and uptime incidents;
 5. plugin or application bottlenecks where applicable.
 
-Use the [website speed guide](/blog/how-to-make-your-website-load-fast) for the broader diagnostic sequence. WordPress owners can also follow the [slow WordPress audit](/blog/how-to-audit-slow-wordpress-site).
+Use the [website speed guide](/blog/how-to-make-your-website-load-fast/) for the broader diagnostic sequence. WordPress owners can also follow the [slow WordPress audit](/blog/how-to-audit-slow-wordpress-site/).
 
 ## Compare a shortlist without relying on review rankings
 
@@ -149,7 +149,7 @@ Document the results and the date. A single speed test is not proof of long-term
 
 The business should know how to retrieve its domain, DNS records, files, database, media, environment settings, and billing records. Identify any proprietary feature that will need replacement during migration.
 
-Keep the domain registration under business control even when the host offers a bundled domain. The [Namecheap setup guide](/blog/namecheap-domain-and-hosting-guide) explains how registrar, DNS, email, and hosting responsibilities can remain separate.
+Keep the domain registration under business control even when the host offers a bundled domain. The [Namecheap setup guide](/blog/namecheap-domain-and-hosting-guide/) explains how registrar, DNS, email, and hosting responsibilities can remain separate.
 
 ## Final selection checklist
 
@@ -162,4 +162,4 @@ Keep the domain registration under business control even when the host offers a 
 - Business-controlled export and migration are possible.
 - A representative site has passed launch tests.
 
-After choosing, use the [website launch checklist](/blog/website-launch-checklist-for-small-businesses) before directing customers to the new environment. Return to the [Web Growth Academy](/blog) for related planning and performance guides, or review [performance optimisation](/services/performance-optimisation/) if the current bottleneck needs diagnosis.
+After choosing, use the [website launch checklist](/blog/website-launch-checklist-for-small-businesses/) before directing customers to the new environment. Return to the [Web Growth Academy](/blog/) for related planning and performance guides, or review [performance optimisation](/services/performance-optimisation/) if the current bottleneck needs diagnosis.

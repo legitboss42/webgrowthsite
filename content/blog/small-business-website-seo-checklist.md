@@ -1,6 +1,6 @@
 ---
 title: "Small Business SEO Checklist: 12 Checks Before You Publish More Content"
-seoTitle: "Small Business SEO Checklist: 12 Practical Checks | Web Growth"
+seoTitle: "Small Business SEO Checklist: 12 Checks | Web Growth"
 primaryKeyword: "small business SEO checklist"
 searchIntent: "Informational - diagnose and prioritize small-business SEO work"
 coverAlt: "Small business owner reviewing a practical website SEO checklist"
@@ -115,11 +115,11 @@ Automated performance reports are useful, but they will not tell you that a form
 
 Start with the pages that receive search visits or paid traffic. Check oversized hero images, third-party scripts, web fonts, layout shifts, and server response time. Retest after each meaningful group of changes.
 
-The [website speed guide](/blog/how-to-make-your-website-load-fast) explains a practical diagnostic order. Do not replace hosting before confirming whether the page itself is carrying unnecessary weight.
+The [website speed guide](/blog/how-to-make-your-website-load-fast/) explains a practical diagnostic order. Do not replace hosting before confirming whether the page itself is carrying unnecessary weight.
 
 ## 8. Build contextual internal links
 
-Add links where they help the reader complete the next part of the task. A local visibility guide can point to the [Google Business Profile checklist](/blog/google-business-profile-optimization-checklist); a measurement section can point to the [tracking setup guide](/blog/website-tracking-setup-for-small-businesses).
+Add links where they help the reader complete the next part of the task. A local visibility guide can point to the [Google Business Profile checklist](/blog/google-business-profile-optimization-checklist/); a measurement section can point to the [tracking setup guide](/blog/website-tracking-setup-for-small-businesses/).
 
 Use descriptive anchor text. Avoid adding the same block of unrelated links to every article, and make sure each important service page is reachable through normal navigation or contextual links.
 
@@ -127,7 +127,7 @@ Use descriptive anchor text. Avoid adding the same block of unrelated links to e
 
 The business name, phone number, website, category, hours, and service area should agree across the website and Google Business Profile. Link to the correct contact or location page, and explain the real areas served without pretending to have offices that do not exist.
 
-For a fuller workflow, use the [local SEO and Google Maps guide](/blog/local-seo-for-small-business-google-maps-ranking-guide).
+For a fuller workflow, use the [local SEO and Google Maps guide](/blog/local-seo-for-small-business-google-maps-ranking-guide/).
 
 ## 10. Remove weak location and tag pages
 
@@ -164,4 +164,4 @@ Make a small set of attributable changes and record the date. This makes later c
 - Local business details are accurate.
 - Organic enquiries are measured by landing page.
 
-Return to the [Web Growth Academy](/blog) for related website, local SEO, and measurement guides. If you need the problems prioritized and implemented, review the [SEO service](/services/search-engine-optimisation/).
+Return to the [Web Growth Academy](/blog/) for related website, local SEO, and measurement guides. If you need the problems prioritized and implemented, review the [SEO service](/services/search-engine-optimisation/).

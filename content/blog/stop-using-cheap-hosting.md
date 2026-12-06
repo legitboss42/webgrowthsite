@@ -5,10 +5,7 @@ seoTitle: "When Cheap Hosting Hurts Your Website | Web Growth"
 primaryKeyword: "cheap hosting migration"
 searchIntent: "Informational - diagnose and improve website performance"
 coverAlt: "Business website hosting migration and performance planning guide"
-excerpt: >-
-  Hosting affects reliability, support options, and the amount of control you
-  have over a business website. This guide explains how to compare hosting and
-  plan a careful migration without assuming one provider fits every site.
+excerpt: "Hosting affects reliability, support and control. Learn how to compare providers and plan a careful migration without assuming one fits every site."
 date: 2026-02-12T00:00:00.000Z
 category: Performance
 tags:
@@ -215,10 +212,10 @@ If another managed provider meets those standards for your market, the same prot
 
 ## Related technical guides
 
-- [How To Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast)
-- [Best Website Hosting for Small Business Websites](/blog/best-web-hosting-for-small-business-websites)
-- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses)
-- [Website Tracking Setup for Small Businesses](/blog/website-tracking-setup-for-small-businesses)
+- [How To Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast/)
+- [Best Website Hosting for Small Business Websites](/blog/best-web-hosting-for-small-business-websites/)
+- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses/)
+- [Website Tracking Setup for Small Businesses](/blog/website-tracking-setup-for-small-businesses/)
 
 Ready to test a managed cloud setup?
 [Get $25 free Cloudways credit](https://www.cloudways.com/en/?id=2076084)

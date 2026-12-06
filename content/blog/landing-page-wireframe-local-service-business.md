@@ -203,6 +203,6 @@ Test with a real phone on mobile data and Wi-Fi. Submit a valid lead and deliber
 
 Review qualified enquiries and booked work by traffic source. A higher form count is not an improvement if most leads are outside the service area.
 
-For broader conversion principles, read [How to Build High-Converting Landing Pages](/blog/high-converting-landing-pages-guide), the [Service Homepage Conversion Audit](/blog/conversion-audit-checklist-service-homepage), and [How to Plan Website Copy Before Hiring a Developer](/blog/how-to-plan-website-copy-before-hiring-developer). More practical resources are in the [Web Growth Academy](/blog).
+For broader conversion principles, read [How to Build High-Converting Landing Pages](/blog/high-converting-landing-pages-guide/), the [Service Homepage Conversion Audit](/blog/conversion-audit-checklist-service-homepage/), and [How to Plan Website Copy Before Hiring a Developer](/blog/how-to-plan-website-copy-before-hiring-developer/). More practical resources are in the [Web Growth Academy](/blog/).
 
-For implementation support, see the [landing page design service](/services/landing-page-design).
+For implementation support, see the [landing page design service](/services/landing-page-design/).

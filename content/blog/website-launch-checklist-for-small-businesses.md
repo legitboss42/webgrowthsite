@@ -2,7 +2,7 @@
 title: >-
   Website Launch Checklist for Small Businesses (Avoid Expensive Mistakes on Day
   One)
-seoTitle: Website Launch Checklist for Small Businesses That Convert | Web Growth
+seoTitle: "Website Launch Checklist for Small Businesses | Web Growth"
 primaryKeyword: website launch checklist for small business
 searchIntent: Informational - plan and improve a small-business website
 coverAlt: >-
@@ -101,9 +101,9 @@ This guide gives you a practical launch checklist so your site goes live ready t
 
 ---
 
-If your homepage message is still weak, fix that first with the [homepage structure blueprint](/blog/homepage-structure-that-converts-visitors-into-customers).
+If your homepage message is still weak, fix that first with the [homepage structure blueprint](/blog/homepage-structure-that-converts-visitors-into-customers/).
 
-If you want the fastest done-for-you version of this process, the [website design in 48 hours offer](/launch) is built for businesses that need a clean launch path without dragging the project out.
+If you want the fastest done-for-you version of this process, the [website design in 48 hours offer](/launch/) is built for businesses that need a clean launch path without dragging the project out.
 
 ## Launch principle: ship outcomes, not files
 
@@ -145,9 +145,9 @@ Start here. Technical issues silently kill conversions.
 - CDN is configured
 - unused plugins and scripts are removed
 
-For deeper speed fixes, use the [Core Web Vitals guide](/blog/how-to-make-your-website-load-fast).
+For deeper speed fixes, use the [Core Web Vitals guide](/blog/how-to-make-your-website-load-fast/).
 
-If you have not sorted hosting yet, compare the [shared hosting offer](/hosting-offer) before launch day so your website starts on stronger footing.
+If you have not sorted hosting yet, compare the [shared hosting offer](/hosting-offer/) before launch day so your website starts on stronger footing.
 
 ### URL and indexing hygiene
 
@@ -211,7 +211,7 @@ SEO should be built into launch day, not "added later".
 - blog posts link to service pages
 - anchor text is descriptive, not "click here"
 
-Use this full [small business SEO checklist](/blog/small-business-website-seo-checklist) before publishing any major new page.
+Use this full [small business SEO checklist](/blog/small-business-website-seo-checklist/) before publishing any major new page.
 
 ### Local SEO (if location-based)
 
@@ -219,7 +219,7 @@ Use this full [small business SEO checklist](/blog/small-business-website-seo-ch
 - NAP (name, address, phone) is consistent
 - Google Business Profile link is visible
 
-For local visibility, follow the [Google Maps ranking guide](/blog/local-seo-for-small-business-google-maps-ranking-guide).
+For local visibility, follow the [Google Maps ranking guide](/blog/local-seo-for-small-business-google-maps-ranking-guide/).
 
 ---
 
@@ -346,9 +346,9 @@ Track daily for two weeks:
 - bounce behavior on key pages
 - ranking/indexing movement
 
-If traffic comes in but leads stay flat, use this fix guide: [Why your website is not getting leads](/blog/why-your-website-isnt-getting-leads).
+If traffic comes in but leads stay flat, use this fix guide: [Why your website is not getting leads](/blog/why-your-website-isnt-getting-leads/).
 
-If you would rather not manage launch day alone, [start your website](/launch) and use the fast launch flow instead of piecing the process together manually.
+If you would rather not manage launch day alone, [start your website](/launch/) and use the fast launch flow instead of piecing the process together manually.
 
 Small updates in week one often produce big gains by week four.
 
@@ -425,6 +425,6 @@ If you want ongoing launch checks and post-launch support, review the [website m
 
 ## Related reads
 
-- [Homepage Structure That Converts](/blog/homepage-structure-that-converts-visitors-into-customers)
-- [Small Business Website SEO Checklist](/blog/small-business-website-seo-checklist)
-- [How to Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast)
+- [Homepage Structure That Converts](/blog/homepage-structure-that-converts-visitors-into-customers/)
+- [Small Business Website SEO Checklist](/blog/small-business-website-seo-checklist/)
+- [How to Make Your Website Load Fast](/blog/how-to-make-your-website-load-fast/)

@@ -9,10 +9,7 @@ searchIntent: Informational - first-hand case study and implementation lessons
 coverAlt: >-
   Case Study: Rebuilding J Luxe Medical Aesthetics for Trust, Clarity, and a
   Stronger London Presence - practical Web Growth g
-excerpt: >-
-  A practical case study on rebuilding the J Luxe Medical Aesthetics website for
-  a London clinic that needed stronger trust, clearer treatment pages, and a
-  better path to enquiry.
+excerpt: "Case study: rebuilding the J Luxe Medical Aesthetics website for a London clinic, with stronger trust, clearer treatment pages and a better path to enquiry."
 date: 2026-02-13T00:00:00.000Z
 category: Case Study
 tags:
@@ -225,7 +222,7 @@ Borrow this sequence:
 3. Tighten service page structure before adding traffic.
 4. Review mobile readability and form flow every release.
 
-If you are planning a similar upgrade, use [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist) and [Homepage Structure for Service Businesses](/blog/homepage-structure-that-converts-visitors-into-customers) before final design sign-off.
+If you are planning a similar upgrade, use [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist/) and [Homepage Structure for Service Businesses](/blog/homepage-structure-that-converts-visitors-into-customers/) before final design sign-off.
 
 ## Final takeaway
 
@@ -247,6 +244,6 @@ The [website redesign service](/services/website-redesign/) applies this evidenc
 
 ## Related guides and next step
 
-- [Website Redesign Cost Breakdown Nigeria](/blog/website-redesign-cost-breakdown-nigeria)
-- [Conversion Audit Checklist Service Homepage](/blog/conversion-audit-checklist-service-homepage)
-- [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist)
+- [Website Redesign Cost Breakdown Nigeria](/blog/website-redesign-cost-breakdown-nigeria/)
+- [Conversion Audit Checklist Service Homepage](/blog/conversion-audit-checklist-service-homepage/)
+- [Small Business Website Redesign Checklist](/blog/small-business-website-redesign-checklist/)

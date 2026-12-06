@@ -1,15 +1,12 @@
 ---
 title: 'Launch Week Checklist and First 7 Days: SEO, QA, and Post-Launch Monitoring'
-seoTitle: Launch Week Checklist and First 7 Days for SEO QA | Web Growth
+seoTitle: "Launch Week Checklist: First 7 Days SEO QA | Web Growth"
 primaryKeyword: website launch week checklist
 searchIntent: Informational - first-hand case study and implementation lessons
 coverAlt: >-
   Launch Week Checklist and First 7 Days: SEO, QA, and Post-Launch Monitoring -
   practical Web Growth guide visual
-excerpt: >-
-  Part 7 of the J Luxe rebuild series: the exact website launch checklist, SEO
-  QA routine, analytics checks, and first 7-day monitoring process used to avoid
-  launch-week chaos.
+excerpt: "Part 7 of the J Luxe rebuild series: the website launch checklist, SEO QA routine, analytics checks and first 7-day monitoring process we used."
 date: 2026-02-24T00:00:00.000Z
 category: Series
 tags:
@@ -76,7 +73,7 @@ methodologyNote: >-
 
 # Launch Week Checklist and First 7 Days (Part 7)
 
-![Website launch operations board showing redirects, QA checks, analytics validation, indexing tasks, and first-week monitoring workflow](/images/blog/jluxe-series-launch-week-cover.webp)
+![Website launch operations board: redirects, QA checks, analytics validation, indexing tasks and first-week monitoring](/images/blog/jluxe-series-launch-week-cover.webp)
 
 Most website rebuilds do not fail during design.
 
@@ -94,12 +91,12 @@ That is why launch week needs a system.
 
 In this J Luxe rebuild series, we have already covered strategy, audit logic, migration safety, service page conversion, premium design, and technical architecture:
 
-- [Why We Rebuilt, Not Redesigned (Part 1)](/blog/01-why-we-rebuilt-not-redesigned)
-- [The Audit That Created the Roadmap (Part 2)](/blog/02-the-audit-that-created-the-roadmap)
-- [SEO Migration Without Losing Traffic (Part 3)](/blog/03-seo-migration-without-losing-traffic)
-- [Writing Service Pages That Convert (Part 4)](/blog/04-writing-service-pages-that-convert)
-- [Premium Design Without Slow Pages (Part 5)](/blog/05-premium-design-without-slow-pages)
-- [Next.js Architecture and Build Decisions (Part 6)](/blog/06-nextjs-architecture-and-build-decisions)
+- [Why We Rebuilt, Not Redesigned (Part 1)](/blog/01-why-we-rebuilt-not-redesigned/)
+- [The Audit That Created the Roadmap (Part 2)](/blog/02-the-audit-that-created-the-roadmap/)
+- [SEO Migration Without Losing Traffic (Part 3)](/blog/03-seo-migration-without-losing-traffic/)
+- [Writing Service Pages That Convert (Part 4)](/blog/04-writing-service-pages-that-convert/)
+- [Premium Design Without Slow Pages (Part 5)](/blog/05-premium-design-without-slow-pages/)
+- [Next.js Architecture and Build Decisions (Part 6)](/blog/06-nextjs-architecture-and-build-decisions/)
 
 Part 7 is the operating layer.
 
@@ -598,7 +595,7 @@ Use this before and during your next launch.
 This should be a shared checklist, not one person's memory.
 
 For broader reference, pair this with:
-[Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses).
+[Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses/).
 
 ---
 
@@ -670,7 +667,7 @@ Ongoing checks can be handled through the [website maintenance service](/service
 
 ## Related reads
 
-- [Next.js Architecture and Build Decisions (Part 6)](/blog/06-nextjs-architecture-and-build-decisions)
-- [SEO Migration Without Losing Traffic (Part 3)](/blog/03-seo-migration-without-losing-traffic)
-- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses)
-- [J Luxe Website Rebuild Series: 8-Part Announcement](/blog/jluxe-website-redesign-series-announcement)
+- [Next.js Architecture and Build Decisions (Part 6)](/blog/06-nextjs-architecture-and-build-decisions/)
+- [SEO Migration Without Losing Traffic (Part 3)](/blog/03-seo-migration-without-losing-traffic/)
+- [Website Launch Checklist for Small Businesses](/blog/website-launch-checklist-for-small-businesses/)
+- [J Luxe Website Rebuild Series: 8-Part Announcement](/blog/jluxe-website-redesign-series-announcement/)
