@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import PremiumButton from "@/components/platform/PremiumButton";
 import type { PublicToolSlug } from "@/lib/tools";
 
@@ -116,6 +117,45 @@ function CopyButton({ text, label = "Copy summary" }: { text: string; label?: st
     >
       {copied ? "Copied" : label}
     </button>
+  );
+}
+
+function ToolResultCta({
+  headline,
+  body,
+  primaryLabel = "Request a website review",
+  primaryHref = "/contact/",
+  secondaryLabel,
+  secondaryHref,
+  tone = "light",
+}: {
+  headline: string;
+  body: string;
+  primaryLabel?: string;
+  primaryHref?: string;
+  secondaryLabel?: string;
+  secondaryHref?: string;
+  tone?: "light" | "dark";
+}) {
+  const dark = tone === "dark";
+  return (
+    <div className={["rounded-2xl border p-5", dark ? "border-white/15 bg-white/5" : "border-blue-100 bg-blue-50/40"].join(" ")}>
+      <p className={["text-sm font-semibold", dark ? "text-white" : "text-slate-950"].join(" ")}>{headline}</p>
+      <p className={["mt-2 text-sm leading-7", dark ? "text-slate-300" : "text-slate-600"].join(" ")}>{body}</p>
+      <div className="mt-4 flex flex-wrap gap-3">
+        <Link href={primaryHref} className="tools-button tools-button-primary">
+          {primaryLabel}
+        </Link>
+        {secondaryLabel && secondaryHref ? (
+          <Link
+            href={secondaryHref}
+            className={["tools-button", dark ? "tools-button-secondary" : "border-slate-200 bg-white text-slate-700 hover:border-blue-200 hover:text-blue-700"].join(" ")}
+          >
+            {secondaryLabel}
+          </Link>
+        ) : null}
+      </div>
+    </div>
   );
 }
 
@@ -287,6 +327,17 @@ function UrlAuditTool({
                 </div>
               </div>
             ) : null}
+
+            <ToolResultCta
+              headline={mode === "homepage" ? "Missing pieces? That's fixable." : "Close the gaps before you apply."}
+              body={
+                mode === "homepage"
+                  ? "A review turns this score into a prioritized fix list — and we can do the fixing for you."
+                  : "A content and trust review shows exactly what to fix before your AdSense application is at risk."
+              }
+              secondaryLabel="See website audit"
+              secondaryHref="/services/website-audit/"
+            />
           </div>
         ) : (
           <p className="text-sm leading-7 text-slate-600">
@@ -390,6 +441,12 @@ function MetaDescriptionGenerator() {
           <div className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-sm leading-7 text-slate-600">
             Aim for natural language first. Use the keyword once, foreground the real value, and avoid stuffing multiple offers into one snippet.
           </div>
+          <ToolResultCta
+            headline="Meta descriptions are the start, not the strategy."
+            body="Rankings come from titles, structure, and pages that deserve to rank. A review checks all of it."
+            secondaryLabel="See SEO services"
+            secondaryHref="/services/search-engine-optimisation/"
+          />
         </div>
       </Card>
     </div>
@@ -490,6 +547,14 @@ function WebsiteCostCalculator() {
               </div>
             ))}
           </div>
+          <ToolResultCta
+            tone="dark"
+            headline="Know the real number before you commit."
+            body="Send your scope and get a firm quote — no guesswork, no surprise invoices."
+            primaryLabel="Get a fixed quote"
+            secondaryLabel="See pricing"
+            secondaryHref="/pricing/"
+          />
         </div>
       </Card>
     </div>
@@ -637,6 +702,12 @@ function HomepageChecklist() {
                 </div>
               ))}
           </div>
+          <ToolResultCta
+            headline="Missing items? That's fixable."
+            body="A review turns your score into a prioritized fix list — or we rebuild the parts that hold back leads."
+            secondaryLabel="See website audit"
+            secondaryHref="/services/website-audit/"
+          />
         </div>
       </Card>
     </div>
@@ -739,6 +810,13 @@ function AdSenseReadinessChecker() {
                 ? "The site may be directionally okay, but still has visible approval risks. Close the missing trust and quality gaps before applying."
                 : "The site is not ready yet. Fix content quality, trust surfaces, and navigation before spending time on an application."}
           </div>
+          <ToolResultCta
+            tone="dark"
+            headline="Gaps left? Close them before you apply."
+            body="A content and trust review pinpoints exactly what to fix first — before your application is at risk."
+            secondaryLabel="See website audit"
+            secondaryHref="/services/website-audit/"
+          />
         </div>
       </Card>
     </div>
@@ -808,6 +886,13 @@ function WebsiteLaunchChecklist() {
           <div className="rounded-[1.5rem] border border-slate-200 bg-white p-5 text-sm leading-7 text-slate-600">
             Launches go wrong when teams assume the basics are obvious. This checklist is meant to slow that down and catch avoidable SEO, trust, and tracking errors before go-live.
           </div>
+          <ToolResultCta
+            headline="Launching soon? Don't launch blind."
+            body="A pre-launch QA review catches the SEO, tracking, and trust errors that quietly cost leads."
+            primaryLabel="Book a launch review"
+            secondaryLabel="See website audit"
+            secondaryHref="/services/website-audit/"
+          />
         </div>
       </Card>
     </div>
@@ -911,6 +996,13 @@ function SitemapValidator() {
                 ))}
               </ul>
             </div>
+
+            <ToolResultCta
+              headline="Sitemap issues found?"
+              body="Technical SEO is where sites quietly lose rankings. We fix sitemaps, structure, and indexation end to end."
+              secondaryLabel="See SEO services"
+              secondaryHref="/services/search-engine-optimisation/"
+            />
           </div>
         ) : (
           <p className="text-sm leading-7 text-slate-600">
