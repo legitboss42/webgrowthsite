@@ -52,7 +52,7 @@ export const SOLUTION_PAGE_CONFIGS: Record<string, SolutionPageConfig> = {
     slug: "local-business",
     path: "/local-business/",
     title: "Local Business Website Design",
-    seoTitle: "Local Business Website Design | Web Growth",
+    seoTitle: "Local Business Website Design Services | Web Growth",
     metaDescription:
       "Website strategy and design direction for local businesses that need clearer services, stronger trust, and easier calls, WhatsApp enquiries, and bookings.",
     keywords: [

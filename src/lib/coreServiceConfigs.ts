@@ -138,7 +138,7 @@ export const CORE_SERVICE_PAGES: Record<string, ServicePageInput> = {
     title: "Landing Page Design",
     slug: "landing-page-design",
     serviceParam: "Landing Page Design",
-    seoTitle: "Landing Page Design Service | Web Growth",
+    seoTitle: "Landing Page Design Services | Web Growth",
     seoDescription:
       "Landing page design for campaigns and offers that need better message match, stronger trust, and more qualified conversions from paid or outbound traffic.",
     metaDescription:
@@ -694,7 +694,7 @@ export const CORE_SERVICE_PAGES: Record<string, ServicePageInput> = {
     title: "Website Audit and Consultation",
     slug: "website-audit",
     serviceParam: "Website Audit & Consultation",
-    seoTitle: "Website Audit Service: SEO, UX and Conversion | Web Growth",
+    seoTitle: "Website Audit Services: SEO, UX & Conversion | Web Growth",
     seoDescription:
       "Website audit service for businesses that need a practical diagnosis of SEO, trust, speed, mobile UX, and conversion blockers before bigger website changes.",
     metaDescription:

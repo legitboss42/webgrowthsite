@@ -21,7 +21,7 @@ import EditorialTrustNote from "@/components/EditorialTrustNote";
 import { getAuthorProfile } from "@/lib/authors";
 import { getPost, getPosts, getRelatedGuidesForPost, isPublicBlogSlug, type Post } from "@/lib/posts";
 import routeGovernance from "@/lib/route-governance.json";
-import { buildArticleSchema, buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
+import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema, buildPageMetadata } from "@/lib/seo";
 import { absoluteUrl, DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -199,6 +199,8 @@ export default async function BlogPostPage({
     { name: post.title, path: `/blog/${post.slug}` },
   ]);
 
+  const faqSchema = buildFaqSchema(post.faq, canonicalUrl);
+
   const hasEnhancedBlocks =
     Boolean(post.topic) ||
     Boolean(post.difficulty) ||
@@ -218,7 +220,9 @@ export default async function BlogPostPage({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify([articleSchema, breadcrumbSchema]),
+          __html: JSON.stringify(
+            [articleSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])]
+          ),
         }}
       />
 

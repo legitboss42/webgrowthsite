@@ -98,7 +98,7 @@ export default function ApprovedHomepage() {
           <div className="approved-hero-copy">
             <p className="approved-kicker" data-home-hero>Design &middot; Growth &middot; Monetization</p>
             <h1 id="homepage-hero-title" data-home-hero>
-              Websites that <span>earn</span>.
+              Web Growth builds websites that <span>earn</span>.
             </h1>
             <p className="approved-lede" data-home-hero>
               Web Growth builds premium websites and growth systems designed to earn attention, trust, and enquiries,

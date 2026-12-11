@@ -5,7 +5,7 @@ const pageDescription =
   "Web Growth helps businesses build better websites, improve search visibility, increase enquiries, and monetize with services, tools, and practical guides.";
 
 export const metadata = buildPageMetadata({
-  title: "Build, Grow, and Monetize Your Website | Web Growth",
+  title: "Web Growth | Website Design, SEO & Maintenance Services",
   description: pageDescription,
   path: "/",
   keywords: [

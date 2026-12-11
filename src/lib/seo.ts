@@ -178,6 +178,27 @@ export function buildArticleSchema({
   };
 }
 
+export function buildFaqSchema(
+  faqs: Array<{ question: string; answer: string }>,
+  pageUrl: string
+) {
+  if (faqs.length === 0) return null;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${absoluteUrl(pageUrl)}#faq`,
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+}
+
 export function buildPersonSchema(author: AuthorProfile) {
   const profileUrl = absoluteUrl(author.profileUrl || "/about");
 
