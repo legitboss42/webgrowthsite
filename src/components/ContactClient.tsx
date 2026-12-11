@@ -136,6 +136,7 @@ export default function ContactClient({ directDeliveryConfigured }: ContactClien
   const [statusMsg, setStatusMsg] = useState("");
   const [turnstileToken, setTurnstileToken] = useState("");
   const [turnstileResetKey, setTurnstileResetKey] = useState(0);
+  const [honeypot, setHoneypot] = useState("");
 
   const turnstileSiteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || "";
   const isTurnstileEnabled = Boolean(turnstileSiteKey);
@@ -221,6 +222,7 @@ export default function ContactClient({ directDeliveryConfigured }: ContactClien
           formType: "website_review_request",
           subject: `Website Review Request - ${payload.helpNeeded}`,
           turnstileToken: turnstileToken || undefined,
+          companyWebsite: honeypot || undefined,
           fields: {
             name: payload.name,
             email: payload.email,
@@ -269,6 +271,7 @@ export default function ContactClient({ directDeliveryConfigured }: ContactClien
       fireGtagEvent("generate_lead", { ...analyticsPayload, method: "website_form" });
 
       setValues(INITIAL_VALUES);
+      setHoneypot("");
       setTurnstileResetKey((current) => current + 1);
 
       window.setTimeout(() => {
@@ -534,6 +537,23 @@ export default function ContactClient({ directDeliveryConfigured }: ContactClien
             rate limiting, and WhatsApp is available if you need a faster route.
           </p>
         )}
+
+        {/*
+          Honeypot. Hidden from sight and from assistive technology, never
+          autofilled, and excluded from the tab order, so only a script fills it.
+        */}
+        <div className="automation-honeypot" aria-hidden="true">
+          <label htmlFor="contact-companyWebsite">Company website</label>
+          <input
+            id="contact-companyWebsite"
+            name="companyWebsite"
+            type="text"
+            tabIndex={-1}
+            autoComplete="off"
+            value={honeypot}
+            onChange={(event) => setHoneypot(event.target.value)}
+          />
+        </div>
 
         <button
           type="submit"

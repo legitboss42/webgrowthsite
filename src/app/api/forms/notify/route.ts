@@ -23,6 +23,7 @@ type NotifyBody = {
   subject?: string;
   fields?: Record<string, unknown>;
   turnstileToken?: string;
+  companyWebsite?: string;
 };
 
 function prettifyKey(value: string) {
@@ -83,6 +84,14 @@ export async function POST(req: Request) {
     }
 
     const body = (await req.json()) as NotifyBody;
+
+    // Honeypot. Only a script fills the hidden field. Respond as if accepted
+    // rather than revealing the trap, but send nothing.
+    const honeypot = sanitizeText(body.companyWebsite, 200);
+    if (honeypot) {
+      console.warn("[forms-notify] honeypot triggered");
+      return NextResponse.json({ ok: true }, { status: 200 });
+    }
 
     const formType = sanitizeText(body.formType, 64) || "website_form";
     const subject =
