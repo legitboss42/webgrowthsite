@@ -87,6 +87,8 @@ The build is SSR-first: every heading, card, FAQ, and internal link is server-re
 - Scroll reveals fade up 14px from a 4px blur on cubic-bezier(0.22, 1, 0.36, 1).
 - SSR-first with null-rendering interaction islands; content never depends on JS.
 
+**Direction seed:** the world is pinned by the owner across the approved 14-mockup redesign (`_redesign-mockups/`, owner-approved renders). Each build phase freezes its comp as the approved artifact: AI-Setup comp `.impeccable/reference/aisetup-1440-full.png` (1440x8326), approval record `.impeccable/build/approved-comp.json` (sha256 sidecar), homepage comp `.impeccable/reference/1440x900-full.png`, services comp `.impeccable/reference/services-1440-full.png`. Shipped tokens in this document supersede mockup hexes where they differ; per-mockup section padding is superseded by the `--ks-section-pad` cadence below. The mono uppercase micro-label voice (ledger annotations) is part of the owner-pinned world; see the build-phase notes for the craft-floor disposition recorded on each surface.
+
 ## Colors
 
 The palette is a strict six-stop world: obsidian grounds, a navy ledger ramp, one antique gold silk family, and a two-step text ramp. Everything derives from the canonical tokens in `src/app/globals.css`.

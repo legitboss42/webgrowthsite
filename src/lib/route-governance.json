@@ -1218,6 +1218,12 @@
       "reason": "Service hub"
     },
     {
+      "path": "/services/ai-setup-for-businesses/",
+      "status": "INDEX",
+      "sitemap": true,
+      "reason": "Flagship practical AI setup service page (mockup 03 rebuild)"
+    },
+    {
       "path": "/services/analytics-tracking-setup/",
       "status": "INDEX",
       "sitemap": true,

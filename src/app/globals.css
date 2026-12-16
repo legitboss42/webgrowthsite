@@ -7582,7 +7582,8 @@ textarea.automation-control {
   .status-pulse,
   .wave-bar,
   .typing-dot,
-  .beam-pulse {
+  .beam-pulse,
+  .progress-sweep {
     animation: none;
   }
 }
@@ -7656,6 +7657,15 @@ textarea.automation-control {
 
 .fade-slide-in {
   animation: wg-fade-slide-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes wg-progress-sweep {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(350%); }
+}
+
+.progress-sweep {
+  animation: wg-progress-sweep 4.2s linear infinite;
 }
 
 /* FAQ accordion (native details, no JS required) */
