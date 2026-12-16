@@ -5,10 +5,9 @@ import { useEffect } from "react";
 /**
  * Motion controller for the /automation page.
  *
- * Intentionally does NOT reuse HomeMotion: that component is scoped to
- * `.approved-homepage`, drives GSAP timelines against `[data-home-*]` hooks, and
- * its cleanup strips the global motion classes. Reusing it would mean editing a
- * shared homepage file.
+ * The homepage motion lives in its own island (SectionReveals) scoped to the
+ * approved-homepage markup; the automation page keeps a self-contained copy so
+ * neither page has to edit a shared component to animate.
  *
  * All animation here is plain CSS keyframes. This component only decides *when*
  * they run:

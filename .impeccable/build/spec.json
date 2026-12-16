@@ -1,0 +1,1167 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-12-16T06:12:28.244Z",
+  "comp": ".impeccable/reference/services-1440-full.png",
+  "warnings": [
+    "region header: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region hero-studio: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region ambient-bg: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region ambient-bg: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region scope-compare: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)"
+  ],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 1440,
+    "height": 8772
+  },
+  "aspect": 0.1642,
+  "orientation": "portrait",
+  "palette": [
+    {
+      "hex": "#08090d",
+      "coverage": 0.9753
+    },
+    {
+      "hex": "#f8f8e8",
+      "coverage": 0.0087
+    },
+    {
+      "hex": "#2a2d25",
+      "coverage": 0.0069
+    },
+    {
+      "hex": "#8c9aa8",
+      "coverage": 0.0052
+    },
+    {
+      "hex": "#182848",
+      "coverage": 0.0038
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0026,
+      "strength": 0.2453
+    },
+    {
+      "y": 0.0385,
+      "strength": 0.4338
+    },
+    {
+      "y": 0.0628,
+      "strength": 0.2948
+    },
+    {
+      "y": 0.1192,
+      "strength": 0.7524
+    },
+    {
+      "y": 0.1615,
+      "strength": 0.4655
+    },
+    {
+      "y": 0.1872,
+      "strength": 0.4951
+    },
+    {
+      "y": 0.2269,
+      "strength": 0.3874
+    },
+    {
+      "y": 0.291,
+      "strength": 0.5079
+    },
+    {
+      "y": 0.3295,
+      "strength": 0.5226
+    },
+    {
+      "y": 0.3769,
+      "strength": 0.5389
+    },
+    {
+      "y": 0.4167,
+      "strength": 0.711
+    },
+    {
+      "y": 0.4808,
+      "strength": 0.6141
+    },
+    {
+      "y": 0.5128,
+      "strength": 0.4061
+    },
+    {
+      "y": 0.5667,
+      "strength": 0.5209
+    },
+    {
+      "y": 0.5897,
+      "strength": 0.3877
+    },
+    {
+      "y": 0.6462,
+      "strength": 0.5837
+    },
+    {
+      "y": 0.6692,
+      "strength": 0.333
+    },
+    {
+      "y": 0.7192,
+      "strength": 0.4888
+    },
+    {
+      "y": 0.7615,
+      "strength": 0.4107
+    },
+    {
+      "y": 0.8244,
+      "strength": 0.4721
+    },
+    {
+      "y": 0.8654,
+      "strength": 0.5761
+    },
+    {
+      "y": 0.909,
+      "strength": 0.5194
+    },
+    {
+      "y": 0.9346,
+      "strength": 0.2631
+    },
+    {
+      "y": 0.9705,
+      "strength": 0.3051
+    }
+  ],
+  "regions": [
+    {
+      "id": "header",
+      "kind": "chrome",
+      "note": "sticky glass header bar: real site wordmark /images/brand/web-growth-logo.webp (owner decision, NOT the mockup crest lockup), nav (Services, AI Setup, Pricing, Case Studies, Free Tools, Academy, About) + gold Book a Review CTA. Shared shipped header reused verbatim from the homepage rebuild",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.0092
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 81
+      },
+      "aspect": 17.7778,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.9463
+        },
+        {
+          "hex": "#bea26b",
+          "coverage": 0.0385
+        },
+        {
+          "hex": "#232313",
+          "coverage": 0.0069
+        },
+        {
+          "hex": "#987f48",
+          "coverage": 0.0052
+        },
+        {
+          "hex": "#2f3131",
+          "coverage": 0.0032
+        }
+      ],
+      "detail": {
+        "energy": 17.4462
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "hero-text",
+      "kind": "text",
+      "note": "left hero column: mono eyebrow badge 'Web Design | SEO | Practical AI Setup', H1 'Website, SEO, and AI Automation Services Built Around Real Business Work.', lead paragraph, primary gold CTA 'Request a Website and AI Review' + secondary 'Explore AI Setup' with Flagship tag, three checkmark trust rows (1 focused workflow / 100% client account ownership / human approval)",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.0165,
+        "w": 0.3354,
+        "h": 0.0655
+      },
+      "px": {
+        "x": 112,
+        "y": 145,
+        "w": 483,
+        "h": 575
+      },
+      "aspect": 0.84,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.7783
+        },
+        {
+          "hex": "#122238",
+          "coverage": 0.0821
+        },
+        {
+          "hex": "#f6f5e5",
+          "coverage": 0.0644
+        },
+        {
+          "hex": "#ceb37b",
+          "coverage": 0.0403
+        },
+        {
+          "hex": "#a88c58",
+          "coverage": 0.0349
+        }
+      ],
+      "detail": {
+        "energy": 41.7553
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 46,
+          "capHeightPx": 32.6,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7385,
+          "advTall": 0.7692,
+          "advX": 0.7385,
+          "gap": 0.0923,
+          "xRatio": 0.7692,
+          "stemW": 0.2157,
+          "contrast": 1.3023,
+          "serif": 1,
+          "densTall": 0.5736,
+          "densX": 0.6035,
+          "weight": 0.5736
+        },
+        "widthClass": "wide",
+        "weightClass": "bold",
+        "chosen": {
+          "family": "Mozilla Headline",
+          "weight": 700,
+          "fontSizePx": 48,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 57,
+            "capHeightPx": 32.5,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.7385,
+            "advTall": 0.7385,
+            "advX": 0.7385,
+            "gap": 0.0923,
+            "xRatio": 0.7692,
+            "stemW": 0.2135,
+            "contrast": 1.3014,
+            "serif": 1,
+            "densTall": 0.5994,
+            "densX": 0.6173,
+            "weight": 0.5994
+          },
+          "stamp": "bbe7657b1d55"
+        }
+      }
+    },
+    {
+      "id": "hero-studio",
+      "kind": "chrome",
+      "note": "Service Path Diagnostic Studio glass panel: header row with Live Routing label, five selectable bottleneck rows (Leads wait hours on WhatsApp and web forms / website looks dated / no tracking / manual quoting / no follow-up), each routing to a service card; footer ticker '1 workflow live in 1 to 2 weeks | Human review enabled' + 'Jump to Pillar 01' link. Interactive client island, SSR renders the list",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.441,
+        "y": 0.021,
+        "w": 0.4813,
+        "h": 0.0568
+      },
+      "px": {
+        "x": 635,
+        "y": 184,
+        "w": 693,
+        "h": 498
+      },
+      "aspect": 1.3916,
+      "palette": [
+        {
+          "hex": "#080818",
+          "coverage": 0.8933
+        },
+        {
+          "hex": "#182848",
+          "coverage": 0.0652
+        },
+        {
+          "hex": "#1d2522",
+          "coverage": 0.0247
+        },
+        {
+          "hex": "#eeece2",
+          "coverage": 0.0105
+        },
+        {
+          "hex": "#5a5a52",
+          "coverage": 0.0062
+        }
+      ],
+      "detail": {
+        "energy": 16.2834
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "ambient-bg",
+      "kind": "chrome",
+      "note": "single fixed WebGL2 ambient canvas + grain overlay shared with the homepage rebuild, code-drawn at runtime, covers the full page behind all sections",
+      "grid": null,
+      "codeDrawn": true,
+      "container": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 8772
+      },
+      "aspect": 0.1642,
+      "palette": [
+        {
+          "hex": "#08090d",
+          "coverage": 0.9753
+        },
+        {
+          "hex": "#f8f8e8",
+          "coverage": 0.0087
+        },
+        {
+          "hex": "#2a2d25",
+          "coverage": 0.0069
+        },
+        {
+          "hex": "#8c9aa8",
+          "coverage": 0.0052
+        },
+        {
+          "hex": "#182848",
+          "coverage": 0.0038
+        }
+      ],
+      "detail": {
+        "energy": 13.2686
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "dir-header",
+      "kind": "text",
+      "note": "gold hairline divider, then directory header row: left eyebrow 'COMPLETE SERVICE ARCHITECTURE' + H2 'Practical AI Setup, Conversion Websites, and SEO Services Under One Roof' (max-w-2xl), right 4-button filter tablist pill bar (All 18 Services / 01. AI Setup & Automation (6) / 02. Websites & Redesign (6) / 03. SEO, Speed & Care (6)) that dims and reorders pillar groups while keeping all 18 links crawlable",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.104,
+        "w": 0.8444,
+        "h": 0.0206
+      },
+      "px": {
+        "x": 112,
+        "y": 912,
+        "w": 1216,
+        "h": 181
+      },
+      "aspect": 6.7182,
+      "palette": [
+        {
+          "hex": "#08080b",
+          "coverage": 0.8986
+        },
+        {
+          "hex": "#f6f5e6",
+          "coverage": 0.0508
+        },
+        {
+          "hex": "#353426",
+          "coverage": 0.026
+        },
+        {
+          "hex": "#1a2947",
+          "coverage": 0.0154
+        },
+        {
+          "hex": "#a5adb6",
+          "coverage": 0.0092
+        }
+      ],
+      "detail": {
+        "energy": 34.1379
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 56,
+          "capHeightPx": 25.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7059,
+          "advTall": 0.7451,
+          "advX": 0.7059,
+          "gap": 0.0784,
+          "xRatio": 0.7451,
+          "stemW": 0.207,
+          "contrast": 1.2462,
+          "serif": 1,
+          "densTall": 0.5538,
+          "densX": 0.5946,
+          "weight": 0.5538
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "pillar-01-ai",
+      "kind": "text",
+      "note": "PILLAR 01 / FLAGSHIP 'AI Setup and Business Automation, 6 Specialized Services': full-width flagship card for AI Setup for Businesses (gold border, gold CTA 'Explore service', mono note '100% owned inside your private accounts'), then a 3-col grid of 5 supporting tilt cards (Business Automation, WhatsApp AI Agents, AI Receptionist/Lead Qualifier, Custom GPT/Internal Knowledge, AI Voice/Phone follow-up style services per mockup), then a full-width note strip 'Note on Services vs. Software' clarifying done-for-you custom work vs the upcoming self-serve platform",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.1301,
+        "w": 0.8444,
+        "h": 0.1352
+      },
+      "px": {
+        "x": 112,
+        "y": 1141,
+        "w": 1216,
+        "h": 1186
+      },
+      "aspect": 1.0253,
+      "palette": [
+        {
+          "hex": "#080912",
+          "coverage": 0.9456
+        },
+        {
+          "hex": "#2b2c27",
+          "coverage": 0.0235
+        },
+        {
+          "hex": "#c0a670",
+          "coverage": 0.0125
+        },
+        {
+          "hex": "#8996a4",
+          "coverage": 0.0119
+        },
+        {
+          "hex": "#f7f7e7",
+          "coverage": 0.0065
+        }
+      ],
+      "detail": {
+        "energy": 15.8295
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 6,
+          "glyphs": 433,
+          "capHeightPx": 14.3,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5032,
+          "advTall": 0.9247,
+          "advX": 0.499,
+          "gap": 0.0944,
+          "xRatio": 0.6156,
+          "stemW": 0.1281,
+          "contrast": 1.113,
+          "serif": 0.9065,
+          "densTall": 0.6891,
+          "densX": 0.5172,
+          "weight": 0.6891
+        },
+        "widthClass": "condensed",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "pillar-02-websites",
+      "kind": "text",
+      "note": "PILLAR 02 / CONVERSION 'Websites, Redesign and Conversion, 6 Website Services': 3-col grid of 6 service cards numbered 07-12 (Business Website Design, Landing Page that Converts, Website Redesign, E-commerce Website, Local/Service Business Website, Website Care/Maintenance style per mockup), each card has mono number+category, title, copy, meta row and link",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.2726,
+        "w": 0.8444,
+        "h": 0.0791
+      },
+      "px": {
+        "x": 112,
+        "y": 2391,
+        "w": 1216,
+        "h": 694
+      },
+      "aspect": 1.7522,
+      "palette": [
+        {
+          "hex": "#080912",
+          "coverage": 0.9518
+        },
+        {
+          "hex": "#282925",
+          "coverage": 0.025
+        },
+        {
+          "hex": "#8d99a8",
+          "coverage": 0.0102
+        },
+        {
+          "hex": "#f7f7e8",
+          "coverage": 0.0073
+        },
+        {
+          "hex": "#606979",
+          "coverage": 0.0057
+        }
+      ],
+      "detail": {
+        "energy": 16.5436
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 6,
+          "glyphs": 587,
+          "capHeightPx": 11.8,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5773,
+          "advTall": 0.5772,
+          "advX": 0.6076,
+          "gap": 0.0912,
+          "xRatio": 0.7235,
+          "stemW": 0.1402,
+          "contrast": 1.1309,
+          "serif": 0.6598,
+          "densTall": 0.5742,
+          "densX": 0.5068,
+          "weight": 0.5742
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "pillar-03-seo",
+      "kind": "text",
+      "note": "PILLAR 03 / GROWTH INFRASTRUCTURE 'SEO, Speed, Tracking and Ongoing Care, 6 Growth Services': 3-col grid of 6 service cards numbered 13-18 (SEO, Technical SEO/Speed, Analytics Tracking Setup, Content System, Local SEO/Maps, Ongoing Growth Care style per mockup)",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.359,
+        "w": 0.8444,
+        "h": 0.0801
+      },
+      "px": {
+        "x": 112,
+        "y": 3149,
+        "w": 1216,
+        "h": 703
+      },
+      "aspect": 1.7297,
+      "palette": [
+        {
+          "hex": "#080912",
+          "coverage": 0.9463
+        },
+        {
+          "hex": "#282926",
+          "coverage": 0.0295
+        },
+        {
+          "hex": "#8f99a6",
+          "coverage": 0.0114
+        },
+        {
+          "hex": "#f7f7e8",
+          "coverage": 0.0083
+        },
+        {
+          "hex": "#666d7d",
+          "coverage": 0.0045
+        }
+      ],
+      "detail": {
+        "energy": 17.7768
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 4,
+          "glyphs": 319,
+          "capHeightPx": 14.9,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.4694,
+          "advTall": 0.9242,
+          "advX": 0.4361,
+          "gap": 0.0883,
+          "xRatio": 0.5557,
+          "stemW": 0.1421,
+          "contrast": 1.1498,
+          "serif": 0.9251,
+          "densTall": 0.6617,
+          "densX": 0.5392,
+          "weight": 0.6617
+        },
+        "widthClass": "condensed",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "scope-compare",
+      "kind": "control",
+      "note": "RIGHT-SIZED SCOPE section: H2 'Start With One Focused Workflow or Build a Connected Growth System' + sub; right-aligned 3-way snapshot toggle (Single Workflow / Start Split 50-50 / Connected Growth System); drag compare slider 1216x400 with two panes (Option A: Single Workflow or Service Start, Option B: Connected Website + AI System Unified Growth Stack) and a 2px gold divider handle. Interactive client island over SSR content",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.4684,
+        "w": 0.8444,
+        "h": 0.0689
+      },
+      "px": {
+        "x": 112,
+        "y": 4109,
+        "w": 1216,
+        "h": 604
+      },
+      "aspect": 2.0132,
+      "palette": [
+        {
+          "hex": "#080b11",
+          "coverage": 0.9464
+        },
+        {
+          "hex": "#3e382f",
+          "coverage": 0.0271
+        },
+        {
+          "hex": "#f8f8e8",
+          "coverage": 0.0134
+        },
+        {
+          "hex": "#8a97a3",
+          "coverage": 0.0076
+        },
+        {
+          "hex": "#222b44",
+          "coverage": 0.0055
+        }
+      ],
+      "detail": {
+        "energy": 16.855
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 48,
+          "capHeightPx": 25.8,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7005,
+          "advTall": 0.7199,
+          "advX": 0.6971,
+          "gap": 0.0873,
+          "xRatio": 0.7477,
+          "stemW": 0.2159,
+          "contrast": 1.263,
+          "serif": 1,
+          "densTall": 0.5803,
+          "densX": 0.6355,
+          "weight": 0.5803
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "process",
+      "kind": "text",
+      "note": "HOW WE WORK section: H2 'A Disciplined Four Stage Implementation Process' + sub; 4-step horizontal grid (289px cards, 32px gaps): 01 Diagnose, 02 Architect, 03 Build and Test, 04 Handover and Support, each with mono step label, title and copy; progress beam sweep across the row on scroll",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.5592,
+        "w": 0.8444,
+        "h": 0.0455
+      },
+      "px": {
+        "x": 112,
+        "y": 4905,
+        "w": 1216,
+        "h": 399
+      },
+      "aspect": 3.0476,
+      "palette": [
+        {
+          "hex": "#09090f",
+          "coverage": 0.9545
+        },
+        {
+          "hex": "#f6f5e7",
+          "coverage": 0.0203
+        },
+        {
+          "hex": "#8c99a7",
+          "coverage": 0.0121
+        },
+        {
+          "hex": "#646a78",
+          "coverage": 0.0078
+        },
+        {
+          "hex": "#363848",
+          "coverage": 0.0053
+        }
+      ],
+      "detail": {
+        "energy": 19.3988
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 32,
+          "capHeightPx": 25.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7059,
+          "advTall": 0.3333,
+          "advX": 0.7059,
+          "gap": 0.1176,
+          "xRatio": 0.7451,
+          "stemW": 0.2102,
+          "contrast": 1.3403,
+          "serif": 1,
+          "densTall": 0.7035,
+          "densX": 0.6089,
+          "weight": 0.7035
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "proof",
+      "kind": "text",
+      "note": "PROJECT EVIDENCE section: H2 'Services Backed by Live Websites, Platforms, and Working Workflows' + sub; 3 proof cards (392px each): J Luxe Medical Aesthetics labeled Client Build | Live Site, NOUN Compass labeled In-House SEO Platform, webgrowth.info/blog labeled Live Internal Workflow (blog-to-social content engine); below, a full-width honest-proof note paragraph (no fabricated metrics)",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.6339,
+        "w": 0.8444,
+        "h": 0.056
+      },
+      "px": {
+        "x": 112,
+        "y": 5561,
+        "w": 1216,
+        "h": 491
+      },
+      "aspect": 2.4766,
+      "palette": [
+        {
+          "hex": "#08080f",
+          "coverage": 0.9247
+        },
+        {
+          "hex": "#272820",
+          "coverage": 0.0283
+        },
+        {
+          "hex": "#f6f5e7",
+          "coverage": 0.0228
+        },
+        {
+          "hex": "#8e99a6",
+          "coverage": 0.0145
+        },
+        {
+          "hex": "#656c78",
+          "coverage": 0.0097
+        }
+      ],
+      "detail": {
+        "energy": 22.4931
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 48,
+          "capHeightPx": 25.8,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6977,
+          "advTall": 0.7106,
+          "advX": 0.6848,
+          "gap": 0.0775,
+          "xRatio": 0.7481,
+          "stemW": 0.2103,
+          "contrast": 1.2785,
+          "serif": 1,
+          "densTall": 0.5947,
+          "densX": 0.6247,
+          "weight": 0.5947
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "academy-regions",
+      "kind": "text",
+      "note": "LEARN and REGIONAL HUBS section: H2 'Guides to Read Before You Invest, Plus Regional Service Hubs' + sub; left column (699px) 'Practical Academy Guides' list of article links (Website Maintenance Plans: What to Expect Each Month, etc.), right column (493px) 'Regional and Niche Service Hubs' card grid for Lagos/Abuja/other commercial landing pages",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.7118,
+        "w": 0.8444,
+        "h": 0.067
+      },
+      "px": {
+        "x": 112,
+        "y": 6244,
+        "w": 1216,
+        "h": 588
+      },
+      "aspect": 2.068,
+      "palette": [
+        {
+          "hex": "#09090f",
+          "coverage": 0.955
+        },
+        {
+          "hex": "#f4f3e5",
+          "coverage": 0.0219
+        },
+        {
+          "hex": "#2f2a24",
+          "coverage": 0.009
+        },
+        {
+          "hex": "#a5aaaf",
+          "coverage": 0.008
+        },
+        {
+          "hex": "#747980",
+          "coverage": 0.0061
+        }
+      ],
+      "detail": {
+        "energy": 19.931
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 27,
+          "capHeightPx": 25.7,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7004,
+          "advTall": 0.749,
+          "advX": 0.7004,
+          "gap": 0.0973,
+          "xRatio": 0.7471,
+          "stemW": 0.2167,
+          "contrast": 1.288,
+          "serif": 1,
+          "densTall": 0.5671,
+          "densX": 0.6344,
+          "weight": 0.5671
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "faq",
+      "kind": "text",
+      "note": "centered max-w-4xl FAQ: eyebrow + H2, single-open accordion of 6 items (one workflow/service only? technical staff needed? AI replacing team or unapproved messages? who owns domains and workflows? difference from upcoming platform? guaranteed rankings or fabricated numbers?); first item open in the comp showing its answer",
+      "grid": null,
+      "box": {
+        "x": 0.1889,
+        "y": 0.8081,
+        "w": 0.6222,
+        "h": 0.0678
+      },
+      "px": {
+        "x": 272,
+        "y": 7089,
+        "w": 896,
+        "h": 595
+      },
+      "aspect": 1.5059,
+      "palette": [
+        {
+          "hex": "#090a10",
+          "coverage": 0.939
+        },
+        {
+          "hex": "#f3f2e5",
+          "coverage": 0.0316
+        },
+        {
+          "hex": "#b1b5b8",
+          "coverage": 0.0104
+        },
+        {
+          "hex": "#81878d",
+          "coverage": 0.0096
+        },
+        {
+          "hex": "#786852",
+          "coverage": 0.0093
+        }
+      ],
+      "detail": {
+        "energy": 26.3158
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 5,
+          "glyphs": 222,
+          "capHeightPx": 12,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6954,
+          "advTall": 0.89,
+          "advX": 0.6953,
+          "gap": 0.0834,
+          "xRatio": 0.7483,
+          "stemW": 0.224,
+          "contrast": 1.2833,
+          "serif": 0.7347,
+          "densTall": 0.5929,
+          "densX": 0.681,
+          "weight": 0.5929
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "final-cta",
+      "kind": "text",
+      "note": "closing band (960px panel): eyebrow 'NEXT STEP', H2 'Not Sure Which Service Fits First? Start With a Practical Review.', sub copy, primary review CTA + secondary contact link, trust microcopy row",
+      "grid": null,
+      "box": {
+        "x": 0.1667,
+        "y": 0.8977,
+        "w": 0.6667,
+        "h": 0.0465
+      },
+      "px": {
+        "x": 240,
+        "y": 7875,
+        "w": 960,
+        "h": 408
+      },
+      "aspect": 2.3529,
+      "palette": [
+        {
+          "hex": "#080a15",
+          "coverage": 0.8968
+        },
+        {
+          "hex": "#bfa36c",
+          "coverage": 0.0321
+        },
+        {
+          "hex": "#182848",
+          "coverage": 0.0298
+        },
+        {
+          "hex": "#f6f6e7",
+          "coverage": 0.024
+        },
+        {
+          "hex": "#2a2a24",
+          "coverage": 0.0173
+        }
+      ],
+      "detail": {
+        "energy": 22.7022
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-16T06:15:58.517Z",
+        "note": "no separable lettering in the crop; size by the region box"
+      }
+    },
+    {
+      "id": "footer",
+      "kind": "chrome",
+      "note": "shared shipped footer (same as homepage rebuild): brand column + Core Services / Free Tools / Academy and Regions / Company and Legal link columns, Client Dashboard link in bottom utility bar only, legal row",
+      "grid": null,
+      "box": {
+        "x": 0,
+        "y": 0.9552,
+        "w": 1,
+        "h": 0.0448
+      },
+      "px": {
+        "x": 0,
+        "y": 8379,
+        "w": 1440,
+        "h": 393
+      },
+      "aspect": 3.6641,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.9631
+        },
+        {
+          "hex": "#8996a5",
+          "coverage": 0.0148
+        },
+        {
+          "hex": "#282a1e",
+          "coverage": 0.0111
+        },
+        {
+          "hex": "#535c65",
+          "coverage": 0.0078
+        },
+        {
+          "hex": "#282838",
+          "coverage": 0.0033
+        }
+      ],
+      "detail": {
+        "energy": 9.9936
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    }
+  ],
+  "compSha256": "5a484393c35c97b56949e084dc9bf76a26619a6f96f37b58fa1454ebccdd5c84",
+  "regionsSource": {
+    "path": ".impeccable/build/regions.json",
+    "sha256": "ecf506d13790cbffbf8ba51ead0ac9d28d5156e4e6657f3481848a40ff5a776a"
+  }
+}

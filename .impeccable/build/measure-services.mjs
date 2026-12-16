@@ -1,0 +1,25 @@
+import { chromium } from "playwright";
+const browser = await chromium.launch({ channel: "chrome" });
+const page = await browser.newPage({ viewport: { width: 1440, height: 8772 } });
+await page.goto("http://127.0.0.1:3111/services", { waitUntil: "networkidle" });
+await page.waitForTimeout(1200);
+const data = await page.evaluate(() => {
+  const out = {};
+  const q = (sel) => { const el = document.querySelector(sel); if (!el) return null; const r = el.getBoundingClientRect(); return { top: Math.round(r.top + scrollY), bottom: Math.round(r.bottom + scrollY), h: Math.round(r.height) }; };
+  out.heroSection = q("section.relative");
+  out.divider = q(".gold-divider");
+  out.eyebrow = q("#services-directory span.font-mono");
+  out.h1 = q("#services-directory h1, section.relative h1");
+  const heroCol = document.querySelector("section.relative h1");
+  out.h1col = heroCol ? (() => { const p = heroCol.closest("div"); return q("section.relative h1"); })() : null;
+  out.studio = q("section.relative .studio-glass");
+  out.dirH2 = q("#services-directory h2");
+  out.lead = q("section.relative p");
+  out.ctaCard = q("section:last-of-type .studio-glass") || null;
+  const secs = [...document.querySelectorAll("section")].map((s) => ({ id: s.id || s.className.slice(0, 20), top: Math.round(s.getBoundingClientRect().top + scrollY), h: Math.round(s.getBoundingClientRect().height) }));
+  out.sections = secs;
+  out.docH = document.documentElement.scrollHeight;
+  return out;
+});
+console.log(JSON.stringify(data, null, 1));
+await browser.close();

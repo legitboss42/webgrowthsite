@@ -1,0 +1,19 @@
+{
+  "regions": [
+    { "id": "header", "kind": "chrome", "grid": "A0:J0", "codeDrawn": true, "note": "sticky glass header bar, nav + CTA. Owner revision round 1: logo is the existing site wordmark /images/brand/web-growth-logo.webp, not the mockup mark; nav + CTA otherwise per comp" },
+    { "id": "hero-text", "kind": "text", "grid": "A0:E1", "note": "H1 with gold-silk span, sub, primary + secondary CTAs, trust chips" },
+    { "id": "hero-console", "kind": "chrome", "grid": "F0:J1", "codeDrawn": true, "note": "WebGL orb + workflow console panel: 3 tabs, typing row, transcript, approval badge, CRM log" },
+    { "id": "ambient-bg", "kind": "chrome", "grid": "A0:J9", "codeDrawn": true, "container": true, "note": "single fixed WebGL2 silk shader canvas + film grain overlay, code-drawn at runtime, covers full page" },
+    { "id": "start-with-ai", "kind": "text", "grid": "A1:J1", "note": "H2, 4 scenario selector cards, starter plan box with guardrail + CTA" },
+    { "id": "compare-manual-vs-ai", "kind": "text", "grid": "A2:J2", "note": "H2 + drag compare slider, manual vs AI panes" },
+    { "id": "ai-setup-hub", "kind": "text", "grid": "A2:J3", "note": "H2, beam hub SVG with 6 animated beams, node isolation, 4 deliverable cards" },
+    { "id": "growth-system", "kind": "text", "grid": "A4:J4", "note": "H2, 6-stage timeline, progress bar, detail panel" },
+    { "id": "services-pillars", "kind": "text", "grid": "A5:J5", "note": "H2, 3 pillar tabs, 12 service cards with order+opacity filter" },
+    { "id": "case-studies", "kind": "text", "grid": "A6:J6", "note": "H2, 6 labeled proof cards (Client Build / In-House Platform / Live Automation System / Concept Preview)" },
+    { "id": "tools", "kind": "text", "grid": "A7:J7", "note": "H2, 6 free tool cards" },
+    { "id": "guides-regions", "kind": "text", "grid": "A8:J8", "note": "H2, 3 guide cards, 3 region hub cards, globe canvas" },
+    { "id": "faq", "kind": "text", "grid": "A8:J9", "note": "H2 + single-open accordion, 5 FAQ items" },
+    { "id": "final-cta", "kind": "text", "grid": "A9:J9", "note": "closing band: H2, sub, review CTA + WhatsApp" },
+    { "id": "footer", "kind": "chrome", "grid": "A9:J9", "note": "footer grid: brand + link columns + Dashboard + legal row" }
+  ]
+}

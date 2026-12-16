@@ -12,6 +12,9 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: [
           "/api/",
+          "/dashboard/",
+          "/sign-in/",
+          "/whatsapp/set-password/",
           "/get-started",
           "/hosting-offer",
           "/launch",

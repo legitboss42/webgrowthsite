@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "title": "Design System: Web Growth | Obsidian",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Obsidian Ground", "canonical": "#05070A", "tonalRamp": ["#000102", "#05070A", "#0A0F18", "#101827", "#1A2432", "#3A4557", "#8A93A3", "#F4F6F9"] },
+      "paper-raised": { "role": "neutral", "displayName": "Panel Raised", "canonical": "#0A0F18", "tonalRamp": ["#020305", "#0A0F18", "#111A28", "#1A2432", "#2A3A52", "#5A6A82", "#A9B4C6", "#F4F6F9"] },
+      "paper-sunk": { "role": "neutral", "displayName": "Panel Sunk", "canonical": "#070B12", "tonalRamp": ["#010203", "#070B12", "#0E141E", "#161F2D", "#243043", "#4A5670", "#95A0B4", "#F4F6F9"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#F4F6F9", "tonalRamp": ["#1A1C1F", "#3D4147", "#60676F", "#848B93", "#A9B4C6", "#C6CDD8", "#DDE2E9", "#F4F6F9"] },
+      "ink-soft": { "role": "neutral", "displayName": "Ink Soft", "canonical": "#A9B4C6", "tonalRamp": ["#14171C", "#2D333D", "#464F5D", "#5F6A7C", "#7C8798", "#A9B4C6", "#C4CBD6", "#E9ECF1"] },
+      "ledger": { "role": "secondary", "displayName": "Ledger Navy", "canonical": "#132E4D", "tonalRamp": ["#050B12", "#0B1D33", "#102540", "#132E4D", "#1D3E64", "#275A93", "#6E90BC", "#C3D2E5"] },
+      "ledger-deep": { "role": "secondary", "displayName": "Ledger Deep", "canonical": "#0B1D33", "tonalRamp": ["#020509", "#0B1D33", "#102743", "#163053", "#1D3E64", "#2C567F", "#7392B8", "#C3D2E5"] },
+      "ledger-bright": { "role": "secondary", "displayName": "Ledger Bright", "canonical": "#275A93", "tonalRamp": ["#08111C", "#122742", "#1B3A5F", "#275A93", "#3C74AE", "#6E9BC9", "#AFC6DE", "#E0E9F4"] },
+      "ledger-tint": { "role": "secondary", "displayName": "Ledger Tint", "canonical": "#16273D", "tonalRamp": ["#04070C", "#16273D", "#1C3049", "#253B58", "#33506F", "#5F7A9E", "#9FB2C9", "#DCE3EC"] },
+      "brass": { "role": "primary", "displayName": "Antique Brass", "canonical": "#B89B62", "tonalRamp": ["#1C1710", "#3D3423", "#5E5137", "#806E4A", "#B89B62", "#CDB27F", "#DEC48E", "#F1DFB6"] },
+      "brass-tint": { "role": "primary", "displayName": "Brass Tint", "canonical": "#DEC48E", "tonalRamp": ["#221D13", "#483E28", "#6F5E3E", "#967F53", "#DEC48E", "#E6D2A6", "#EFE1BE", "#F1DFB6"] },
+      "brass-cream": { "role": "primary", "displayName": "Brass Cream", "canonical": "#F1DFB6", "tonalRamp": ["#25211A", "#4F4735", "#786D51", "#A2926C", "#F1DFB6", "#F3E4C2", "#F6EBD1", "#FAF3E4"] },
+      "rule": { "role": "neutral", "displayName": "Rule Hairline", "canonical": "#1A2432", "tonalRamp": ["#030405", "#1A2432", "#222E3E", "#2A3A52", "#3A4C68", "#66788F", "#AEB9C8", "#F4F6F9"] },
+      "rule-strong": { "role": "neutral", "displayName": "Rule Strong", "canonical": "#2A3A52", "tonalRamp": ["#050609", "#2A3A52", "#344762", "#3F5573", "#50688C", "#7C92B3", "#B2C0D4", "#F4F6F9"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero H1 only (extrabold, leading-none, -0.025em tracking, gold silk span on key phrase)." },
+      "headline": { "displayName": "Headline", "purpose": "Section H2s at ~38px with ~26px cap height." },
+      "body": { "displayName": "Body", "purpose": "Ledes and card copy in Inter; secondary copy uses ink-soft." },
+      "label": { "displayName": "Ledger Voice", "purpose": "JetBrains Mono uppercase for data, status, timestamps, eyebrows." }
+    },
+    "shadows": [
+      { "name": "gold-glow", "value": "0 10px 28px -10px rgba(184, 155, 98, 0.55)", "purpose": "Under the gold primary button; deepens on hover to 0 14px 34px -10px rgba(184,155,98,0.7)." },
+      { "name": "lift-heavy", "value": "0 34px 72px -26px rgba(0, 0, 0, 0.96)", "purpose": "Tilt cards on hover, paired with inset 0 1px 0 rgba(222,196,142,0.28)." }
+    ],
+    "motion": [
+      { "name": "ease-studio", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "The studio ease: scroll reveals, card tilts, fade-slide-ins." },
+      { "name": "reveal", "value": "0.7s opacity/transform/filter, from opacity 0, translateY(14px), blur(4px)", "purpose": ".wg-reveal to .is-visible scroll reveal; killed under prefers-reduced-motion." },
+      { "name": "status-pulse", "value": "2s ease-in-out infinite", "purpose": "Live status dot in chips and console." },
+      { "name": "wave-bar", "value": "0.9s ease-in-out infinite alternate", "purpose": "Audio/voice wave bars in the console." },
+      { "name": "typing-dot", "value": "1.2s ease-in-out infinite", "purpose": "Typing indicator dots in the console transcript." },
+      { "name": "beam-flow", "value": "3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite", "purpose": "SVG stroke-dash beam pulses along connector lines." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Gold Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary CTA. Gold silk gradient on obsidian text with a warm ambient glow.",
+      "html": "<a class=\"ds-btn-gold\" href=\"#\">Book a Website &amp; AI Review</a>",
+      "css": ".ds-btn-gold { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: linear-gradient(135deg, #dec48e 0%, #b89b62 100%); color: #05070a; padding: 0.875rem 1.5rem; border-radius: 0.75rem; font-family: Inter, system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; text-decoration: none; box-shadow: 0 10px 28px -10px rgba(184, 155, 98, 0.55); transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease; } .ds-btn-gold:hover { transform: translateY(-1px); filter: brightness(1.06); box-shadow: 0 14px 34px -10px rgba(184, 155, 98, 0.7); } .ds-btn-gold:focus-visible { outline: 2px solid #dec48e; outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-btn-gold { transition: none; } .ds-btn-gold:hover { transform: none; } }"
+    },
+    {
+      "name": "Glass Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary CTA. Navy glass fill with a gold hairline that brightens on hover.",
+      "html": "<a class=\"ds-btn-glass\" href=\"#\">Explore Case Studies</a>",
+      "css": ".ds-btn-glass { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: rgba(13, 30, 51, 0.6); border: 1px solid rgba(184, 155, 98, 0.35); color: #f4f6f9; padding: 0.875rem 1.25rem; border-radius: 0.75rem; font-family: Inter, system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; text-decoration: none; transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease; } .ds-btn-glass:hover { border-color: rgba(222, 196, 142, 0.7); background: rgba(19, 46, 77, 0.75); transform: translateY(-1px); } .ds-btn-glass:focus-visible { outline: 2px solid #dec48e; outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-btn-glass { transition: none; } .ds-btn-glass:hover { transform: none; } }"
+    },
+    {
+      "name": "Status Chip",
+      "kind": "chip",
+      "refersTo": "chip-status",
+      "description": "Live-status pill with a pulsing brass dot and mono ledger label.",
+      "html": "<span class=\"ds-chip\"><span class=\"ds-chip-dot\"></span><span class=\"ds-chip-label\">Websites, SEO &amp; Business AI Setup</span></span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 0.625rem; border-radius: 9999px; border: 1px solid rgba(184, 155, 98, 0.35); background: rgba(13, 30, 51, 0.85); padding: 0.375rem 0.875rem; } .ds-chip-dot { width: 0.5rem; height: 0.5rem; border-radius: 9999px; background: #dec48e; animation: ds-wg-status-pulse 2s ease-in-out infinite; } .ds-chip-label { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.025em; color: #dec48e; } @keyframes ds-wg-status-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.55; transform: scale(0.82); } } @media (prefers-reduced-motion: reduce) { .ds-chip-dot { animation: none; } }"
+    },
+    {
+      "name": "Gold Silk Text",
+      "kind": "custom",
+      "refersTo": "text-gold-silk",
+      "description": "Gradient-clipped gold silk applied to the key phrase of a display heading.",
+      "html": "<h2 class=\"ds-silk-heading\">AI Automation Systems</h2>",
+      "css": ".ds-silk-heading { font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-weight: 800; font-size: 2rem; line-height: 1; letter-spacing: -0.025em; background: linear-gradient(100deg, #dec48e 0%, #f1dfb6 45%, #b89b62 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }"
+    },
+    {
+      "name": "Studio Glass Card",
+      "kind": "card",
+      "refersTo": "studio-glass",
+      "description": "Signature glass panel: obsidian blur fill, gold hairline, optional border-beam ring.",
+      "html": "<article class=\"ds-glass-card\"><span class=\"ds-glass-label\">Client Build</span><h3>Live operations console</h3><p>Three business workflows run, get qualified, and log to a CRM.</p></article>",
+      "css": ".ds-glass-card { position: relative; background: rgba(10, 15, 24, 0.72); border: 1px solid rgba(184, 155, 98, 0.22); backdrop-filter: blur(18px); border-radius: 0.75rem; padding: 1.5rem; color: #f4f6f9; transition: border-color 0.3s ease, box-shadow 0.3s ease; } .ds-glass-card:hover { border-color: rgba(222, 196, 142, 0.48); box-shadow: 0 34px 72px -26px rgba(0, 0, 0, 0.96), inset 0 1px 0 rgba(222, 196, 142, 0.28); } .ds-glass-label { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #b89b62; } .ds-glass-card h3 { font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-weight: 700; letter-spacing: -0.025em; margin: 0.75rem 0 0.5rem; } .ds-glass-card p { color: #a9b4c6; line-height: 1.6; margin: 0; } @media (prefers-reduced-motion: reduce) { .ds-glass-card { transition: none; } }"
+    },
+    {
+      "name": "Scroll Reveal",
+      "kind": "custom",
+      "refersTo": "wg-reveal",
+      "description": "The studio scroll reveal: content fades up 14px from a 4px blur when .is-visible lands.",
+      "html": "<div class=\"ds-reveal is-visible\"><p>Sections enter the viewport on cubic-bezier(0.22, 1, 0.36, 1).</p></div>",
+      "css": ".ds-reveal { opacity: 0; transform: translateY(14px); filter: blur(4px); transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), filter 0.7s cubic-bezier(0.22, 1, 0.36, 1); color: #a9b4c6; font-family: Inter, system-ui, sans-serif; } .ds-reveal.is-visible { opacity: 1; transform: translateY(0); filter: blur(0); } @media (prefers-reduced-motion: reduce) { .ds-reveal { opacity: 1; transform: none; filter: none; transition: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Obsidian Ledger",
+    "overview": "A premium dark agency world. The page ground is a single obsidian black (#05070A) that never lifts into a light mode; panels sit slightly raised (#0A0F18) or sunk (#070B12); structure is deep navy ledger tones (#132E4D family); and one antique gold accent (#B89B62 / #DEC48E / #F1DFB6) is spent sparingly on hairlines, ticks, silk-gradient text, and focus. The metaphor is a studio ledger: rows of facts, mono annotations, brass rule ticks, glass instrument panels, and a WebGL ambient silk field behind everything.\n\nDensity is editorial-premium: generous section rhythm (py-20 lg:py-24), a 12-column grid on the hero (5/7 split), max-width prose, and mono uppercase micro-labels for anything that is data, status, or timestamp. Depth comes from tonal layering plus one soft ambient shadow per surface; gold is the only chromatic accent, so its rarity reads as luxury.\n\nThe build is SSR-first: every heading, card, FAQ, and internal link is server-rendered HTML; eight null-rendering \"use client\" islands add interaction only. Motion is GSAP plus CSS (no framer-motion in public chrome) and every animation has a prefers-reduced-motion path.",
+    "keyCharacteristics": [
+      "Single dark ground, no light mode, no OS-mode inversion.",
+      "One gold accent family spent on hairlines, ticks, silk-gradient type, and focus rings.",
+      "Glass panels: rgba(10, 15, 24, 0.72) with a gold hairline and backdrop blur (18px).",
+      "JetBrains Mono is the ledger voice for data, labels, and timestamps.",
+      "Scroll reveals fade up 14px from a 4px blur on cubic-bezier(0.22, 1, 0.36, 1).",
+      "SSR-first with null-rendering interaction islands; content never depends on JS."
+    ],
+    "rules": [
+      { "name": "The One Ground Rule", "body": "The page background is #05070A on every surface at every breakpoint. There is no light mode and no OS-mode inversion; panels lift with tonal steps (#0A0F18, #132E4D tints), never by inverting the ground.", "section": "colors" },
+      { "name": "The Gold Rarity Rule", "body": "Gold is the only chromatic accent and appears on hairlines, ticks, silk-gradient text, glass borders, and focus rings. It is never used as a large fill block except the gold button gradient, where the button is itself the accent.", "section": "colors" },
+      { "name": "The Ledger Voice Rule", "body": "Anything that is data, status, a timestamp, or a label speaks in JetBrains Mono uppercase with wide tracking; prose never does. Display faces never appear below H3 weight contexts on this surface.", "section": "typography" },
+      { "name": "The Soft-Only Rule", "body": "No hard offset shadows anywhere in this world. Depth is expressed by tonal steps, the ambient canvas, blur, and diffuse shadows; the gold glow is the only colored shadow and it belongs to primary actions and status pulses.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep every heading, card, FAQ, JSON-LD block, and internal link in server-rendered HTML; interaction islands render null until hydrated.",
+      "Do write ranges with \"to\" and keep UI copy, metadata, JSON-LD, and comments free of em and en dashes.",
+      "Do label proof honestly with the approved set: Client Build, In-House Platform, Live Workflow, Concept Preview; label demo numbers as demo UI.",
+      "Do use the canonical tokens from globals.css (paper/ledger/brass/ink families) for every new surface in this world.",
+      "Do honor prefers-reduced-motion on every animation, and let it override motion-ready classes.",
+      "Do close every public surface with one low-friction action (review request or WhatsApp), quote CTA only."
+    ],
+    "donts": [
+      "Don't list official prices on public pages; the tools calculator shows illustrative estimates only, explicitly labeled.",
+      "Don't add framer-motion or any animation library beyond GSAP and CSS in public chrome.",
+      "Don't put the dashboard link in the header; it is footer-only.",
+      "Don't invert to a light mode, introduce a light ground, or use robot/AI-cliché visuals.",
+      "Don't spend gold outside its roles (hairlines, ticks, silk type, glass borders, focus, primary button); don't add a second chromatic accent.",
+      "Don't let the homepage hero use viewport-height units; it is a content-driven fixed band."
+    ]
+  }
+}

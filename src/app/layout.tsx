@@ -1,9 +1,11 @@
-﻿﻿import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Script from "next/script";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import AmbientCanvas from "@/components/AmbientCanvas";
+import { WgCrestDefs } from "@/components/home/WgCrest";
 import { PublicChromeOnly, SiteHeaderOnly, SiteMain } from "@/components/SiteChrome";
 import StructuredData from "@/components/StructuredData";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -20,11 +22,8 @@ import { WebVitals } from "./components/WebVitals";
 import "./globals.css";
 
 const inter = localFont({ src: "./fonts/Inter.ttf", weight: "100 900", variable: "--font-inter", display: "swap" });
-const fraunces = localFont({ src: "./fonts/Fraunces.ttf", weight: "300 600", variable: "--font-fraunces", display: "swap" });
-const ibmPlexMono = localFont({ src: [
-  { path: "./fonts/IBMPlexMono-Regular.ttf", weight: "400", style: "normal" },
-  { path: "./fonts/IBMPlexMono-Medium.ttf", weight: "500", style: "normal" },
-], variable: "--font-ibm-plex-mono", display: "swap" });
+const plusJakarta = localFont({ src: "./fonts/PlusJakartaSans.ttf", weight: "200 800", variable: "--font-plus-jakarta", display: "swap" });
+const jetBrainsMono = localFont({ src: "./fonts/JetBrainsMono.ttf", weight: "100 800", variable: "--font-jetbrains-mono", display: "swap" });
 
 export const metadata: Metadata = {
   ...defaultSiteMetadata,
@@ -78,7 +77,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   ];
 
   return (
-    <html lang="en" className={`${inter.variable} ${fraunces.variable} ${ibmPlexMono.variable}`}>
+    <html lang="en" className={`${inter.variable} ${plusJakarta.variable} ${jetBrainsMono.variable}`}>
       <head>
         <meta
           name="impact-site-verification"
@@ -168,6 +167,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </noscript>
         ) : null}
 
+        <AmbientCanvas />
+        <WgCrestDefs />
         <a href="#main-content" className="skip-link">
           Skip to main content
         </a>

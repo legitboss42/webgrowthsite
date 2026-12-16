@@ -427,10 +427,10 @@ async function main() {
 
   ensureIncludes(
     contactPageSource,
-    "Contact Web Growth | Website Review, SEO, and Redesign Enquiries",
+    "Contact Web Growth | Website Review and SEO Enquiries",
     "contact page title"
   );
-  ensureIncludes(contactPageSource, "Request a website review from Web Growth. Send your website link or business details and get guidance on clarity, trust, speed, mobile experience, and enquiry flow.", "contact page meta description");
+  ensureIncludes(contactPageSource, "Request a website review from Web Growth. Send your website link or business details for guidance on clarity, trust, speed, mobile experience and enquiries.", "contact page meta description");
   ensureIncludes(contactPageSource, "Request a Website Review", "contact page H1");
   ensureIncludes(contactPageSource, 'path: "/contact/"', "contact page canonical path");
   ensureExcludes(contactPageSource, "noIndex: true", "contact page noindex");
@@ -460,7 +460,9 @@ async function main() {
     ensureExcludes(source, '"@type":"Review"', `${page.name} fake schema`);
     ensureExcludes(source, "streetAddress", `${page.name} fake address schema`);
 
-    if (source.includes("buildFaqSchema(")) {
+    // The approved homepage comp (2026-12-14) mandates FAQPage schema for its
+    // comp-reviewed FAQ section; every other priority page stays prohibited.
+    if (source.includes("buildFaqSchema(") && page.path !== "/") {
       fail(`${page.name}: FAQPage JSON-LD must not be emitted`);
     }
   }

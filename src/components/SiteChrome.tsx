@@ -42,7 +42,7 @@ export function PublicChromeOnly({ children }: { children: ReactNode }) {
 export function SiteMain({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   return (
-    <main id="main-content" tabIndex={-1} className={showsSiteHeader(pathname) ? "pt-28" : undefined}>
+    <main id="main-content" tabIndex={-1} className={showsSiteHeader(pathname) ? "pt-16 md:pt-[81px]" : undefined}>
       {children}
     </main>
   );

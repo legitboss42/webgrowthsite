@@ -283,6 +283,24 @@
       "reason": "Private application, account utility, media proxy, or API route"
     },
     {
+      "path": "/api/admin/content-automation/meta/verify",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/api/admin/content-automation/meta/verify-nouncompass",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/api/admin/openclaw/social-approvals",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
       "path": "/api/admin/whatsapp/advanced-analytics",
       "status": "NOINDEX",
       "sitemap": false,
@@ -565,6 +583,12 @@
       "reason": "Private application, account utility, media proxy, or API route"
     },
     {
+      "path": "/api/admin/whatsapp/verify",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
       "path": "/api/admin/whatsapp/workspaces",
       "status": "NOINDEX",
       "sitemap": false,
@@ -601,6 +625,12 @@
       "reason": "Private application, account utility, media proxy, or API route"
     },
     {
+      "path": "/api/auth/logout",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
       "path": "/api/auth/password/change",
       "status": "NOINDEX",
       "sitemap": false,
@@ -620,6 +650,12 @@
     },
     {
       "path": "/api/auth/password/session",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/api/auth/session",
       "status": "NOINDEX",
       "sitemap": false,
       "reason": "Private application, account utility, media proxy, or API route"
@@ -659,6 +695,12 @@
       "status": "NOINDEX",
       "sitemap": false,
       "reason": "Health-check endpoint"
+    },
+    {
+      "path": "/api/internal/openclaw/social",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
     },
     {
       "path": "/api/internal/session",
@@ -841,6 +883,12 @@
       "reason": "Private application, account utility, media proxy, or API route"
     },
     {
+      "path": "/api/whatsapp/bridge-send",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
       "path": "/api/whatsapp/flows/data",
       "status": "NOINDEX",
       "sitemap": false,
@@ -900,6 +948,90 @@
       "status": "NOINDEX",
       "sitemap": false,
       "reason": "Form completion utility"
+    },
+    {
+      "path": "/dashboard/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private client dashboard application"
+    },
+    {
+      "path": "/dashboard/connections/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/content/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/content/articles/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/content/history/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/media/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/settings/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/tiktok/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/tiktok/attention/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/tiktok/drafts/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/tiktok/new/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/tiktok/published/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/tiktok/scheduled/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
+    },
+    {
+      "path": "/dashboard/whatsapp/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application, account utility, media proxy, or API route"
     },
     {
       "path": "/disclaimer/",
@@ -1214,6 +1346,12 @@
       "sitemap": false,
       "destination": "/sitemap-index.xml",
       "reason": "Legacy sitemap alias"
+    },
+    {
+      "path": "/sign-in/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Private application sign in page"
     },
     {
       "path": "/terms/",

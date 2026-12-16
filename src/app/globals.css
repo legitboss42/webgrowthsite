@@ -2,145 +2,160 @@
 
 @theme {
   --font-sans: var(--font-inter);
-  --font-display: var(--font-fraunces);
-  --font-mono: var(--font-ibm-plex-mono);
+  --font-display: var(--font-plus-jakarta);
+  --font-mono: var(--font-jetbrains-mono);
 
-  /* Growth Ledger: canonical palette (honest names) */
-  --color-paper: #eff1ec;
-  --color-paper-raised: #f7f8f4;
-  --color-paper-sunk: #e4e7de;
-  --color-ink: #14140f;
-  --color-ink-soft: #454a3f;
-  --color-ink-faint: #737868;
-  --color-ledger: #124a38;
-  --color-ledger-deep: #0c3327;
-  --color-ledger-bright: #1c7a54;
-  --color-ledger-tint: #dbe7de;
-  --color-brass: #b4802f;
-  --color-brass-tint: #ece0c6;
-  --color-rule: #d2d6cb;
-  --color-rule-strong: #b7bbae;
-  --color-ink-ground: #0e1a14;
-  --color-on-dark: #eaebe4;
-  --color-on-dark-soft: #9aa292;
+  /* Obsidian: canonical palette (honest names) */
+  --color-paper: #05070A;
+  --color-paper-raised: #0A0F18;
+  --color-paper-sunk: #070B12;
+  --color-ink: #F4F6F9;
+  --color-ink-soft: #A9B4C6;
+  --color-ink-faint: #7C8798;
+  --color-ledger: #132E4D;
+  --color-ledger-deep: #0B1D33;
+  --color-ledger-bright: #275A93;
+  --color-ledger-tint: #16273D;
+  --color-brass: #B89B62;
+  --color-brass-tint: #DEC48E;
+  --color-rule: #1A2432;
+  --color-rule-strong: #2A3A52;
+  --color-ink-ground: #05070A;
+  --color-on-dark: #F4F6F9;
+  --color-on-dark-soft: #A9B4C6;
 
-  /* Legacy utility keys repointed to Ledger (retired in Phase 8) */
-  --color-bg-ink: #0e1a14;
-  --color-bg-midnight: #0c3327;
-  --color-bg-canvas: #eff1ec;
-  --color-bg-editorial: #f7f8f4;
-  --color-accent-gold: #b4802f;
-  --color-accent-teal: #124a38;
-  --color-accent-electric: #1c7a54;
-  --color-text-primary: #eaebe4;
-  --color-text-muted: #9aa292;
-  --color-text-ink: #14140f;
-  --color-border-hairline: #d2d6cb;
+  /* Legacy utility keys repointed to Obsidian (retired at final cleanup) */
+  --color-bg-ink: #05070A;
+  --color-bg-midnight: #0D1E33;
+  --color-bg-canvas: #05070A;
+  --color-bg-editorial: #0A0F18;
+  --color-accent-gold: #B89B62;
+  --color-accent-teal: #132E4D;
+  --color-accent-electric: #DEC48E;
+  --color-text-primary: #F4F6F9;
+  --color-text-muted: #A9B4C6;
+  --color-text-ink: #0A0F18;
+  --color-border-hairline: #1A2432;
 
-  /* ---- Tailwind stock palette remapped onto Growth Ledger ----
+  /* Tailwind stock palette remapped onto Obsidian.
      Legacy surfaces built from raw Tailwind utility classes (blog article,
-     tool renderer, inline CTAs) used blue/slate/amber. Repoint the whole
-     cool-accent family to ledger green, the neutral family to the ink/paper
-     green-grey ramp, and amber to brass, so those utilities render on-brand
-     without per-class rewrites. Retired/absorbed at Phase 8 cleanup. */
-  --color-slate-50: #f2f4ed;
-  --color-slate-100: #e4e7de;
-  --color-slate-200: #d2d6cb;
-  --color-slate-300: #b7bbae;
-  --color-slate-400: #8b9080;
-  --color-slate-500: #656b5d;
-  --color-slate-600: #4f5548;
-  --color-slate-700: #454a3f;
-  --color-slate-800: #262820;
-  --color-slate-900: #14140f;
-  --color-slate-950: #14140f;
+     tool renderer, inline CTAs) used blue, slate, and amber. The neutral
+     family maps to the Obsidian grey ramp and the cool-accent families map
+     to the navy ramp, keeping light-to-dark semantics so those utilities
+     keep internal contrast on the dark ground without per-class rewrites.
+     Retired at final cleanup. */
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #eef2f6;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #c9d3e0;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-slate-950: #05070a;
 
-  --color-blue-50: #dbe7de;
-  --color-blue-100: #cfe3d6;
-  --color-blue-200: #b8d2c1;
-  --color-blue-300: #7cb79a;
-  --color-blue-400: #3f9d70;
-  --color-blue-500: #1c7a54;
-  --color-blue-600: #17683f;
-  --color-blue-700: #124a38;
-  --color-blue-800: #0c3327;
-  --color-blue-900: #0c3327;
-  --color-blue-950: #0a2a20;
+  --color-blue-50: #f0f4fa;
+  --color-blue-100: #e0e9f4;
+  --color-blue-200: #c3d2e5;
+  --color-blue-300: #9db4d0;
+  --color-blue-400: #6d8cb2;
+  --color-blue-500: #47699a;
+  --color-blue-600: #35568a;
+  --color-blue-700: #274672;
+  --color-blue-800: #1b3355;
+  --color-blue-900: #1b3355;
+  --color-blue-950: #0b1d33;
 
   /* Other cool-accent families share the ledger ramp (legacy SaaS accents) */
-  --color-indigo-50: #dbe7de;
-  --color-indigo-100: #cfe3d6;
-  --color-indigo-200: #b8d2c1;
-  --color-indigo-300: #7cb79a;
-  --color-indigo-400: #3f9d70;
-  --color-indigo-500: #1c7a54;
-  --color-indigo-600: #17683f;
-  --color-indigo-700: #124a38;
-  --color-indigo-800: #0c3327;
-  --color-indigo-900: #0c3327;
-  --color-indigo-950: #0a2a20;
+  --color-indigo-50: #f0f4fa;
+  --color-indigo-100: #e0e9f4;
+  --color-indigo-200: #c3d2e5;
+  --color-indigo-300: #9db4d0;
+  --color-indigo-400: #6d8cb2;
+  --color-indigo-500: #47699a;
+  --color-indigo-600: #35568a;
+  --color-indigo-700: #274672;
+  --color-indigo-800: #1b3355;
+  --color-indigo-900: #1b3355;
+  --color-indigo-950: #0b1d33;
 
-  --color-violet-50: #dbe7de;
-  --color-violet-100: #cfe3d6;
-  --color-violet-200: #b8d2c1;
-  --color-violet-300: #7cb79a;
-  --color-violet-400: #3f9d70;
-  --color-violet-500: #1c7a54;
-  --color-violet-600: #17683f;
-  --color-violet-700: #124a38;
-  --color-violet-800: #0c3327;
-  --color-violet-900: #0c3327;
-  --color-violet-950: #0a2a20;
+  --color-violet-50: #f0f4fa;
+  --color-violet-100: #e0e9f4;
+  --color-violet-200: #c3d2e5;
+  --color-violet-300: #9db4d0;
+  --color-violet-400: #6d8cb2;
+  --color-violet-500: #47699a;
+  --color-violet-600: #35568a;
+  --color-violet-700: #274672;
+  --color-violet-800: #1b3355;
+  --color-violet-900: #1b3355;
+  --color-violet-950: #0b1d33;
 
-  --color-purple-50: #dbe7de;
-  --color-purple-100: #cfe3d6;
-  --color-purple-200: #b8d2c1;
-  --color-purple-300: #7cb79a;
-  --color-purple-400: #3f9d70;
-  --color-purple-500: #1c7a54;
-  --color-purple-600: #17683f;
-  --color-purple-700: #124a38;
-  --color-purple-800: #0c3327;
-  --color-purple-900: #0c3327;
-  --color-purple-950: #0a2a20;
+  --color-purple-50: #f0f4fa;
+  --color-purple-100: #e0e9f4;
+  --color-purple-200: #c3d2e5;
+  --color-purple-300: #9db4d0;
+  --color-purple-400: #6d8cb2;
+  --color-purple-500: #47699a;
+  --color-purple-600: #35568a;
+  --color-purple-700: #274672;
+  --color-purple-800: #1b3355;
+  --color-purple-900: #1b3355;
+  --color-purple-950: #0b1d33;
 
-  --color-sky-50: #dbe7de;
-  --color-sky-100: #cfe3d6;
-  --color-sky-200: #b8d2c1;
-  --color-sky-300: #7cb79a;
-  --color-sky-400: #3f9d70;
-  --color-sky-500: #1c7a54;
-  --color-sky-600: #17683f;
-  --color-sky-700: #124a38;
-  --color-sky-800: #0c3327;
-  --color-sky-900: #0c3327;
-  --color-sky-950: #0a2a20;
+  --color-sky-50: #f0f4fa;
+  --color-sky-100: #e0e9f4;
+  --color-sky-200: #c3d2e5;
+  --color-sky-300: #9db4d0;
+  --color-sky-400: #6d8cb2;
+  --color-sky-500: #47699a;
+  --color-sky-600: #35568a;
+  --color-sky-700: #274672;
+  --color-sky-800: #1b3355;
+  --color-sky-900: #1b3355;
+  --color-sky-950: #0b1d33;
 
-  --color-cyan-50: #dbe7de;
-  --color-cyan-100: #cfe3d6;
-  --color-cyan-200: #b8d2c1;
-  --color-cyan-300: #7cb79a;
-  --color-cyan-400: #3f9d70;
-  --color-cyan-500: #1c7a54;
-  --color-cyan-600: #17683f;
-  --color-cyan-700: #124a38;
-  --color-cyan-800: #0c3327;
-  --color-cyan-900: #0c3327;
-  --color-cyan-950: #0a2a20;
+  --color-cyan-50: #f0f4fa;
+  --color-cyan-100: #e0e9f4;
+  --color-cyan-200: #c3d2e5;
+  --color-cyan-300: #9db4d0;
+  --color-cyan-400: #6d8cb2;
+  --color-cyan-500: #47699a;
+  --color-cyan-600: #35568a;
+  --color-cyan-700: #274672;
+  --color-cyan-800: #1b3355;
+  --color-cyan-900: #1b3355;
+  --color-cyan-950: #0b1d33;
 
-  --color-amber-50: #f2e8ce;
-  --color-amber-100: #ece0c6;
-  --color-amber-200: #e4c671;
-  --color-amber-300: #d9b45a;
-  --color-amber-400: #c99a3f;
-  --color-amber-500: #b4802f;
-  --color-amber-600: #96691f;
-  --color-amber-700: #755b16;
+  --color-amber-50: #fbf7ee;
+  --color-amber-100: #f5ebd9;
+  --color-amber-200: #dec48e;
+  --color-amber-300: #d2b278;
+  --color-amber-400: #c6a46b;
+  --color-amber-500: #b89b62;
+  --color-amber-600: #9c8150;
+  --color-amber-700: #7d6740;
 }
 
 html {
   scroll-behavior: smooth;
   background: var(--background);
+}
+
+/* The ambient canvas sits fixed at z 0; page furniture lifts above it. */
+#wg-ambient {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+body > main,
+body > footer {
+  position: relative;
+  z-index: 1;
 }
 
 /* Prevent fixed header from covering anchored sections */
@@ -156,7 +171,7 @@ html {
   z-index: 1000;
   transform: translateY(-120%);
   padding: 0.75rem 1.25rem;
-  background: var(--accent-blue-strong, #0c3327);
+  background: var(--accent-blue-strong, #1b3355);
   color: #ffffff;
   font-weight: 600;
   border-radius: 0 0 0.5rem 0;
@@ -166,7 +181,7 @@ html {
 .skip-link:focus,
 .skip-link:focus-visible {
   transform: translateY(0);
-  outline: 3px solid var(--focus-ring, #1c7a54);
+  outline: 3px solid var(--focus-ring, #47699a);
   outline-offset: 2px;
 }
 
@@ -181,32 +196,35 @@ html {
 }
 
 :root {
-  /* ---- Growth Ledger: canonical tokens ---- */
-  --paper: #eff1ec;
-  --paper-raised: #f7f8f4;
-  --paper-sunk: #e4e7de;
-  --ink: #14140f;
-  --ink-soft: #454a3f;
-  --ink-faint: #737868;
-  --ledger: #124a38;
-  --ledger-deep: #0c3327;
-  --ledger-bright: #1c7a54;
-  --ledger-tint: #dbe7de;
-  --brass: #b4802f;
-  --brass-tint: #ece0c6;
-  --rule: #d2d6cb;
-  --rule-strong: #b7bbae;
-  --ink-ground: #0e1a14;
-  --on-dark: #eaebe4;
-  --on-dark-soft: #9aa292;
-  --focus: #1c7a54;
-  --shadow-soft: 0 18px 44px rgba(20, 20, 15, 0.08);
-  --shadow-ledger: 0 18px 38px rgba(18, 74, 56, 0.18);
+  /* Obsidian: canonical tokens */
+  --paper: #05070a;
+  --paper-raised: #0a0f18;
+  --paper-sunk: #070b12;
+  --ink: #f4f6f9;
+  --ink-soft: #a9b4c6;
+  --ink-faint: #7c8798;
+  --ledger: #132e4d;
+  --ledger-deep: #0b1d33;
+  --ledger-bright: #275a93;
+  --ledger-tint: #16273d;
+  --brass: #b89b62;
+  --brass-tint: #dec48e;
+  --rule: #1a2432;
+  --rule-strong: #2a3a52;
+  --ink-ground: #05070a;
+  --on-dark: #f4f6f9;
+  --on-dark-soft: #a9b4c6;
+  --focus: #dec48e;
+  --shadow-soft: 0 18px 44px rgba(2, 4, 8, 0.55);
+  --shadow-ledger: 0 18px 38px rgba(19, 46, 77, 0.45);
 
-  /* Type */
+  /* Type. Legacy family names alias the Obsidian faces so old rules
+     (which still reference them) render in the new type scale. */
   --font-sans: var(--font-inter);
-  --font-display: var(--font-fraunces);
-  --font-mono: var(--font-ibm-plex-mono);
+  --font-display: var(--font-plus-jakarta);
+  --font-mono: var(--font-jetbrains-mono);
+  --font-fraunces: var(--font-plus-jakarta);
+  --font-ibm-plex-mono: var(--font-jetbrains-mono);
 
   /* Measures */
   --measure-wide: min(1280px, calc(100% - 2rem));
@@ -215,7 +233,7 @@ html {
   /* ---- Legacy aliases → Ledger (retired in Phase 8) ---- */
   --bg-midnight: var(--ledger-deep);
   --bg-ink: var(--ink-ground);
-  --bg-ink-soft: #12261c;
+  --bg-ink-soft: #0a0f18;
   --bg-canvas: var(--paper);
   --bg-editorial: var(--paper-raised);
   --bg-surface: var(--paper-raised);
@@ -232,7 +250,7 @@ html {
   --text-ink: var(--ink);
   --text-soft: var(--ink-soft);
   --border-hairline: var(--rule);
-  --border-dark: #23402f;
+  --border-dark: #1a2a3f;
   --border-soft: var(--rule);
   --surface-warm: var(--paper-raised);
   --focus-ring: var(--focus);
@@ -244,9 +262,9 @@ html {
   --color-foreground: var(--foreground);
 }
 
-/* Growth Ledger is an intentionally light, paper-based identity, so the page
-   ground stays paper regardless of OS dark-mode. Dark is reserved for specific
-   surfaces (footer, feature bands) applied explicitly via tokens. */
+/* Obsidian is an intentionally dark identity, so the page ground stays
+   obsidian regardless of OS mode. Panels lift to navy and accents stay
+   antique gold and deep navy, applied explicitly via tokens. */
 
 body {
   background: var(--background);
@@ -266,12 +284,25 @@ textarea {
 }
 
 ::selection {
-  background: rgba(28, 122, 84, 0.26);
+  background: rgba(184, 155, 98, 0.32);
   color: var(--ink);
 }
 
 .font-display {
   font-family: var(--font-fraunces), Georgia, serif;
+}
+
+/* Comp-faithful heading tracking: the mockup stylesheet applies -0.025em to
+   every display heading. Kept in the base layer so explicit tracking
+   utilities on legacy pages still win the cascade, matching the comp. */
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    letter-spacing: -0.025em;
+  }
 }
 
 /* ============================================================
@@ -426,7 +457,7 @@ textarea {
   background:
     radial-gradient(circle at 20% 15%, rgba(28, 122, 84, 0.16), transparent 28rem),
     radial-gradient(circle at 82% 22%, rgba(180, 128, 47, 0.22), transparent 30rem),
-    linear-gradient(180deg, #0c3327 0%, var(--bg-ink) 48%, #0e1a14 100%);
+    linear-gradient(180deg, #1b3355 0%, var(--bg-ink) 48%, #0e1a14 100%);
 }
 
 .wg-shell-container {
@@ -467,6 +498,40 @@ textarea {
 [data-stagger] > * {
   opacity: 0;
   transform: translateY(22px);
+}
+
+/* Editorial scroll reveal, ported from mockup 01: sections fade up from a
+   blurred 14px offset when they enter the viewport. SSR keeps the document
+   fully visible (crawlers, no-JS readers and static captures all see the
+   whole page); the island arms the hidden state only after the first scroll
+   interaction, so the reveal animation never costs content visibility. */
+.wg-reveal {
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.wg-reveal-armed .wg-reveal:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(14px);
+  filter: blur(4px);
+}
+
+html.wg-reveal-armed .wg-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wg-reveal,
+  html.wg-reveal-armed .wg-reveal:not(.is-visible) {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none;
+  }
 }
 
 html.wg-reduced-motion [data-reveal],
@@ -838,7 +903,7 @@ html.wg-motion-ready [data-stagger] > *.is-visible {
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.9);
   border-radius: 2.25rem;
-  background: #0c3327;
+  background: #1b3355;
   box-shadow: 0 38px 80px rgba(18, 74, 56, 0.24);
 }
 
@@ -893,7 +958,7 @@ html.wg-motion-ready [data-stagger] > *.is-visible {
 }
 
 .founder-credibility {
-  background: #0c3327;
+  background: #1b3355;
   color: #fff;
 }
 
@@ -906,7 +971,7 @@ html.wg-motion-ready [data-stagger] > *.is-visible {
   margin: 0;
   padding: 1.6rem 1.1rem;
   border-right: 1px solid rgba(255, 255, 255, 0.1);
-  color: #dbe7de;
+  color: #f0f4fa;
   font-size: 0.82rem;
   font-weight: 750;
   line-height: 1.5;
@@ -1022,7 +1087,7 @@ html.wg-motion-ready [data-stagger] > *.is-visible {
 }
 
 .founder-work {
-  background: #0c3327;
+  background: #1b3355;
   color: #fff;
 }
 
@@ -1094,7 +1159,7 @@ html.wg-motion-ready [data-stagger] > *.is-visible {
 .founder-platform-card li {
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   padding: 0 0 0.9rem 1.1rem;
-  color: #dbe7de;
+  color: #f0f4fa;
   font-size: 0.88rem;
   line-height: 1.55;
 }
@@ -1124,7 +1189,7 @@ html.wg-motion-ready [data-stagger] > *.is-visible {
   position: relative;
   aspect-ratio: 4 / 3;
   overflow: hidden;
-  background: #0c3327;
+  background: #1b3355;
 }
 
 .founder-project-copy {
@@ -1240,7 +1305,7 @@ html.wg-motion-ready [data-stagger] > *.is-visible {
 
 .founder-statement p {
   margin: 1.8rem 0 0;
-  color: #dbe7de;
+  color: #f0f4fa;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.14em;
@@ -4154,7 +4219,7 @@ html.wg-motion-ready .approved-homepage .approved-cycle-needle {
 .academy-article h3 a { color: inherit; text-decoration: none; }
 .academy-article p { margin: 14px 0 0; color: #454a3f; line-height: 1.65; }
 
-.academy-case-study { background: #0c3327; }
+.academy-case-study { background: #1b3355; }
 .academy-case-study h2,
 .academy-final h2 { color: white; }
 .academy-case-steps { display: grid; gap: 1px; background: rgba(219, 231, 222, 0.2); }
@@ -4264,7 +4329,7 @@ html.wg-motion-ready .approved-homepage .approved-cycle-needle {
 .tools-hero h1,
 .tool-detail-hero h1 { max-width: 770px; margin-top: 25px; font-family: var(--font-display), Georgia, serif; font-size: clamp(4.5rem,7.4vw,8rem); font-weight: 500; line-height: .88; letter-spacing: -.065em; }
 .tools-hero-copy,
-.tool-detail-intro { max-width: 650px; margin-top: 30px; color: #dbe7de; font-size: clamp(1rem,1.4vw,1.18rem); line-height: 1.8; }
+.tool-detail-intro { max-width: 650px; margin-top: 30px; color: #f0f4fa; font-size: clamp(1rem,1.4vw,1.18rem); line-height: 1.8; }
 .tools-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 .tools-button { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; gap: 10px; padding: 0 22px; border: 1px solid transparent; border-radius: .55rem; font-size: .86rem; font-weight: 850; text-decoration: none; transition: transform .2s ease, border-color .2s ease, background .2s ease, box-shadow .2s ease; }
 .tools-button:hover,
@@ -4276,7 +4341,7 @@ html.wg-motion-ready .approved-homepage .approved-cycle-needle {
 .tool-detail-back:focus-visible { outline: 3px solid #7cc6a2; outline-offset: 4px; }
 .tools-button-primary { background: linear-gradient(135deg,var(--ledger),var(--ledger-deep)); color: #fff; box-shadow: 0 18px 38px rgba(28,122,84,.28); }
 .tools-button-secondary { border-color: rgba(219,231,222,.32); color: #fff; background: rgba(255,255,255,.04); }
-.tools-button-dark { background: #0c3327; color: #fff; }
+.tools-button-dark { background: #1b3355; color: #fff; }
 .tools-hero-console { position: relative; min-height: 470px; padding: 30px; border: 1px solid rgba(219,231,222,.2); background: linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.02)); box-shadow: 0 45px 100px rgba(0,0,0,.35); backdrop-filter: blur(18px); }
 .tools-console-top { display: flex; justify-content: space-between; gap: 20px; padding-bottom: 20px; border-bottom: 1px solid rgba(219,231,222,.18); color: #8a9284; font-size: .65rem; font-weight: 850; letter-spacing: .16em; }
 .tools-live { display: inline-flex; align-items: center; gap: 8px; color: #7cc6a2; }
@@ -4308,7 +4373,7 @@ html.wg-motion-ready .approved-homepage .approved-cycle-needle {
 .tools-featured ul { display: grid; gap: 12px; margin: 27px 0 30px; color: #14140f; }
 .tools-featured li { display: flex; gap: 12px; align-items: center; }
 .tools-featured li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--ledger); box-shadow: 0 0 0 5px rgba(28,122,84,.1); }
-.tools-featured-visual { position: relative; min-height: 570px; background: radial-gradient(circle at 50% 50%,rgba(28,122,84,.16),transparent 41%), linear-gradient(145deg,#0c3327,#0e1a14); box-shadow: 0 36px 90px rgba(12,51,39,.25); }
+.tools-featured-visual { position: relative; min-height: 570px; background: radial-gradient(circle at 50% 50%,rgba(28,122,84,.16),transparent 41%), linear-gradient(145deg,#1b3355,#0e1a14); box-shadow: 0 36px 90px rgba(12,51,39,.25); }
 .tools-featured-visual::before { content: ""; position: absolute; inset: 10%; border: 1px solid rgba(28,122,84,.17); border-radius: 50%; box-shadow: 0 0 0 55px rgba(28,122,84,.025); }
 .tools-score-disc { position: absolute; inset: 27%; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid rgba(219,231,222,.32); border-radius: 50%; background: rgba(12,51,39,.88); color: #fff; box-shadow: 0 0 70px rgba(28,122,84,.2); }
 .tools-score-disc span { color: #7cc6a2; font-size: .64rem; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; }
@@ -4339,7 +4404,7 @@ html.wg-motion-ready .approved-homepage .approved-cycle-needle {
 .tools-categories { padding: clamp(86px,10vw,150px) 0; background: #0e1a14; color: #fff; }
 .tools-categories .tools-kicker { color: #7cc6a2; }
 .tools-category-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; margin-top: 62px; background: rgba(219,231,222,.18); border: 1px solid rgba(219,231,222,.18); }
-.tools-category-grid article { min-height: 440px; padding: 34px; background: #0c3327; }
+.tools-category-grid article { min-height: 440px; padding: 34px; background: #1b3355; }
 .tools-category-grid article > span { color: #7cc6a2; font-size: .68rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
 .tools-category-grid h3 { max-width: 290px; margin-top: 80px; font-family: var(--font-display),Georgia,serif; font-size: 2.5rem; font-weight: 500; line-height: 1; letter-spacing: -.04em; }
 .tools-category-grid p { margin-top: 20px; color: #9aa292; font-size: .9rem; line-height: 1.75; }
@@ -4356,7 +4421,7 @@ html.wg-motion-ready .approved-homepage .approved-cycle-needle {
 .tools-guidance-links strong { display: block; margin-top: 8px; font-family: var(--font-display),Georgia,serif; font-size: 1.65rem; font-weight: 500; }
 .tools-guidance-links small { display: block; margin-top: 10px; color: var(--ledger); font-weight: 850; }
 .tools-final-cta,
-.tool-detail-final { padding: 76px 0; background: #0c3327; color: #fff; }
+.tool-detail-final { padding: 76px 0; background: #1b3355; color: #fff; }
 .tools-final-inner { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 40px; align-items: center; }
 .tools-final-inner h2 { max-width: 790px; font-size: clamp(2.7rem,4.5vw,4.8rem); }
 
@@ -4652,7 +4717,7 @@ html.wg-motion-ready .approved-homepage .approved-cycle-needle {
   background:
     radial-gradient(circle at 50% 44%, rgba(28, 122, 84, 0.22), transparent 34%),
     radial-gradient(circle at 82% 18%, rgba(180, 128, 47, 0.18), transparent 24%),
-    linear-gradient(145deg, #0e1a14, #0c3327);
+    linear-gradient(145deg, #0e1a14, #1b3355);
   box-shadow: 0 45px 100px rgba(0, 0, 0, 0.36);
 }
 
@@ -5229,9 +5294,9 @@ html.wg-motion-ready .approved-homepage .approved-cycle-needle {
 }
 
 .contact-form-alert {
-  border-color: #e4c671;
-  background: #ece0c6;
-  color: #755b16;
+  border-color: #dec48e;
+  background: #f5ebd9;
+  color: #7d6740;
 }
 
 .contact-form-status-success {
@@ -5288,7 +5353,7 @@ html.wg-motion-ready .approved-homepage .approved-cycle-needle {
 }
 
 .contact-control:focus {
-  border-color: #1c7a54;
+  border-color: #47699a;
   box-shadow: 0 0 0 4px rgba(28, 122, 84, 0.12);
 }
 
@@ -5329,7 +5394,7 @@ textarea.contact-control {
 
 .contact-submit-disabled {
   cursor: not-allowed;
-  background: #124a38;
+  background: #274672;
 }
 
 .contact-form-footnote {
@@ -5830,7 +5895,7 @@ textarea.contact-control {
   /*
     Page-scoped faint text colour. The shared --ink-faint (#737868) only reaches
     4.00:1 on --paper and 3.57:1 on --ledger-tint, and every place this page uses
-    faint text it is small (0.58rem–0.8rem), so none of it qualifies as WCAG
+    faint text it is small (0.58rem to 0.8rem), so none of it qualifies as WCAG
     "large text". This is the same hue 14% darker: 4.56:1 at worst against every
     background used on the page, which clears AA for normal text. Defined here
     rather than by editing --ink-faint so no other page's design changes.
@@ -7376,6 +7441,265 @@ textarea.automation-control {
   .automation-button:hover,
   .automation-product-card:hover,
   .automation-submit-ready:hover {
+    transform: none;
+  }
+}
+
+/* ============================================================
+   Obsidian brand components (rebuild, approved mockup world)
+   ============================================================ */
+
+.btn-gold {
+  background: linear-gradient(135deg, #dec48e 0%, #b89b62 100%);
+  color: #05070a;
+  box-shadow: 0 10px 28px -10px rgba(184, 155, 98, 0.55);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-gold:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  box-shadow: 0 14px 34px -10px rgba(184, 155, 98, 0.7);
+}
+
+.btn-glass {
+  background: rgba(13, 30, 51, 0.6);
+  border: 1px solid rgba(184, 155, 98, 0.35);
+  color: #f4f6f9;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-glass:hover {
+  border-color: rgba(222, 196, 142, 0.7);
+  background: rgba(19, 46, 77, 0.75);
+  transform: translateY(-1px);
+}
+
+.text-gold-silk {
+  background: linear-gradient(100deg, #dec48e 0%, #f1dfb6 45%, #b89b62 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.studio-glass {
+  background: rgba(10, 15, 24, 0.72);
+  border: 1px solid rgba(184, 155, 98, 0.22);
+  backdrop-filter: blur(18px);
+}
+
+.border-beam {
+  position: relative;
+}
+
+.border-beam::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(120deg, rgba(184, 155, 98, 0.55), rgba(184, 155, 98, 0.08) 35%, rgba(222, 196, 142, 0.45) 65%, rgba(184, 155, 98, 0.12));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(184, 155, 98, 0.45), transparent);
+}
+
+/* The mockup's orbiting beam head (conic gradient with a near-white tip),
+   frozen at the comp frame with the head across the top edge of the card.
+   Used on the services closing CTA card, whose frozen comp shows that
+   bright ring as part of the region's ink. */
+.border-beam-cta {
+  position: relative;
+  isolation: isolate;
+}
+
+.border-beam-cta::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from 18deg,
+    transparent 0deg,
+    transparent 255deg,
+    rgba(184, 155, 98, 0.35) 295deg,
+    #DEC48E 335deg,
+    #F4F1EA 350deg,
+    transparent 360deg
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+@keyframes wg-status-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.55; transform: scale(0.82); }
+}
+
+.status-pulse {
+  animation: wg-status-pulse 2s ease-in-out infinite;
+}
+
+@keyframes wg-wave-bar {
+  from { transform: scaleY(0.35); }
+  to { transform: scaleY(1); }
+}
+
+.wave-bar {
+  transform-origin: center;
+  animation: wg-wave-bar 0.9s ease-in-out infinite alternate;
+}
+
+@keyframes wg-typing-dot {
+  0%, 60%, 100% { opacity: 0.35; transform: translateY(0); }
+  30% { opacity: 1; transform: translateY(-2px); }
+}
+
+.typing-dot {
+  animation: wg-typing-dot 1.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-gold,
+  .btn-glass {
+    transition: none;
+  }
+
+  .btn-gold:hover,
+  .btn-glass:hover {
+    transform: none;
+  }
+
+  .status-pulse,
+  .wave-bar,
+  .typing-dot,
+  .beam-pulse {
+    animation: none;
+  }
+}
+
+/* ============================================================
+   Obsidian brand components (approved comp motion classes)
+   ============================================================ */
+
+.card-3d-wrap {
+  perspective: 1100px;
+}
+
+.card-3d {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.card-3d::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 20%), rgba(222, 196, 142, 0.14), transparent 60%);
+}
+
+.card-3d:hover {
+  border-color: rgba(222, 196, 142, 0.48);
+  box-shadow: 0 34px 72px -26px rgba(0, 0, 0, 0.96), inset 0 1px 0 rgba(222, 196, 142, 0.28);
+}
+
+.card-3d:hover::before {
+  opacity: 1;
+}
+
+.card-3d-depth {
+  transform: translateZ(22px);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes wg-beam-flow {
+  0% { stroke-dashoffset: 260; opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { stroke-dashoffset: -260; opacity: 0; }
+}
+
+.beam-pulse {
+  stroke-dasharray: 72 220;
+  animation: wg-beam-flow 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes wg-laser-spark {
+  0% { transform: translateY(0) scale(0.7); opacity: 0; }
+  35% { opacity: 0.95; }
+  100% { transform: translateY(-28px) scale(0.2); opacity: 0; }
+}
+
+.laser-spark {
+  animation: wg-laser-spark 2.2s ease-out infinite;
+}
+
+@keyframes wg-fade-slide-in {
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.fade-slide-in {
+  animation: wg-fade-slide-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* FAQ accordion (native details, no JS required) */
+.wg-faq-item summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.wg-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.wg-faq-mark-open {
+  display: none;
+}
+
+.wg-faq-item[open] .wg-faq-mark-closed {
+  display: none;
+}
+
+.wg-faq-item[open] .wg-faq-mark-open {
+  display: inline;
+}
+
+/* Open-item gold border, synced by the native exclusive accordion (details
+   name="wg-faq") so no interaction island is needed for the FAQ. */
+.wg-faq-item[open] {
+  border-color: rgba(222, 196, 142, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-3d,
+  .card-3d-depth {
+    transition: none;
+  }
+
+  .beam-pulse,
+  .laser-spark {
+    animation: none;
+  }
+
+  .fade-slide-in {
+    animation: none;
+    opacity: 1;
     transform: none;
   }
 }
