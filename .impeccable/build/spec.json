@@ -1,17 +1,16 @@
 {
   "tool": "comp-spec",
   "version": 1,
-  "createdAt": "2026-12-17T09:37:02.022Z",
-  "comp": ".impeccable/reference/pricing-1440-full.png",
+  "createdAt": "2026-12-17T12:12:59.271Z",
+  "comp": ".impeccable/reference/portfolio-1440-full.png",
   "warnings": [
     "region header: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region hero-text: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region hero-scope-studio: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region starting-tiers: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region ai-setup-tiers: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region audits-care: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region value-comparison: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region pricing-faq: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region case-stage: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region accountability: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region grid-header: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region portfolio-cards: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region framework: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region footer: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region ambient-bg: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region ambient-bg: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
@@ -19,123 +18,91 @@
   "uncoveredInkCells": [],
   "compSize": {
     "width": 1440,
-    "height": 4232
+    "height": 2881
   },
-  "aspect": 0.3403,
+  "aspect": 0.4998,
   "orientation": "portrait",
   "palette": [
     {
-      "hex": "#08090c",
-      "coverage": 0.9627
+      "hex": "#08080b",
+      "coverage": 0.966
     },
     {
-      "hex": "#1a2731",
-      "coverage": 0.0141
+      "hex": "#2f2f28",
+      "coverage": 0.011
     },
     {
-      "hex": "#f6f6f6",
-      "coverage": 0.0109
+      "hex": "#8393a4",
+      "coverage": 0.0091
     },
     {
-      "hex": "#8393a3",
-      "coverage": 0.0062
+      "hex": "#f8f8f8",
+      "coverage": 0.0081
     },
     {
-      "hex": "#cdb47b",
-      "coverage": 0.0061
+      "hex": "#c8ae76",
+      "coverage": 0.0058
     }
   ],
   "bands": [
     {
-      "y": 0.0053,
+      "y": 0.0078,
       "strength": 0.2634
     },
     {
-      "y": 0.0479,
-      "strength": 0.4234
+      "y": 0.1016,
+      "strength": 0.524
     },
     {
-      "y": 0.0691,
-      "strength": 0.2687
+      "y": 0.1328,
+      "strength": 0.3078
     },
     {
-      "y": 0.0904,
-      "strength": 0.2499
+      "y": 0.1758,
+      "strength": 0.4476
     },
     {
-      "y": 0.1383,
-      "strength": 0.2751
+      "y": 0.2148,
+      "strength": 0.3662
     },
     {
-      "y": 0.2287,
-      "strength": 0.5625
+      "y": 0.3242,
+      "strength": 0.5755
     },
     {
-      "y": 0.258,
-      "strength": 0.2053
+      "y": 0.3477,
+      "strength": 0.3932
     },
     {
-      "y": 0.2926,
-      "strength": 0.4753
+      "y": 0.3945,
+      "strength": 0.759
     },
     {
-      "y": 0.3298,
-      "strength": 0.3283
+      "y": 0.4219,
+      "strength": 0.3307
     },
     {
-      "y": 0.3564,
-      "strength": 0.5802
+      "y": 0.5039,
+      "strength": 0.384
     },
     {
-      "y": 0.3936,
-      "strength": 0.2645
+      "y": 0.7383,
+      "strength": 0.4867
     },
     {
-      "y": 0.4202,
-      "strength": 0.9442
-    },
-    {
-      "y": 0.4521,
-      "strength": 0.5634
-    },
-    {
-      "y": 0.484,
+      "y": 0.7969,
       "strength": 0.3057
     },
     {
-      "y": 0.516,
-      "strength": 0.4435
-    },
-    {
-      "y": 0.6197,
-      "strength": 0.6279
-    },
-    {
-      "y": 0.6729,
-      "strength": 0.3182
-    },
-    {
-      "y": 0.7766,
-      "strength": 0.4076
-    },
-    {
-      "y": 0.8165,
-      "strength": 0.2685
-    },
-    {
-      "y": 0.859,
-      "strength": 0.3535
-    },
-    {
-      "y": 0.9176,
+      "y": 0.8789,
       "strength": 0.2116
     },
     {
-      "y": 0.9415,
-      "strength": 0.2215
+      "y": 0.9141,
+      "strength": 0.2495
     },
     {
-      "y": 0.9814,
+      "y": 0.9727,
       "strength": 0.2329
     }
   ],
@@ -143,14 +110,14 @@
     {
       "id": "header",
       "kind": "chrome",
-      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp (owner decision), nav with Case Studies + Pricing, gold Start a Review CTA, reused verbatim from homepage/services/AI-Setup rebuild",
+      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp (owner decision), 6-link nav with Case Studies active, gold 'Start a Review' CTA; bottom hairline at y80",
       "grid": null,
       "codeDrawn": true,
       "box": {
         "x": 0,
         "y": 0,
         "w": 1,
-        "h": 0.0191
+        "h": 0.0281
       },
       "px": {
         "x": 0,
@@ -162,19 +129,19 @@
       "palette": [
         {
           "hex": "#080808",
-          "coverage": 0.9405
+          "coverage": 0.9411
         },
         {
           "hex": "#bfa36c",
           "coverage": 0.0441
         },
         {
-          "hex": "#242415",
-          "coverage": 0.0082
+          "hex": "#242414",
+          "coverage": 0.0079
         },
         {
-          "hex": "#90a0b0",
-          "coverage": 0.0038
+          "hex": "#8f9faf",
+          "coverage": 0.0036
         },
         {
           "hex": "#988048",
@@ -182,7 +149,7 @@
         }
       ],
       "detail": {
-        "energy": 19.0117
+        "energy": 19.2176
       },
       "medium": "semantic",
       "plate": null,
@@ -195,46 +162,46 @@
     {
       "id": "hero-text",
       "kind": "text",
-      "note": "left hero column: kicker pill, H1 'Transparent Website and Business AI Pricing Without Hidden Lock-In.' with gold-silk spans, lead paragraph, primary 'Book a Scope & AI Review' + secondary 'Compare Packages' CTAs, three trust checks (Fixed Scope Before Build / Zero AI API Markup / Realistic 2 to 8 Week Delivery). Comp kicker pill prints debug prefix 'MOCKUP 04/14 /'; owner precedent (mock badges and inspector chrome are not product UI) governs: build renders the pill with 'TRANSPARENT PRICING' only",
+      "note": "left hero column (5 of 12): kicker pill 'CASE STUDIES & PROOF' (mock-badge prefix stripped per owner chrome precedent), H1 'Selected Websites, Platforms, and AI Workflows Without Inflated Claims.' with gold-silk span, lead paragraph, gold CTA 'Discuss Your Project' to /contact/ plus glass 'Browse All Work' anchor to #portfolio-grid",
       "grid": null,
       "codeDrawn": true,
       "box": {
-        "x": 0.075,
-        "y": 0.0307,
-        "w": 0.3333,
-        "h": 0.1257
+        "x": 0.0778,
+        "y": 0.0476,
+        "w": 0.3528,
+        "h": 0.1607
       },
       "px": {
-        "x": 108,
-        "y": 130,
-        "w": 480,
-        "h": 532
+        "x": 112,
+        "y": 137,
+        "w": 508,
+        "h": 463
       },
-      "aspect": 0.9023,
+      "aspect": 1.0972,
       "palette": [
         {
           "hex": "#080808",
-          "coverage": 0.7915
+          "coverage": 0.7736
         },
         {
-          "hex": "#c6aa73",
-          "coverage": 0.0737
+          "hex": "#c4a971",
+          "coverage": 0.092
         },
         {
-          "hex": "#f6f6f6",
-          "coverage": 0.0611
+          "hex": "#081728",
+          "coverage": 0.0536
         },
         {
-          "hex": "#081729",
-          "coverage": 0.0494
+          "hex": "#f8f8f8",
+          "coverage": 0.052
         },
         {
-          "hex": "#8795a5",
-          "coverage": 0.0243
+          "hex": "#37352a",
+          "coverage": 0.0287
         }
       ],
       "detail": {
-        "energy": 41.4433
+        "energy": 42.7462
       },
       "medium": "semantic",
       "plate": null,
@@ -246,203 +213,94 @@
       "type": {
         "comp": {
           "lines": 5,
-          "glyphs": 69,
-          "capHeightPx": 38.9,
+          "glyphs": 68,
+          "capHeightPx": 39,
           "inkIsDark": false,
           "allCaps": false,
-          "advance": 0.6849,
-          "advTall": 0.6027,
-          "advX": 0.6849,
-          "gap": 0.0822,
-          "xRatio": 0.7397,
-          "stemW": 0.2138,
-          "contrast": 1.2067,
-          "serif": 0.9973,
-          "densTall": 0.5904,
-          "densX": 0.637,
-          "weight": 0.5904
+          "advance": 0.676,
+          "advTall": 0.5172,
+          "advX": 0.6857,
+          "gap": 0.0556,
+          "xRatio": 0.7301,
+          "stemW": 0.2072,
+          "contrast": 1.1812,
+          "serif": 1.0015,
+          "densTall": 0.5634,
+          "densX": 0.6163,
+          "weight": 0.5634
         },
         "widthClass": "normal",
         "weightClass": "bold",
         "chosen": {
-          "family": "Inter Tight",
+          "family": "Bricolage Grotesque",
           "weight": 700,
           "fontSizePx": 53,
           "source": "index",
           "fp": {
             "lines": 1,
-            "glyphs": 53,
-            "capHeightPx": 37.8,
+            "glyphs": 55,
+            "capHeightPx": 39,
             "inkIsDark": true,
             "allCaps": false,
-            "advance": 0.6887,
-            "advTall": 0.5563,
-            "advX": 0.7152,
-            "gap": 0.106,
-            "xRatio": 0.7351,
-            "stemW": 0.2138,
-            "contrast": 1.2586,
-            "serif": 1,
-            "densTall": 0.602,
-            "densX": 0.6407,
-            "weight": 0.602
+            "advance": 0.6671,
+            "advTall": 0.5004,
+            "advX": 0.6928,
+            "gap": 0.1155,
+            "xRatio": 0.7441,
+            "stemW": 0.1954,
+            "contrast": 1.1975,
+            "serif": null,
+            "densTall": 0.5586,
+            "densX": 0.5957,
+            "weight": 0.5586
           },
-          "stamp": "a8fbbb15fd29"
+          "stamp": "c6ebfc780fb9"
         }
       }
     },
     {
-      "id": "hero-scope-studio",
+      "id": "case-stage",
       "kind": "chrome",
-      "note": "right glass panel 'Interactive Scope & Investment Studio': small WebGL orb, 'Live Estimate' badge, subtitle line, four website build tier buttons (AI Only / Foundation / Growth selected / Platform), two add-on rows with Included and Optional chips, 'ESTIMATED STARTING SCORE' row with gold 'Confirm Exact Scope' CTA and typical timeline line; interactive client island, code-drawn",
+      "note": "right glass case-study stage (7 of 12), border-beam: miniature browser chrome (3 dots, url pill, 'Client Build' badge), 3 stage tabs (J Luxe Medical Aesthetics / NOUN Compass / Blog-to-Social AI), stage title + description, 'Delivered Architecture Flow' beam trace with 3 nodes, proof note and 'Inspect Details' link to the J Luxe case study blog post; client island cycles the three stages",
       "grid": null,
       "codeDrawn": true,
       "box": {
-        "x": 0.4556,
-        "y": 0.0501,
-        "w": 0.4361,
-        "h": 0.077
+        "x": 0.4417,
+        "y": 0.0521,
+        "w": 0.4806,
+        "h": 0.1562
       },
       "px": {
-        "x": 656,
-        "y": 212,
-        "w": 628,
-        "h": 326
+        "x": 636,
+        "y": 150,
+        "w": 692,
+        "h": 450
       },
-      "aspect": 1.9264,
+      "aspect": 1.5378,
       "palette": [
         {
-          "hex": "#080814",
-          "coverage": 0.7929
+          "hex": "#080913",
+          "coverage": 0.9225
         },
         {
-          "hex": "#0f293d",
-          "coverage": 0.1395
+          "hex": "#192847",
+          "coverage": 0.0365
         },
         {
-          "hex": "#d0ba80",
-          "coverage": 0.0336
+          "hex": "#312c2c",
+          "coverage": 0.0253
         },
         {
-          "hex": "#1d2121",
-          "coverage": 0.0197
-        },
-        {
-          "hex": "#ab8f5a",
-          "coverage": 0.0143
-        }
-      ],
-      "detail": {
-        "energy": 22.191
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      }
-    },
-    {
-      "id": "starting-tiers",
-      "kind": "text",
-      "note": "eyebrow 'CLEAR STARTING TIERS', H2 'Website Builds, AI Setup, and Ongoing Care', right-aligned track filter pill group (All Tracks selected / Website Builds / AI Setup & Automation / Audits & Monthly Care), 'Website Builds' label with '2 to 8 Weeks Delivery' note, then three package cards: Foundation 'From $1,500', Growth 'From $3,500' with Most Popular badge, Platform 'From $6,500'; each card carries kind label, price, description, timeline line, three bullets, quote CTA button",
-      "grid": null,
-      "codeDrawn": true,
-      "box": {
-        "x": 0.0778,
-        "y": 0.2174,
-        "w": 0.8444,
-        "h": 0.1607
-      },
-      "px": {
-        "x": 112,
-        "y": 920,
-        "w": 1216,
-        "h": 680
-      },
-      "aspect": 1.7882,
-      "palette": [
-        {
-          "hex": "#080a11",
-          "coverage": 0.9404
-        },
-        {
-          "hex": "#33332d",
-          "coverage": 0.0203
-        },
-        {
-          "hex": "#f5f5f5",
-          "coverage": 0.0186
-        },
-        {
-          "hex": "#8290a2",
-          "coverage": 0.0107
-        },
-        {
-          "hex": "#cdb27a",
-          "coverage": 0.01
-        }
-      ],
-      "detail": {
-        "energy": 22.086
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      },
-      "type": {
-        "comp": null,
-        "measuredAt": "2026-12-17T09:42:07.820Z",
-        "note": "no separable lettering in the crop; size by the region box"
-      }
-    },
-    {
-      "id": "ai-setup-tiers",
-      "kind": "text",
-      "note": "'AI Setup and Automation' label with 'Client Owns All API Accounts' note, then three service cards: 'Website & AI Readiness Audit' (kicker ENTRY DIAGNOSTIC, Low-Friction Entry Scope), 'Starter Single-Workflow AI Setup' (kicker FIRST-TIME AI ADOPTERS, 1 to 2 Weeks meta), 'Connected Website + AI System' (kicker UNIFIED STACK, Custom Fixed Scope); each with description, meta row, CTA button (Request Readiness Audit / Explore AI Setup gold / Scope Connected System)",
-      "grid": null,
-      "codeDrawn": true,
-      "box": {
-        "x": 0.0778,
-        "y": 0.3856,
-        "w": 0.8444,
-        "h": 0.078
-      },
-      "px": {
-        "x": 112,
-        "y": 1632,
-        "w": 1216,
-        "h": 330
-      },
-      "aspect": 3.6848,
-      "palette": [
-        {
-          "hex": "#080a13",
-          "coverage": 0.9268
-        },
-        {
-          "hex": "#cdb47c",
-          "coverage": 0.0221
-        },
-        {
-          "hex": "#342d23",
-          "coverage": 0.0197
-        },
-        {
-          "hex": "#a88d59",
-          "coverage": 0.0161
+          "hex": "#8393a3",
+          "coverage": 0.0094
         },
         {
           "hex": "#f7f7f7",
-          "coverage": 0.0153
+          "coverage": 0.0063
         }
       ],
       "detail": {
-        "energy": 25.0966
+        "energy": 13.604
       },
       "medium": "semantic",
       "plate": null,
@@ -450,130 +308,51 @@
       "surface": {
         "flat": false,
         "rules": false
-      },
-      "type": {
-        "comp": null,
-        "measuredAt": "2026-12-17T09:42:08.413Z",
-        "note": "no separable lettering in the crop; size by the region box"
       }
     },
     {
-      "id": "audits-care",
+      "id": "accountability",
       "kind": "text",
-      "note": "'Audits and Monthly Care' label with 'No Long-Term Lock-In' note, then two wide recurring-care cards: 'Monthly Website Maintenance & Support' (kicker ONGOING CARE, meta links View Maintenance Service / Read Maintenance Guide) and 'Technical SEO Retainer' (kicker SEARCH GROWTH, meta links View SEO Service / Read Monthly SEO Case Guide)",
+      "note": "full-width accountability banner: mono '[ACCOUNTABILITY]' marker plus the honest-proof notice (outcomes describe delivered design and implementation improvements; no measured traffic, ranking, revenue or conversion claims unless a case study names baseline, date range and measurement source)",
       "grid": null,
       "codeDrawn": true,
       "box": {
         "x": 0.0778,
-        "y": 0.4802,
+        "y": 0.2079,
         "w": 0.8444,
-        "h": 0.0638
+        "h": 0.0257
       },
       "px": {
         "x": 112,
-        "y": 2032,
+        "y": 599,
         "w": 1216,
-        "h": 270
+        "h": 74
       },
-      "aspect": 4.5037,
+      "aspect": 16.4324,
       "palette": [
         {
-          "hex": "#080912",
-          "coverage": 0.9382
+          "hex": "#080808",
+          "coverage": 0.8621
         },
         {
-          "hex": "#2f2a22",
-          "coverage": 0.0288
+          "hex": "#303024",
+          "coverage": 0.0558
         },
         {
-          "hex": "#8290a0",
-          "coverage": 0.014
+          "hex": "#818ea0",
+          "coverage": 0.0468
         },
         {
-          "hex": "#f4f4f4",
-          "coverage": 0.0121
+          "hex": "#4d5360",
+          "coverage": 0.0301
         },
         {
-          "hex": "#545c6c",
-          "coverage": 0.0069
+          "hex": "#232333",
+          "coverage": 0.0052
         }
       ],
       "detail": {
-        "energy": 18.3098
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      },
-      "type": {
-        "comp": {
-          "lines": 3,
-          "glyphs": 292,
-          "capHeightPx": 10.2,
-          "inkIsDark": false,
-          "allCaps": false,
-          "advance": 0.5565,
-          "advTall": 0.5181,
-          "advX": 0.5569,
-          "gap": 0.185,
-          "xRatio": 0.7324,
-          "stemW": 0.1121,
-          "contrast": 0.9751,
-          "serif": 0.5449,
-          "densTall": 0.4183,
-          "densX": 0.4445,
-          "weight": 0.4183
-        },
-        "widthClass": "condensed",
-        "weightClass": "regular"
-      }
-    },
-    {
-      "id": "value-comparison",
-      "kind": "text",
-      "note": "eyebrow 'VALUE COMPARISON', H2 'Cheap Template + Disconnected Tools vs. Web Growth Connected System', right-aligned stack toggle pills (Template Stack / 50/50 Split selected / Web Growth System), drag-compare panel with pill 'Cheaper Template = Disconnected Tools', three limitation columns (Bloated Page Builders / Manual Copy-Paste / 100% Ownership) split by a center handle, caption line about costs of lost sales and rebuilds",
-      "grid": null,
-      "codeDrawn": true,
-      "box": {
-        "x": 0.0778,
-        "y": 0.5936,
-        "w": 0.8444,
-        "h": 0.1219
-      },
-      "px": {
-        "x": 112,
-        "y": 2512,
-        "w": 1216,
-        "h": 516
-      },
-      "aspect": 2.3566,
-      "palette": [
-        {
-          "hex": "#090c11",
-          "coverage": 0.9672
-        },
-        {
-          "hex": "#f7f7f7",
-          "coverage": 0.0177
-        },
-        {
-          "hex": "#83919f",
-          "coverage": 0.0055
-        },
-        {
-          "hex": "#525462",
-          "coverage": 0.0049
-        },
-        {
-          "hex": "#1c2844",
-          "coverage": 0.0047
-        }
-      ],
-      "detail": {
-        "energy": 16.9374
+        "energy": 21.4007
       },
       "medium": "semantic",
       "plate": null,
@@ -585,94 +364,69 @@
       "type": {
         "comp": {
           "lines": 2,
-          "glyphs": 56,
-          "capHeightPx": 26.5,
+          "glyphs": 201,
+          "capHeightPx": 12,
           "inkIsDark": false,
           "allCaps": false,
-          "advance": 0.717,
-          "advTall": 0.7358,
-          "advX": 0.717,
-          "gap": 0.0755,
-          "xRatio": 0.717,
-          "stemW": 0.1954,
-          "contrast": 1.1033,
-          "serif": 1,
-          "densTall": 0.534,
-          "densX": 0.6092,
-          "weight": 0.534
+          "advance": 0.5834,
+          "advTall": 0.365,
+          "advX": 0.5834,
+          "gap": 0.1061,
+          "xRatio": 0.7101,
+          "stemW": 0.1666,
+          "contrast": 1.0457,
+          "serif": 0.7298,
+          "densTall": 0.59,
+          "densX": 0.5926,
+          "weight": 0.59
         },
-        "widthClass": "normal",
-        "weightClass": "medium",
-        "chosen": {
-          "family": "Plus Jakarta Sans",
-          "weight": 700,
-          "fontSizePx": 36,
-          "source": "index",
-          "fp": {
-            "lines": 1,
-            "glyphs": 58,
-            "capHeightPx": 26.5,
-            "inkIsDark": true,
-            "allCaps": false,
-            "advance": 0.717,
-            "advTall": 0.6038,
-            "advX": 0.717,
-            "gap": 0.1132,
-            "xRatio": 0.717,
-            "stemW": 0.1864,
-            "contrast": 1.1125,
-            "serif": 1,
-            "densTall": 0.524,
-            "densX": 0.578,
-            "weight": 0.524
-          },
-          "stamp": "9a720d34e161"
-        }
+        "widthClass": "condensed",
+        "weightClass": "bold"
       }
     },
     {
-      "id": "pricing-faq",
+      "id": "grid-header",
       "kind": "text",
-      "note": "centered FAQ: eyebrow 'PRICING & OWNERSHIP FAQ', H2 'Clear Answers on Timelines, Billing, and Ownership', four-item single-open accordion; first item open showing the timelines answer, others collapsed with plus icons (API costs, code/domain/workflow ownership, no ranking guarantees)",
+      "note": "grid section head above the gold divider: eyebrow 'TRANSPARENTLY LABELED WORK', H2 'Client Builds, In-House Platforms, AI Systems, and Previews', right-aligned filter pill group (All Work (7) / Client Builds / In-House Platforms / AI & Automation / Concept Previews) in a rounded glass tray",
       "grid": null,
       "codeDrawn": true,
       "box": {
-        "x": 0.2111,
-        "y": 0.7656,
-        "w": 0.5778,
-        "h": 0.1144
+        "x": 0.0778,
+        "y": 0.2891,
+        "w": 0.8444,
+        "h": 0.0406
       },
       "px": {
-        "x": 304,
-        "y": 3240,
-        "w": 832,
-        "h": 484
+        "x": 112,
+        "y": 833,
+        "w": 1216,
+        "h": 117
       },
-      "aspect": 1.719,
+      "aspect": 10.3932,
       "palette": [
         {
-          "hex": "#080910",
-          "coverage": 0.9347
+          "hex": "#080809",
+          "coverage": 0.9485
         },
         {
-          "hex": "#f6f6f6",
-          "coverage": 0.0308
+          "hex": "#f7f7f7",
+          "coverage": 0.0192
         },
         {
-          "hex": "#202929",
-          "coverage": 0.0162
+          "hex": "#343022",
+          "coverage": 0.0161
         },
         {
-          "hex": "#8f99a5",
-          "coverage": 0.0106
+          "hex": "#192847",
+          "coverage": 0.0127
         },
         {
-          "hex": "#786850",
-          "coverage": 0.0078
+          "hex": "#8d9bab",
+          "coverage": 0.0035
         }
       ],
       "detail": {
-        "energy": 26.2568
+        "energy": 14.9597
       },
       "medium": "semantic",
       "plate": null,
@@ -684,94 +438,217 @@
       "type": {
         "comp": {
           "lines": 1,
-          "glyphs": 33,
-          "capHeightPx": 26.5,
+          "glyphs": 59,
+          "capHeightPx": 17,
           "inkIsDark": false,
           "allCaps": false,
-          "advance": 0.6415,
-          "advTall": 0.1887,
-          "advX": 0.6792,
-          "gap": 0.1132,
-          "xRatio": 0.717,
-          "stemW": 0.189,
-          "contrast": 1.1036,
+          "advance": 0.7657,
+          "advTall": 0.4712,
+          "advX": 0.9277,
+          "gap": 0.1473,
+          "xRatio": 0.5731,
+          "stemW": 0.1854,
+          "contrast": 0.9114,
           "serif": 1,
-          "densTall": 0.8942,
-          "densX": 0.6234,
-          "weight": 0.8942
+          "densTall": 0.7038,
+          "densX": 0.6992,
+          "weight": 0.7038
+        },
+        "widthClass": "wide",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "portfolio-cards",
+      "kind": "text",
+      "note": "3-column 3D-tilt card grid (rows 3/3/1), owner directive: real work only, no generated or mock imagery. Every card shows the real project as its full-card background (owner directive: the image IS the background): the real view is laid across the whole card with object-cover under a dark obsidian scrim gradient so type stays legible, content sits on top. J Luxe Medical Aesthetics, TLC Interiors Limited, Treats by Ann, i-Fitness and BaseYield use the repo's desktop/tablet/mobile composite covers from the previous design; NOUN Compass uses its live-site composite (public/images/portfolio/nouncompass-cover.webp); Blog-to-Social Automation Engine uses the live workflow guide article composite (public/images/portfolio/blog-to-social-cover.webp, captured from webgrowth.info), with the owner's own workflow capture to swap in later. Card bodies keep url bar, category badge, title, description and links: J Luxe (Client Build, read case study + live site), NOUN Compass (In-House Platform, visit link), Blog-to-Social (AI & Automation, read workflow guide), four Concept Previews with open-preview links; border-beam on the first three, plain glass on previews",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.3631,
+        "w": 0.8444,
+        "h": 0.2895
+      },
+      "px": {
+        "x": 112,
+        "y": 1046,
+        "w": 1216,
+        "h": 834
+      },
+      "aspect": 1.458,
+      "palette": [
+        {
+          "hex": "#080910",
+          "coverage": 0.9518
+        },
+        {
+          "hex": "#2f2a23",
+          "coverage": 0.017
+        },
+        {
+          "hex": "#8290a2",
+          "coverage": 0.0145
+        },
+        {
+          "hex": "#4a5662",
+          "coverage": 0.0104
+        },
+        {
+          "hex": "#182848",
+          "coverage": 0.0064
+        }
+      ],
+      "detail": {
+        "energy": 13.7755
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 7,
+          "glyphs": 793,
+          "capHeightPx": 10.3,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5768,
+          "advTall": 0.4757,
+          "advX": 0.607,
+          "gap": 0.1518,
+          "xRatio": 0.725,
+          "stemW": 0.144,
+          "contrast": 1.0383,
+          "serif": 0.6291,
+          "densTall": 0.4998,
+          "densX": 0.5429,
+          "weight": 0.4998
         },
         "widthClass": "normal",
-        "weightClass": "black",
-        "chosen": {
-          "family": "Plus Jakarta Sans",
-          "weight": 700,
-          "fontSizePx": 36,
-          "source": "index",
-          "fp": {
-            "lines": 1,
-            "glyphs": 42,
-            "capHeightPx": 26.5,
-            "inkIsDark": true,
-            "allCaps": false,
-            "advance": 0.6415,
-            "advTall": 0.1887,
-            "advX": 0.6792,
-            "gap": 0.1509,
-            "xRatio": 0.717,
-            "stemW": 0.1827,
-            "contrast": 1.1038,
-            "serif": 1,
-            "densTall": 0.8565,
-            "densX": 0.5977,
-            "weight": 0.8565
-          },
-          "stamp": "202c2dab23e4"
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "framework",
+      "kind": "text",
+      "note": "decision framework: eyebrow 'OUR DECISION FRAMEWORK', H2 'How Every Project Is Shaped', desktop-only progress-sweep hairline, then 4 glass step cards (01 / CONTEXT, 02 / STRUCTURE, 03 / PRESENTATION, 04 / GROWTH PATH) each with mono index, H3 and body copy",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.7171,
+        "w": 0.8444,
+        "h": 0.1079
+      },
+      "px": {
+        "x": 112,
+        "y": 2066,
+        "w": 1216,
+        "h": 311
+      },
+      "aspect": 3.91,
+      "palette": [
+        {
+          "hex": "#08090f",
+          "coverage": 0.9474
+        },
+        {
+          "hex": "#2f2c32",
+          "coverage": 0.0169
+        },
+        {
+          "hex": "#f6f6f6",
+          "coverage": 0.0161
+        },
+        {
+          "hex": "#8492a4",
+          "coverage": 0.0122
+        },
+        {
+          "hex": "#4f5965",
+          "coverage": 0.0075
         }
+      ],
+      "detail": {
+        "energy": 19.8463
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 231,
+          "capHeightPx": 11.7,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5576,
+          "advTall": 0.5576,
+          "advX": 0.5576,
+          "gap": 0.1858,
+          "xRatio": 0.733,
+          "stemW": 0.1047,
+          "contrast": 0.9697,
+          "serif": 0.491,
+          "densTall": 0.3951,
+          "densX": 0.4565,
+          "weight": 0.3951
+        },
+        "widthClass": "condensed",
+        "weightClass": "regular"
       }
     },
     {
       "id": "footer",
       "kind": "chrome",
-      "note": "shared shipped footer: brand column with wordmark, description, contact lines; SERVICES / FREE TOOLS / REGIONS & GUIDES / COMPANY link columns; legal row with copyright, Privacy, Terms, Editorial, Disclaimer and the footer-only Client Dashboard link",
+      "note": "shared shipped footer: brand column with wordmark and description, SERVICES / FREE TOOLS / REGIONS & GUIDES / COMPANY columns, bottom bar with copyright and policy links plus footer-only Client Dashboard link; top hairline at y2473",
       "grid": null,
       "codeDrawn": true,
       "box": {
         "x": 0,
-        "y": 0.9112,
+        "y": 0.8584,
         "w": 1,
-        "h": 0.0577
+        "h": 0.1416
       },
       "px": {
         "x": 0,
-        "y": 3856,
+        "y": 2473,
         "w": 1440,
-        "h": 244
+        "h": 408
       },
-      "aspect": 5.9016,
+      "aspect": 3.5294,
       "palette": [
         {
           "hex": "#080808",
-          "coverage": 0.9614
+          "coverage": 0.9641
         },
         {
           "hex": "#8492a4",
-          "coverage": 0.0183
+          "coverage": 0.0139
         },
         {
-          "hex": "#535a68",
-          "coverage": 0.0095
+          "hex": "#282818",
+          "coverage": 0.0078
+        },
+        {
+          "hex": "#535b69",
+          "coverage": 0.0076
         },
         {
           "hex": "#2a3339",
-          "coverage": 0.0094
-        },
-        {
-          "hex": "#897959",
-          "coverage": 0.0014
+          "coverage": 0.0066
         }
       ],
       "detail": {
-        "energy": 13.7474
+        "energy": 9.4803
       },
       "medium": "semantic",
       "plate": null,
@@ -784,7 +661,7 @@
     {
       "id": "ambient-bg",
       "kind": "chrome",
-      "note": "single fixed WebGL2 ambient silk-shader canvas plus film grain, shared site-wide with homepage/services/AI-Setup, code-drawn at runtime",
+      "note": "single fixed WebGL2 ambient silk-shader canvas plus film grain, shared site-wide; ground #05070A with subtle gold-navy silk drift, no per-section backgrounds",
       "grid": null,
       "codeDrawn": true,
       "container": true,
@@ -798,33 +675,33 @@
         "x": 0,
         "y": 0,
         "w": 1440,
-        "h": 4232
+        "h": 2881
       },
-      "aspect": 0.3403,
+      "aspect": 0.4998,
       "palette": [
         {
-          "hex": "#08090c",
-          "coverage": 0.9627
+          "hex": "#08080b",
+          "coverage": 0.966
         },
         {
-          "hex": "#1a2731",
-          "coverage": 0.0141
+          "hex": "#2f2f28",
+          "coverage": 0.011
         },
         {
-          "hex": "#f6f6f6",
-          "coverage": 0.0109
+          "hex": "#8393a4",
+          "coverage": 0.0091
         },
         {
-          "hex": "#8393a3",
-          "coverage": 0.0062
+          "hex": "#f8f8f8",
+          "coverage": 0.0081
         },
         {
-          "hex": "#cdb47b",
-          "coverage": 0.0061
+          "hex": "#c8ae76",
+          "coverage": 0.0058
         }
       ],
       "detail": {
-        "energy": 14.1572
+        "energy": 13.8806
       },
       "medium": "semantic",
       "plate": null,
@@ -835,9 +712,9 @@
       }
     }
   ],
-  "compSha256": "347376b0ec93d471da6684ab6d822de8d10aedf7429d9a399f3e506f15544d5c",
+  "compSha256": "1282a052ddb46cc02bdf378fd481bc5efc2c5c8c925151278f7c03f51ec7b726",
   "regionsSource": {
     "path": ".impeccable/build/regions.json",
-    "sha256": "50a4f3bb3c1e9e705c624bce31e644aaa15fbd7eec29718913734a50e94a0b3c"
+    "sha256": "d80bcbbdee8502a9f8bed09928ad7b70e977090c9d41d3017f485315a1147796"
   }
 }

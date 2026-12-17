@@ -18,7 +18,12 @@ const projects = [
   { slug: "i-fitness", url: "https://i-fitness-preview.vercel.app/" },
   { slug: "tlc-interiors", url: "https://tlc-interiors-limited.vercel.app/" },
   { slug: "jluxe", url: "https://www.jluxemedicalaesthetics.com/" },
+  { slug: "nouncompass", url: "https://nouncompass.me/" },
+  { slug: "blog-to-social", url: "https://webgrowth.info/blog/how-we-automate-blog-to-social-content/" },
 ] ;
+
+// Optional slug filter: node scripts/generate-portfolio-assets.mjs nouncompass
+const onlySlug = process.argv[2];
 
 const viewports = [
   { key: "desktop", width: 1440, height: 1080 },
@@ -243,11 +248,12 @@ async function captureProject(browser, project) {
 
 async function main() {
   await ensureDirs();
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless: true, channel: "chrome" });
 
   try {
     const results = [];
     for (const project of projects) {
+      if (onlySlug && project.slug !== onlySlug) continue;
       console.log(`Capturing ${project.slug}...`);
       const result = await captureProject(browser, project);
       results.push(result);

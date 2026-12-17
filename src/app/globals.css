@@ -7703,7 +7703,8 @@ textarea.automation-control {
   }
 
   .beam-pulse,
-  .laser-spark {
+  .laser-spark,
+  .progress-sweep {
     animation: none;
   }
 
