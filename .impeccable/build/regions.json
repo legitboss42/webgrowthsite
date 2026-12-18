@@ -5,63 +5,84 @@
       "kind": "chrome",
       "codeDrawn": true,
       "pixelBox": { "x": 0, "y": 0, "w": 1440, "h": 81 },
-      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp (owner decision), nav links with 'Start a Review' gold CTA; bottom hairline at y80"
+      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp (owner decision), nav keeps shipped Academy item per owner decision 2026-12-18 (mockup 07 FAQ nav variant not shipped), 'Start a Review' gold CTA; bottom hairline at y80"
     },
     {
       "id": "hero-text",
       "kind": "text",
       "codeDrawn": true,
-      "pixelBox": { "x": 112, "y": 137, "w": 508, "h": 330 },
-      "note": "left hero column: kicker pill 'LOW-FRICTION REVIEW FUNNEL' (mock-badge prefix 'MOCKUP 06/14 /' stripped per owner chrome precedent), H1 'Request a Practical Website and AI Readiness Review.' with gold-silk span on 'Website and AI', lead paragraph 'Skip vague discovery calls. Pick your focus and biggest bottleneck on the right to get a tailored starting recommendation, or launch a pre-filled WhatsApp message directly.'"
+      "pixelBox": { "x": 112, "y": 137, "w": 483, "h": 534 },
+      "note": "left hero column: kicker pill 'ABOUT & FOUNDER' (mock-badge prefix 'MOCKUP 07/14 /' stripped per owner chrome precedent), H1 'Premium Websites and Practical Business AI, Built With Discipline.' with gold-silk span on 'Practical Business AI', lead paragraph 'Web Growth is led by Victorious ...', CTA row btn-gold 'Request a Website Review ->' to /contact/ + btn-glass 'View Case Studies' to /portfolio/, checks row 'Founder-Led Execution / Zero Fabricated Claims / Full Client Ownership' at y634"
     },
     {
-      "id": "contact-cards",
-      "kind": "text",
-      "codeDrawn": true,
-      "pixelBox": { "x": 112, "y": 494, "w": 483, "h": 155 },
-      "note": "two stacked glass direct-contact cards: 'DIRECT WHATSAPP' mono label + '+234 806 670 6336' bold + right-aligned 'Chat Now ->' wa.me link; 'DIRECT EMAIL' + 'admin@webgrowth.info' + right-aligned 'Email Us ->' mailto link"
-    },
-    {
-      "id": "triage-studio",
+      "id": "lens-panel",
       "kind": "chrome",
       "codeDrawn": true,
-      "pixelBox": { "x": 635, "y": 137, "w": 693, "h": 752 },
-      "note": "right glass enquiry studio (border-beam panel): 'STEP 1: WHAT IS YOUR PRIMARY FOCUS?' 2x2 focus buttons (AI Setup for My Business active), 'STEP 2: WHAT IS YOUR BIGGEST BOTTLENECK RIGHT NOW?' 2x2 bottleneck buttons (Slow WhatsApp and lead replies active), 'RECOMMENDED STARTING PATH' box with first-paint recommendation, 'STEP 3: SEND YOUR REVIEW REQUEST' form (Your Name / Work Email, Current Website URL (optional), notes textarea 'Briefly describe what you want fixed or automated...'), gold 'Request Written Review ->' + glass 'Send Pre-Filled WhatsApp' buttons, inline hint row; client island, first paint matches the comp verbatim"
+      "pixelBox": { "x": 635, "y": 169, "w": 693, "h": 470 },
+      "note": "right studio-glass border-beam panel 'The Web Growth Architecture Lens': 44px code-drawn WebGL2 orb canvas (2D radial-gradient fallback), mono sub 'Inspect how strategy, engineering, and AI connect under one roof', pill 'SEO / UX / CRO / AI', 3 tabs (01 Websites & Conversion active first paint), lens stage eyebrow DISCIPLINE 01 / WEBSITES & CONVERSION, H2 'Clarity Before Decoration', desc, Connected Execution Chain 3 nodes + beam-pulse SVG, guardrail row + 'Founder-reviewed before launch'; client island, first paint matches comp verbatim"
     },
     {
-      "id": "remote-header",
+      "id": "article-answer",
       "kind": "text",
       "codeDrawn": true,
-      "pixelBox": { "x": 112, "y": 1137, "w": 508, "h": 320 },
-      "note": "remote collaboration column: kicker 'REMOTE COLLABORATION', H2 'Built in Lagos. Serving Nigeria, the United Kingdom, and International SMBs.' (3 lines), paragraph about Lagos (WAT) / London (GMT/BST) process over written specs, Loom walkthroughs, WhatsApp and email, links 'Website Design Lagos ->' and 'Website Design UK ->'"
+      "pixelBox": { "x": 112, "y": 904, "w": 596, "h": 306 },
+      "note": "left studio-glass article: kicker 'DIRECT ANSWER', H2 'What is Web Growth?', paragraph on premium websites, SEO systems and practical business AI, Academy and free diagnostic tools"
     },
     {
-      "id": "globe-panel",
-      "kind": "chrome",
-      "codeDrawn": true,
-      "pixelBox": { "x": 736, "y": 1065, "w": 592, "h": 419 },
-      "note": "glass globe panel: mono row 'Lagos, NG (WAT) <-> London, UK (GMT)' left and 'Drag Globe to Rotate' right, centered 2D canvas dot-matrix globe with gold dots and warm glow (code-drawn, no three.js per lightweight stack rule), drag to rotate"
-    },
-    {
-      "id": "post-contact",
+      "id": "article-why",
       "kind": "text",
       "codeDrawn": true,
-      "pixelBox": { "x": 112, "y": 1659, "w": 1216, "h": 300 },
-      "note": "post-contact section: kicker 'ZERO PUSHY SALES SCRIPTS', H2 'What Happens After You Reach Out', 3 glass cards (STEP 01 / WITHIN 24 HOURS 'No Pushy Sales Scripts'; STEP 02 / PRACTICAL OBSERVATIONS 'Written Observations First'; STEP 03 / CLEAR SCOPE 'Transparent Scope Before Commitment'), cards at x112-504 / x524-916 / x936-1328, y1776-1958"
+      "pixelBox": { "x": 732, "y": 904, "w": 596, "h": 306 },
+      "note": "right studio-glass article: kicker 'WHY IT EXISTS', H2 'Most websites fail before the visitor decides.', paragraph on trust path and turning visitors into enquiries"
+    },
+    {
+      "id": "founder-identity",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": { "x": 161, "y": 1435, "w": 351, "h": 574 },
+      "note": "founder identity card: V crest box, kicker 'FOUNDER-LED PRACTICE', H3 'Victorious', 'Founder Web Growth', rows Primary Base Lagos, Nigeria (WAT) / Client Reach Nigeria, UK & Remote / Core Stack Next.js / SEO / AI Ops, Dedicated Route /victorious/ (kept per owner fold-in decision: /victorious/ keeps its own route), btn-glass 'Open Full Founder Page (/victorious/) ->'"
+    },
+    {
+      "id": "founder-story",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": { "x": 544, "y": 1440, "w": 735, "h": 570 },
+      "note": "founder story column: kicker 'FOUNDER STORY', H2 'A practical design and systems practice built to keep strategy connected to execution.', 2 paragraphs, 6-item expertise grid (Premium business website design & Next.js builds / Website redesign & SEO migration planning / Technical SEO, schema & content architecture / Practical business AI setup (WhatsApp, booking, CRM) / Core Web Vitals, accessibility & mobile UX / GA4, Search Console & conversion tracking)"
+    },
+    {
+      "id": "standards",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": { "x": 112, "y": 2225, "w": 1216, "h": 530 },
+      "note": "WORKING PHILOSOPHY section: kicker, H2 'The Standards Behind Every Build', 6 card-3d tilt cards in 2 rows of 3 at x112/525/939 y2350/2564 w389 h190: 01 POSITIONING Clarity Before Decoration / 02 SPEED Performance as Trust / 03 ARCHITECTURE Search and Conversion Together / 04 BUSINESS AI No AI Theatre (border-beam) / 05 COMMERCIAL FIT Responsible Monetization / 06 ACCOUNTABILITY No Fake Claims"
+    },
+    {
+      "id": "process",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": { "x": 112, "y": 2922, "w": 1216, "h": 350 },
+      "note": "HOW WE WORK section: kicker, H2 'Build Around the Decision Journey', lg-only progress-sweep line, 3 cards at x112/524/936 y3065 w392 h206: 01 DIAGNOSIS 'Understand the business before the interface' / 02 CONVERSION 'Build the trust path' / 03 INFRASTRUCTURE 'Protect the growth foundation'"
+    },
+    {
+      "id": "trust-panel",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": { "x": 112, "y": 3300, "w": 1216, "h": 222 },
+      "note": "studio-glass trust panel: kicker 'TRUST & ACCOUNTABILITY', H3 'No fake claims. No hidden standards.', paragraph on published standards, links Editorial Policy -> /editorial-policy/, Disclaimer -> /disclaimer/, gold 'Read Full FAQ ->' (mockup data-switch-page button becomes Next link to /faq/)"
     },
     {
       "id": "footer",
       "kind": "chrome",
       "codeDrawn": true,
-      "pixelBox": { "x": 0, "y": 2054, "w": 1440, "h": 408 },
-      "note": "shared shipped footer: brand column with wordmark and description, SERVICES / FREE TOOLS / BUSINESS & AREAS / COMPANY columns, bottom bar with copyright and policy links plus footer-only Client Dashboard link; top hairline at y2054"
+      "pixelBox": { "x": 0, "y": 3569, "w": 1440, "h": 488 },
+      "note": "shared shipped footer (contact phase): brand column, SERVICES / FREE TOOLS / Regions & Guides / COMPANY columns, bottom bar with copyright, policy links and footer-only Client Dashboard link; top hairline at y3569"
     },
     {
       "id": "ambient-bg",
       "kind": "chrome",
       "codeDrawn": true,
       "container": true,
-      "pixelBox": { "x": 0, "y": 0, "w": 1440, "h": 2462 },
+      "pixelBox": { "x": 0, "y": 0, "w": 1440, "h": 4057 },
       "note": "single fixed WebGL2 ambient silk-shader canvas plus film grain, shared site-wide; ground #05070A with subtle gold-navy silk drift, no per-section backgrounds"
     }
   ]

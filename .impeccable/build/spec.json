@@ -1,16 +1,19 @@
 {
   "tool": "comp-spec",
   "version": 1,
-  "createdAt": "2026-12-17T13:49:51.274Z",
-  "comp": ".impeccable/reference/contact-1440-full.png",
+  "createdAt": "2026-12-18T07:36:42.114Z",
+  "comp": ".impeccable/reference/about-1440-full.png",
   "warnings": [
     "region header: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region hero-text: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region contact-cards: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region triage-studio: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region remote-header: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region globe-panel: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region post-contact: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region lens-panel: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region article-answer: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region article-why: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region founder-identity: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region founder-story: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region standards: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region process: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region trust-panel: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region footer: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region ambient-bg: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region ambient-bg: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
@@ -18,83 +21,111 @@
   "uncoveredInkCells": [],
   "compSize": {
     "width": 1440,
-    "height": 2462
+    "height": 4057
   },
-  "aspect": 0.5849,
+  "aspect": 0.3549,
   "orientation": "portrait",
   "palette": [
     {
-      "hex": "#08090b",
-      "coverage": 0.9653
-    },
-    {
-      "hex": "#302c27",
-      "coverage": 0.0097
+      "hex": "#08090d",
+      "coverage": 0.9681
     },
     {
       "hex": "#f7f7f7",
-      "coverage": 0.0087
+      "coverage": 0.0107
     },
     {
-      "hex": "#14253f",
-      "coverage": 0.0086
+      "hex": "#8696a6",
+      "coverage": 0.0102
     },
     {
-      "hex": "#c5aa73",
-      "coverage": 0.0078
+      "hex": "#2f322c",
+      "coverage": 0.006
+    },
+    {
+      "hex": "#596270",
+      "coverage": 0.0049
     }
   ],
   "bands": [
     {
-      "y": 0.0091,
-      "strength": 0.2406
+      "y": 0.0055,
+      "strength": 0.2634
     },
     {
-      "y": 0.0822,
-      "strength": 0.4389
+      "y": 0.0471,
+      "strength": 0.3512
     },
     {
-      "y": 0.1324,
-      "strength": 0.4635
+      "y": 0.0859,
+      "strength": 0.5305
     },
     {
-      "y": 0.1735,
-      "strength": 0.2336
+      "y": 0.1247,
+      "strength": 0.3693
     },
     {
-      "y": 0.2009,
-      "strength": 0.226
+      "y": 0.1524,
+      "strength": 0.2475
     },
     {
-      "y": 0.3288,
-      "strength": 0.3482
+      "y": 0.2465,
+      "strength": 0.6918
     },
     {
-      "y": 0.5023,
-      "strength": 0.6269
+      "y": 0.3684,
+      "strength": 0.6275
     },
     {
-      "y": 0.7032,
-      "strength": 0.6024
+      "y": 0.4127,
+      "strength": 0.315
     },
     {
-      "y": 0.7489,
-      "strength": 0.6992
+      "y": 0.4349,
+      "strength": 0.2304
     },
     {
-      "y": 0.7717,
-      "strength": 0.2931
+      "y": 0.4681,
+      "strength": 0.3199
     },
     {
-      "y": 0.8584,
+      "y": 0.5069,
+      "strength": 0.2572
+    },
+    {
+      "y": 0.5762,
+      "strength": 0.4354
+    },
+    {
+      "y": 0.615,
+      "strength": 0.4807
+    },
+    {
+      "y": 0.6676,
+      "strength": 0.3429
+    },
+    {
+      "y": 0.7479,
+      "strength": 0.3837
+    },
+    {
+      "y": 0.7867,
+      "strength": 0.7282
+    },
+    {
+      "y": 0.8504,
+      "strength": 0.4739
+    },
+    {
+      "y": 0.9141,
       "strength": 0.2116
     },
     {
-      "y": 0.8995,
-      "strength": 0.2495
+      "y": 0.9391,
+      "strength": 0.2036
     },
     {
-      "y": 0.968,
+      "y": 0.9806,
       "strength": 0.2329
     }
   ],
@@ -102,14 +133,14 @@
     {
       "id": "header",
       "kind": "chrome",
-      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp (owner decision), nav links with 'Start a Review' gold CTA; bottom hairline at y80",
+      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp (owner decision), nav keeps shipped Academy item per owner decision 2026-12-18 (mockup 07 FAQ nav variant not shipped), 'Start a Review' gold CTA; bottom hairline at y80",
       "grid": null,
       "codeDrawn": true,
       "box": {
         "x": 0,
         "y": 0,
         "w": 1,
-        "h": 0.0329
+        "h": 0.02
       },
       "px": {
         "x": 0,
@@ -121,27 +152,27 @@
       "palette": [
         {
           "hex": "#080808",
-          "coverage": 0.929
+          "coverage": 0.9414
         },
         {
-          "hex": "#cfb175",
-          "coverage": 0.0359
+          "hex": "#bfa36c",
+          "coverage": 0.0437
         },
         {
-          "hex": "#2f2d24",
-          "coverage": 0.021
+          "hex": "#242415",
+          "coverage": 0.0084
         },
         {
-          "hex": "#ac8f5b",
-          "coverage": 0.0095
+          "hex": "#988048",
+          "coverage": 0.0033
         },
         {
-          "hex": "#8e9eae",
-          "coverage": 0.0047
+          "hex": "#f8f8f8",
+          "coverage": 0.0032
         }
       ],
       "detail": {
-        "energy": 18.9074
+        "energy": 18.7787
       },
       "medium": "semantic",
       "plate": null,
@@ -154,46 +185,246 @@
     {
       "id": "hero-text",
       "kind": "text",
-      "note": "left hero column: kicker pill 'LOW-FRICTION REVIEW FUNNEL' (mock-badge prefix 'MOCKUP 06/14 /' stripped per owner chrome precedent), H1 'Request a Practical Website and AI Readiness Review.' with gold-silk span on 'Website and AI', lead paragraph 'Skip vague discovery calls. Pick your focus and biggest bottleneck on the right to get a tailored starting recommendation, or launch a pre-filled WhatsApp message directly.'",
+      "note": "left hero column: kicker pill 'ABOUT & FOUNDER' (mock-badge prefix 'MOCKUP 07/14 /' stripped per owner chrome precedent), H1 'Premium Websites and Practical Business AI, Built With Discipline.' with gold-silk span on 'Practical Business AI', lead paragraph 'Web Growth is led by Victorious ...', CTA row btn-gold 'Request a Website Review ->' to /contact/ + btn-glass 'View Case Studies' to /portfolio/, checks row 'Founder-Led Execution / Zero Fabricated Claims / Full Client Ownership' at y634",
       "grid": null,
       "codeDrawn": true,
       "box": {
         "x": 0.0778,
-        "y": 0.0556,
-        "w": 0.3528,
-        "h": 0.134
+        "y": 0.0338,
+        "w": 0.3354,
+        "h": 0.1316
       },
       "px": {
         "x": 112,
         "y": 137,
-        "w": 508,
-        "h": 330
+        "w": 483,
+        "h": 534
       },
-      "aspect": 1.5394,
+      "aspect": 0.9045,
       "palette": [
         {
           "hex": "#080808",
-          "coverage": 0.8154
+          "coverage": 0.8072
         },
         {
-          "hex": "#c7ac74",
-          "coverage": 0.0664
+          "hex": "#f7f7f6",
+          "coverage": 0.0705
         },
         {
-          "hex": "#081727",
-          "coverage": 0.0488
+          "hex": "#0a1829",
+          "coverage": 0.0534
         },
         {
-          "hex": "#f8f8f7",
-          "coverage": 0.0447
+          "hex": "#cdb27a",
+          "coverage": 0.0416
         },
         {
-          "hex": "#8694a5",
-          "coverage": 0.0247
+          "hex": "#8d9aab",
+          "coverage": 0.0273
         }
       ],
       "detail": {
-        "energy": 44.2216
+        "energy": 43.699
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 5,
+          "glyphs": 67,
+          "capHeightPx": 39,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6575,
+          "advTall": 0.5068,
+          "advX": 0.6575,
+          "gap": 0.0822,
+          "xRatio": 0.7397,
+          "stemW": 0.2103,
+          "contrast": 1.1739,
+          "serif": null,
+          "densTall": 0.7107,
+          "densX": 0.6352,
+          "weight": 0.7107
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "lens-panel",
+      "kind": "chrome",
+      "note": "right studio-glass border-beam panel 'The Web Growth Architecture Lens': 44px code-drawn WebGL2 orb canvas (2D radial-gradient fallback), mono sub 'Inspect how strategy, engineering, and AI connect under one roof', pill 'SEO / UX / CRO / AI', 3 tabs (01 Websites & Conversion active first paint), lens stage eyebrow DISCIPLINE 01 / WEBSITES & CONVERSION, H2 'Clarity Before Decoration', desc, Connected Execution Chain 3 nodes + beam-pulse SVG, guardrail row + 'Founder-reviewed before launch'; client island, first paint matches comp verbatim",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.441,
+        "y": 0.0417,
+        "w": 0.4813,
+        "h": 0.1158
+      },
+      "px": {
+        "x": 635,
+        "y": 169,
+        "w": 693,
+        "h": 470
+      },
+      "aspect": 1.4745,
+      "palette": [
+        {
+          "hex": "#080916",
+          "coverage": 0.9063
+        },
+        {
+          "hex": "#182848",
+          "coverage": 0.045
+        },
+        {
+          "hex": "#343128",
+          "coverage": 0.0281
+        },
+        {
+          "hex": "#333b4a",
+          "coverage": 0.0124
+        },
+        {
+          "hex": "#8a99a9",
+          "coverage": 0.0082
+        }
+      ],
+      "detail": {
+        "energy": 16.8674
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "article-answer",
+      "kind": "text",
+      "note": "left studio-glass article: kicker 'DIRECT ANSWER', H2 'What is Web Growth?', paragraph on premium websites, SEO systems and practical business AI, Academy and free diagnostic tools",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.2228,
+        "w": 0.4139,
+        "h": 0.0754
+      },
+      "px": {
+        "x": 112,
+        "y": 904,
+        "w": 596,
+        "h": 306
+      },
+      "aspect": 1.9477,
+      "palette": [
+        {
+          "hex": "#080a15",
+          "coverage": 0.9175
+        },
+        {
+          "hex": "#8594a6",
+          "coverage": 0.0413
+        },
+        {
+          "hex": "#515968",
+          "coverage": 0.0175
+        },
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.0122
+        },
+        {
+          "hex": "#382828",
+          "coverage": 0.0116
+        }
+      ],
+      "detail": {
+        "energy": 26.4406
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 6,
+          "glyphs": 308,
+          "capHeightPx": 12,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6129,
+          "advTall": 0.4179,
+          "advX": 0.613,
+          "gap": 0.1393,
+          "xRatio": 0.7459,
+          "stemW": 0.1352,
+          "contrast": 1.0286,
+          "serif": 0.6099,
+          "densTall": 0.4511,
+          "densX": 0.4993,
+          "weight": 0.4511
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "article-why",
+      "kind": "text",
+      "note": "right studio-glass article: kicker 'WHY IT EXISTS', H2 'Most websites fail before the visitor decides.', paragraph on trust path and turning visitors into enquiries",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.5083,
+        "y": 0.2228,
+        "w": 0.4139,
+        "h": 0.0754
+      },
+      "px": {
+        "x": 732,
+        "y": 904,
+        "w": 596,
+        "h": 306
+      },
+      "aspect": 1.9477,
+      "palette": [
+        {
+          "hex": "#080a15",
+          "coverage": 0.9174
+        },
+        {
+          "hex": "#8392a3",
+          "coverage": 0.0281
+        },
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.0257
+        },
+        {
+          "hex": "#352826",
+          "coverage": 0.0146
+        },
+        {
+          "hex": "#5b6271",
+          "coverage": 0.0142
+        }
+      ],
+      "detail": {
+        "energy": 29.4177
       },
       "medium": "semantic",
       "plate": null,
@@ -205,94 +436,69 @@
       "type": {
         "comp": {
           "lines": 3,
-          "glyphs": 41,
-          "capHeightPx": 35.8,
+          "glyphs": 151,
+          "capHeightPx": 11.8,
           "inkIsDark": false,
           "allCaps": false,
-          "advance": 0.6805,
-          "advTall": 0.6301,
-          "advX": 0.6805,
-          "gap": 0.0822,
-          "xRatio": 0.7171,
-          "stemW": 0.2125,
-          "contrast": 1.1992,
-          "serif": 1.0024,
-          "densTall": 0.5714,
-          "densX": 0.6387,
-          "weight": 0.5714
+          "advance": 0.5949,
+          "advTall": 0.453,
+          "advX": 0.5949,
+          "gap": 0.17,
+          "xRatio": 0.7547,
+          "stemW": 0.1104,
+          "contrast": 1.0138,
+          "serif": 0.4724,
+          "densTall": 0.3835,
+          "densX": 0.4254,
+          "weight": 0.3835
         },
         "widthClass": "normal",
-        "weightClass": "bold",
-        "chosen": {
-          "family": "Inter Tight",
-          "weight": 700,
-          "fontSizePx": 48,
-          "source": "index",
-          "fp": {
-            "lines": 1,
-            "glyphs": 42,
-            "capHeightPx": 36,
-            "inkIsDark": true,
-            "allCaps": false,
-            "advance": 0.6668,
-            "advTall": 0.6946,
-            "advX": 0.6668,
-            "gap": 0.0833,
-            "xRatio": 0.7361,
-            "stemW": 0.2038,
-            "contrast": 1.2466,
-            "serif": 1,
-            "densTall": 0.5882,
-            "densX": 0.6343,
-            "weight": 0.5882
-          },
-          "stamp": "0be403558476"
-        }
+        "weightClass": "regular"
       }
     },
     {
-      "id": "contact-cards",
+      "id": "founder-identity",
       "kind": "text",
-      "note": "two stacked glass direct-contact cards: 'DIRECT WHATSAPP' mono label + '+234 806 670 6336' bold + right-aligned 'Chat Now ->' wa.me link; 'DIRECT EMAIL' + 'admin@webgrowth.info' + right-aligned 'Email Us ->' mailto link",
+      "note": "founder identity card: V crest box, kicker 'FOUNDER-LED PRACTICE', H3 'Victorious', 'Founder Web Growth', rows Primary Base Lagos, Nigeria (WAT) / Client Reach Nigeria, UK & Remote / Core Stack Next.js / SEO / AI Ops, Dedicated Route /victorious/ (kept per owner fold-in decision: /victorious/ keeps its own route), btn-glass 'Open Full Founder Page (/victorious/) ->'",
       "grid": null,
       "codeDrawn": true,
       "box": {
-        "x": 0.0778,
-        "y": 0.2006,
-        "w": 0.3354,
-        "h": 0.063
+        "x": 0.1118,
+        "y": 0.3537,
+        "w": 0.2437,
+        "h": 0.1415
       },
       "px": {
-        "x": 112,
-        "y": 494,
-        "w": 483,
-        "h": 155
+        "x": 161,
+        "y": 1435,
+        "w": 351,
+        "h": 574
       },
-      "aspect": 3.1161,
+      "aspect": 0.6115,
       "palette": [
         {
-          "hex": "#080913",
-          "coverage": 0.9497
+          "hex": "#080912",
+          "coverage": 0.9555
         },
         {
-          "hex": "#2a2927",
-          "coverage": 0.0262
+          "hex": "#3b3b32",
+          "coverage": 0.0169
         },
         {
-          "hex": "#f2f2f3",
-          "coverage": 0.0113
+          "hex": "#0c2838",
+          "coverage": 0.0129
         },
         {
-          "hex": "#c1af7d",
-          "coverage": 0.009
+          "hex": "#081838",
+          "coverage": 0.011
         },
         {
-          "hex": "#acacb3",
-          "coverage": 0.0039
+          "hex": "#f8f8f8",
+          "coverage": 0.0037
         }
       ],
       "detail": {
-        "energy": 14.5525
+        "energy": 10.3856
       },
       "medium": "semantic",
       "plate": null,
@@ -303,122 +509,70 @@
       },
       "type": {
         "comp": {
-          "lines": 1,
-          "glyphs": 8,
-          "capHeightPx": 11.4,
+          "lines": 6,
+          "glyphs": 146,
+          "capHeightPx": 8.9,
           "inkIsDark": false,
-          "allCaps": true,
-          "advance": 0.7184,
-          "advTall": 0.7184,
-          "advX": null,
-          "gap": 0.1466,
-          "xRatio": null,
-          "stemW": 0.2286,
-          "contrast": 1.0958,
-          "serif": null,
-          "densTall": 0.594,
-          "densX": null,
-          "weight": 0.594
+          "allCaps": false,
+          "advance": 0.5792,
+          "advTall": 0.5846,
+          "advX": 0.5792,
+          "gap": 0.1931,
+          "xRatio": 0.7217,
+          "stemW": 0.1639,
+          "contrast": 1.186,
+          "serif": 1.485,
+          "densTall": 0.5076,
+          "densX": 0.5083,
+          "weight": 0.5076
         },
-        "widthClass": "normal",
-        "weightClass": "bold"
+        "widthClass": "condensed",
+        "weightClass": "medium"
       }
     },
     {
-      "id": "triage-studio",
-      "kind": "chrome",
-      "note": "right glass enquiry studio (border-beam panel): 'STEP 1: WHAT IS YOUR PRIMARY FOCUS?' 2x2 focus buttons (AI Setup for My Business active), 'STEP 2: WHAT IS YOUR BIGGEST BOTTLENECK RIGHT NOW?' 2x2 bottleneck buttons (Slow WhatsApp and lead replies active), 'RECOMMENDED STARTING PATH' box with first-paint recommendation, 'STEP 3: SEND YOUR REVIEW REQUEST' form (Your Name / Work Email, Current Website URL (optional), notes textarea 'Briefly describe what you want fixed or automated...'), gold 'Request Written Review ->' + glass 'Send Pre-Filled WhatsApp' buttons, inline hint row; client island, first paint matches the comp verbatim",
-      "grid": null,
-      "codeDrawn": true,
-      "box": {
-        "x": 0.441,
-        "y": 0.0556,
-        "w": 0.4813,
-        "h": 0.3054
-      },
-      "px": {
-        "x": 635,
-        "y": 137,
-        "w": 693,
-        "h": 752
-      },
-      "aspect": 0.9215,
-      "palette": [
-        {
-          "hex": "#090b12",
-          "coverage": 0.9002
-        },
-        {
-          "hex": "#122643",
-          "coverage": 0.0513
-        },
-        {
-          "hex": "#ccb27b",
-          "coverage": 0.0186
-        },
-        {
-          "hex": "#392d24",
-          "coverage": 0.0168
-        },
-        {
-          "hex": "#aa8d58",
-          "coverage": 0.0131
-        }
-      ],
-      "detail": {
-        "energy": 13.4662
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      }
-    },
-    {
-      "id": "remote-header",
+      "id": "founder-story",
       "kind": "text",
-      "note": "remote collaboration column: kicker 'REMOTE COLLABORATION', H2 'Built in Lagos. Serving Nigeria, the United Kingdom, and International SMBs.' (3 lines), paragraph about Lagos (WAT) / London (GMT/BST) process over written specs, Loom walkthroughs, WhatsApp and email, links 'Website Design Lagos ->' and 'Website Design UK ->'",
+      "note": "founder story column: kicker 'FOUNDER STORY', H2 'A practical design and systems practice built to keep strategy connected to execution.', 2 paragraphs, 6-item expertise grid (Premium business website design & Next.js builds / Website redesign & SEO migration planning / Technical SEO, schema & content architecture / Practical business AI setup (WhatsApp, booking, CRM) / Core Web Vitals, accessibility & mobile UX / GA4, Search Console & conversion tracking)",
       "grid": null,
       "codeDrawn": true,
       "box": {
-        "x": 0.0778,
-        "y": 0.4618,
-        "w": 0.3528,
-        "h": 0.13
+        "x": 0.3778,
+        "y": 0.3549,
+        "w": 0.5104,
+        "h": 0.1405
       },
       "px": {
-        "x": 112,
-        "y": 1137,
-        "w": 508,
-        "h": 320
+        "x": 544,
+        "y": 1440,
+        "w": 735,
+        "h": 570
       },
-      "aspect": 1.5875,
+      "aspect": 1.2895,
       "palette": [
         {
-          "hex": "#08080a",
-          "coverage": 0.8595
+          "hex": "#080814",
+          "coverage": 0.8889
         },
         {
-          "hex": "#f6f6f7",
-          "coverage": 0.0713
+          "hex": "#f5f5f5",
+          "coverage": 0.0379
         },
         {
-          "hex": "#8c99a8",
-          "coverage": 0.0286
+          "hex": "#8d9aaa",
+          "coverage": 0.0342
         },
         {
-          "hex": "#606570",
-          "coverage": 0.0221
+          "hex": "#414553",
+          "coverage": 0.0239
         },
         {
-          "hex": "#353b42",
-          "coverage": 0.0185
+          "hex": "#67717d",
+          "coverage": 0.0151
         }
       ],
       "detail": {
-        "energy": 49.4382
+        "energy": 37.7257
       },
       "medium": "semantic",
       "plate": null,
@@ -430,113 +584,69 @@
       "type": {
         "comp": {
           "lines": 2,
-          "glyphs": 52,
+          "glyphs": 63,
           "capHeightPx": 26.5,
           "inkIsDark": false,
           "allCaps": false,
-          "advance": 0.6604,
-          "advTall": 0.4906,
-          "advX": 0.6792,
-          "gap": 0.1132,
-          "xRatio": 0.717,
-          "stemW": 0.1931,
-          "contrast": 1.106,
+          "advance": 0.6601,
+          "advTall": 0.4904,
+          "advX": 0.7167,
+          "gap": 0.0754,
+          "xRatio": 0.7174,
+          "stemW": 0.1986,
+          "contrast": 1.1147,
           "serif": 1,
-          "densTall": 0.625,
-          "densX": 0.6297,
-          "weight": 0.625
+          "densTall": 0.5442,
+          "densX": 0.6267,
+          "weight": 0.5442
         },
         "widthClass": "normal",
-        "weightClass": "bold"
+        "weightClass": "medium"
       }
     },
     {
-      "id": "globe-panel",
-      "kind": "chrome",
-      "note": "glass globe panel: mono row 'Lagos, NG (WAT) <-> London, UK (GMT)' left and 'Drag Globe to Rotate' right, centered 2D canvas dot-matrix globe with gold dots and warm glow (code-drawn, no three.js per lightweight stack rule), drag to rotate",
-      "grid": null,
-      "codeDrawn": true,
-      "box": {
-        "x": 0.5111,
-        "y": 0.4326,
-        "w": 0.4111,
-        "h": 0.1702
-      },
-      "px": {
-        "x": 736,
-        "y": 1065,
-        "w": 592,
-        "h": 419
-      },
-      "aspect": 1.4129,
-      "palette": [
-        {
-          "hex": "#090a14",
-          "coverage": 0.9744
-        },
-        {
-          "hex": "#312b25",
-          "coverage": 0.0246
-        },
-        {
-          "hex": "#282838",
-          "coverage": 0.001
-        }
-      ],
-      "detail": {
-        "energy": 3.2724
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      }
-    },
-    {
-      "id": "post-contact",
+      "id": "standards",
       "kind": "text",
-      "note": "post-contact section: kicker 'ZERO PUSHY SALES SCRIPTS', H2 'What Happens After You Reach Out', 3 glass cards (STEP 01 / WITHIN 24 HOURS 'No Pushy Sales Scripts'; STEP 02 / PRACTICAL OBSERVATIONS 'Written Observations First'; STEP 03 / CLEAR SCOPE 'Transparent Scope Before Commitment'), cards at x112-504 / x524-916 / x936-1328, y1776-1958",
+      "note": "WORKING PHILOSOPHY section: kicker, H2 'The Standards Behind Every Build', 6 card-3d tilt cards in 2 rows of 3 at x112/525/939 y2350/2564 w389 h190: 01 POSITIONING Clarity Before Decoration / 02 SPEED Performance as Trust / 03 ARCHITECTURE Search and Conversion Together / 04 BUSINESS AI No AI Theatre (border-beam) / 05 COMMERCIAL FIT Responsible Monetization / 06 ACCOUNTABILITY No Fake Claims",
       "grid": null,
       "codeDrawn": true,
       "box": {
         "x": 0.0778,
-        "y": 0.6738,
+        "y": 0.5484,
         "w": 0.8444,
-        "h": 0.1219
+        "h": 0.1306
       },
       "px": {
         "x": 112,
-        "y": 1659,
+        "y": 2225,
         "w": 1216,
-        "h": 300
+        "h": 530
       },
-      "aspect": 4.0533,
+      "aspect": 2.2943,
       "palette": [
         {
           "hex": "#080910",
-          "coverage": 0.9383
+          "coverage": 0.9576
         },
         {
           "hex": "#f7f7f7",
-          "coverage": 0.0217
+          "coverage": 0.0142
         },
         {
-          "hex": "#8592a2",
-          "coverage": 0.0158
+          "hex": "#8494a5",
+          "coverage": 0.0129
         },
         {
-          "hex": "#322a27",
-          "coverage": 0.0153
+          "hex": "#362b26",
+          "coverage": 0.0081
         },
         {
-          "hex": "#333745",
-          "coverage": 0.0088
+          "hex": "#5b636f",
+          "coverage": 0.0072
         }
       ],
       "detail": {
-        "energy": 24.5157
+        "energy": 18.1999
       },
       "medium": "semantic",
       "plate": null,
@@ -547,70 +657,243 @@
       },
       "type": {
         "comp": {
-          "lines": 3,
-          "glyphs": 285,
+          "lines": 5,
+          "glyphs": 441,
           "capHeightPx": 11.8,
           "inkIsDark": false,
           "allCaps": false,
-          "advance": 0.5584,
-          "advTall": 0.4461,
-          "advX": 0.5584,
-          "gap": 0.1551,
-          "xRatio": 0.7333,
-          "stemW": 0.0973,
-          "contrast": 0.869,
-          "serif": 0.4953,
-          "densTall": 0.3707,
-          "densX": 0.4364,
-          "weight": 0.3707
+          "advance": 0.5878,
+          "advTall": 0.5569,
+          "advX": 0.5878,
+          "gap": 0.1548,
+          "xRatio": 0.733,
+          "stemW": 0.1089,
+          "contrast": 0.919,
+          "serif": 0.496,
+          "densTall": 0.4365,
+          "densX": 0.4764,
+          "weight": 0.4365
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "process",
+      "kind": "text",
+      "note": "HOW WE WORK section: kicker, H2 'Build Around the Decision Journey', lg-only progress-sweep line, 3 cards at x112/524/936 y3065 w392 h206: 01 DIAGNOSIS 'Understand the business before the interface' / 02 CONVERSION 'Build the trust path' / 03 INFRASTRUCTURE 'Protect the growth foundation'",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.7202,
+        "w": 0.8444,
+        "h": 0.0863
+      },
+      "px": {
+        "x": 112,
+        "y": 2922,
+        "w": 1216,
+        "h": 350
+      },
+      "aspect": 3.4743,
+      "palette": [
+        {
+          "hex": "#08090e",
+          "coverage": 0.9546
+        },
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.0191
+        },
+        {
+          "hex": "#8592a1",
+          "coverage": 0.0111
+        },
+        {
+          "hex": "#32343d",
+          "coverage": 0.0086
+        },
+        {
+          "hex": "#525c64",
+          "coverage": 0.0065
+        }
+      ],
+      "detail": {
+        "energy": 19.6725
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 125,
+          "capHeightPx": 12.4,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.551,
+          "advTall": 0.6456,
+          "advX": 0.551,
+          "gap": 0.1378,
+          "xRatio": 0.7122,
+          "stemW": 0.202,
+          "contrast": 1.365,
+          "serif": 0.8427,
+          "densTall": 0.5357,
+          "densX": 0.4537,
+          "weight": 0.5357
         },
         "widthClass": "condensed",
-        "weightClass": "regular"
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "trust-panel",
+      "kind": "text",
+      "note": "studio-glass trust panel: kicker 'TRUST & ACCOUNTABILITY', H3 'No fake claims. No hidden standards.', paragraph on published standards, links Editorial Policy -> /editorial-policy/, Disclaimer -> /disclaimer/, gold 'Read Full FAQ ->' (mockup data-switch-page button becomes Next link to /faq/)",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.8134,
+        "w": 0.8444,
+        "h": 0.0547
+      },
+      "px": {
+        "x": 112,
+        "y": 3300,
+        "w": 1216,
+        "h": 222
+      },
+      "aspect": 5.4775,
+      "palette": [
+        {
+          "hex": "#080813",
+          "coverage": 0.9503
+        },
+        {
+          "hex": "#363227",
+          "coverage": 0.0225
+        },
+        {
+          "hex": "#bda16a",
+          "coverage": 0.014
+        },
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.0081
+        },
+        {
+          "hex": "#8492a2",
+          "coverage": 0.0052
+        }
+      ],
+      "detail": {
+        "energy": 13.8902
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 25,
+          "capHeightPx": 47.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.3506,
+          "advTall": 0.4887,
+          "advX": 0.2762,
+          "gap": 0.0425,
+          "xRatio": 0.8084,
+          "stemW": 0.0664,
+          "contrast": 1.1066,
+          "serif": null,
+          "densTall": 0.2589,
+          "densX": 0.2598,
+          "weight": 0.2589
+        },
+        "widthClass": "compressed",
+        "weightClass": "light",
+        "chosen": {
+          "family": "Cairo Play",
+          "weight": 300,
+          "fontSizePx": 64,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 26,
+            "capHeightPx": 47.5,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.5263,
+            "advTall": 0.4947,
+            "advX": 0.5263,
+            "gap": 0.1684,
+            "xRatio": 0.6947,
+            "stemW": 0.0678,
+            "contrast": 1.1024,
+            "serif": null,
+            "densTall": 0.2699,
+            "densX": 0.2999,
+            "weight": 0.2699
+          },
+          "stamp": "6b6dcb23cd85"
+        }
       }
     },
     {
       "id": "footer",
       "kind": "chrome",
-      "note": "shared shipped footer: brand column with wordmark and description, SERVICES / FREE TOOLS / BUSINESS & AREAS / COMPANY columns, bottom bar with copyright and policy links plus footer-only Client Dashboard link; top hairline at y2054",
+      "note": "shared shipped footer (contact phase): brand column, SERVICES / FREE TOOLS / Regions & Guides / COMPANY columns, bottom bar with copyright, policy links and footer-only Client Dashboard link; top hairline at y3569",
       "grid": null,
       "codeDrawn": true,
       "box": {
         "x": 0,
-        "y": 0.8343,
+        "y": 0.8797,
         "w": 1,
-        "h": 0.1657
+        "h": 0.1203
       },
       "px": {
         "x": 0,
-        "y": 2054,
+        "y": 3569,
         "w": 1440,
-        "h": 408
+        "h": 488
       },
-      "aspect": 3.5294,
+      "aspect": 2.9508,
       "palette": [
         {
           "hex": "#080808",
-          "coverage": 0.9641
+          "coverage": 0.9755
         },
         {
-          "hex": "#8492a4",
-          "coverage": 0.0139
+          "hex": "#8391a3",
+          "coverage": 0.0118
         },
         {
-          "hex": "#282818",
-          "coverage": 0.0078
+          "hex": "#535a68",
+          "coverage": 0.006
         },
         {
-          "hex": "#535b69",
-          "coverage": 0.0076
+          "hex": "#2a3338",
+          "coverage": 0.0059
         },
         {
-          "hex": "#2a3339",
-          "coverage": 0.0066
+          "hex": "#d8c888",
+          "coverage": 0.0007
         }
       ],
       "detail": {
-        "energy": 9.4803
+        "energy": 8.0946
       },
       "medium": "semantic",
       "plate": null,
@@ -637,33 +920,33 @@
         "x": 0,
         "y": 0,
         "w": 1440,
-        "h": 2462
+        "h": 4057
       },
-      "aspect": 0.5849,
+      "aspect": 0.3549,
       "palette": [
         {
-          "hex": "#08090b",
-          "coverage": 0.9653
-        },
-        {
-          "hex": "#302c27",
-          "coverage": 0.0097
+          "hex": "#08090d",
+          "coverage": 0.9681
         },
         {
           "hex": "#f7f7f7",
-          "coverage": 0.0087
+          "coverage": 0.0107
         },
         {
-          "hex": "#14253f",
-          "coverage": 0.0086
+          "hex": "#8696a6",
+          "coverage": 0.0102
         },
         {
-          "hex": "#c5aa73",
-          "coverage": 0.0078
+          "hex": "#2f322c",
+          "coverage": 0.006
+        },
+        {
+          "hex": "#596270",
+          "coverage": 0.0049
         }
       ],
       "detail": {
-        "energy": 13.2915
+        "energy": 14.9093
       },
       "medium": "semantic",
       "plate": null,
@@ -674,9 +957,9 @@
       }
     }
   ],
-  "compSha256": "157fb12fb1f65b033429d49b236d446f67d3ea1824c0e2275da0a38af46cdd50",
+  "compSha256": "371d01259804cebe9c83e82a00fce3c66f1220d82c4037bd72a5309598d86fbd",
   "regionsSource": {
     "path": ".impeccable/build/regions.json",
-    "sha256": "e1f645403529958e7acdbe67609aed894468b5947e3405b5efdfaa4414895409"
+    "sha256": "5f8734a7c0095a1dc0a21c28a11dfb34cc57225b620b1122a0b20ac8ae134250"
   }
 }

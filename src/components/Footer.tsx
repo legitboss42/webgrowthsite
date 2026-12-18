@@ -39,12 +39,15 @@ const regionLinks = [
   { href: "/blog/small-business-website-maintenance-plan/", label: "Maintenance Guide" },
 ];
 
+/* Company column follows the mockup 07 comp (owner decision 2026-12-18):
+   Founder (Victorious) links to /victorious/ and FAQ precedes Contact. */
 const companyLinks = [
   { href: "/about/", label: "About" },
+  { href: "/victorious/", label: "Founder (Victorious)" },
   { href: "/pricing/", label: "Pricing" },
   { href: "/portfolio/", label: "Case Studies" },
-  { href: "/contact/", label: "Contact" },
   { href: "/faq/", label: "FAQ" },
+  { href: "/contact/", label: "Contact" },
 ];
 
 const legalLinks = [
