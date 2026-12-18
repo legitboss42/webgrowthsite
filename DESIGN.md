@@ -127,6 +127,8 @@ The palette is a strict six-stop world: obsidian grounds, a navy ledger ramp, on
 ### Named Rules
 **The Ledger Voice Rule.** Anything that is data, status, a timestamp, or a label speaks in JetBrains Mono uppercase with wide tracking; prose never does. Display faces never appear below H3 weight contexts on this surface.
 
+**The Data-Label Kicker Rule.** Mono uppercase kickers and eyebrows above headings (hero pills, section labels, card eyebrows, route tags) are this world's data-label system, not decorative marketing garnish. Owner commitment recorded 2026-12-18 across the full 14-mockup batch: every approved comp carries them verbatim, and each must carry locational or status data (route, count, timeline policy, service slug), never an adjective. They ship only where the comp shows them.
+
 ## Layout
 
 Single centered container: `mx-auto max-w-7xl px-4 sm:px-6 lg:px-8`, giving 1216px of content at desktop. The hero is a 12-column grid at lg (`lg:grid-cols-12`, 5/7 split, gap-10) and stacks to one column below lg. Section rhythm is `py-20 lg:py-24`; the fixed header clears content via `pt-16 md:pt-[81px]` on the main wrapper, and anchored sections carry `scroll-margin-top: 110px`.
@@ -173,7 +175,7 @@ Contact forms (not on this surface yet) inherit the same language when built: na
 Fixed header, content clears it at 81px on desktop; nav labels in Inter with mono accents; the dashboard link lives only in the footer. The hero console and tool showcases are the signature interactive components: glass instrument panels, mono data rows, typing dots, wave bars, and CRM log rows, all server-rendered on first paint and hydrated only for interaction.
 
 ### Motion Grammar
-Scroll reveals use `.wg-reveal` (opacity 0, 14px rise, 4px blur) toggled to `.is-visible` at 0.7s cubic-bezier(0.22, 1, 0.36, 1), the studio ease used across card tilts and fade-slide-ins. Keyframe accents: `wg-status-pulse` (2s), `wg-wave-bar` (0.9s), `wg-typing-dot` (1.2s), `wg-beam-flow` (3.2s). Every one has a `prefers-reduced-motion: reduce` kill path, and the OS reduced-motion preference wins over any motion-ready class.
+Scroll reveals use `.wg-reveal` (opacity 0, 14px rise, 4px blur) toggled to `.is-visible` at 0.7s cubic-bezier(0.22, 1, 0.36, 1), the studio ease used across card tilts and fade-slide-ins. Keyframe accents: `wg-status-pulse` (2s), `wg-wave-bar` (0.9s), `wg-typing-dot` (1.2s), `wg-beam-flow` (3.2s), `wg-gold-shimmer` (11s linear background-position sweep on `.text-gold-silk`, the comp's silver-gold silk treatment: #F8FAFC into #DEC48E into #B89B62 at 220% size). Every one has a `prefers-reduced-motion: reduce` kill path, and the OS reduced-motion preference wins over any motion-ready class.
 
 ## Do's and Don'ts
 

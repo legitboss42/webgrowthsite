@@ -7476,10 +7476,28 @@ textarea.automation-control {
 }
 
 .text-gold-silk {
-  background: linear-gradient(100deg, #dec48e 0%, #f1dfb6 45%, #b89b62 100%);
+  background: linear-gradient(110deg, #f8fafc 0%, #dec48e 34%, #b89b62 68%, #dec48e 100%);
+  background-size: 220% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  animation: wg-gold-shimmer 11s linear infinite;
+}
+
+@keyframes wg-gold-shimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 220% center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text-gold-silk {
+    animation: none;
+    background-position: 50% center;
+  }
 }
 
 .studio-glass {
