@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { dispatchWhatsAppAutomationEvent, secureAutomationSecretEqual, type WhatsAppAutomationEvent } from "@/lib/whatsapp/automationRuntime";
+import { dispatchWhatsAppAutomationEvent, resumeWhatsAppAutomationQuestion, secureAutomationSecretEqual, type WhatsAppAutomationEvent } from "@/lib/whatsapp/automationRuntime";
 import { getCachedActiveWhatsAppWorkspaceIds, getCachedWhatsAppProcessorSecret } from "@/lib/whatsapp/processorConfig";
 import { runWithWhatsAppWorkspace } from "@/lib/whatsapp/workspaceContext";
 
@@ -49,6 +49,22 @@ export async function POST(request: Request) {
     payload: (body.payload && typeof body.payload === "object" && !Array.isArray(body.payload) ? body.payload : {}) as Record<string, unknown>,
     message: (body.message && typeof body.message === "object" && !Array.isArray(body.message) ? body.message : undefined) as WhatsAppAutomationEvent["message"],
   };
+
+  // Interactive replies resume a pending ASK_QUESTION job instead of dispatching
+  // a fresh event — mirror the production webhook so button/list choices work.
+  const interactiveReplyId = typeof event.payload?.interactiveReplyId === "string" ? (event.payload.interactiveReplyId as string).trim() : "";
+  if (type === "NEW_MESSAGE" && interactiveReplyId && event.waId) {
+    const resumed = await runWithWhatsAppWorkspace(workspaceId, () => resumeWhatsAppAutomationQuestion({
+      waId: event.waId!,
+      messageId: typeof event.message?.id === "string" ? event.message.id : event.eventKey,
+      replyId: interactiveReplyId,
+      replyTitle: typeof event.payload?.interactiveReplyTitle === "string" ? (event.payload.interactiveReplyTitle as string) : undefined,
+      replyDescription: typeof event.payload?.interactiveReplyDescription === "string" ? (event.payload.interactiveReplyDescription as string) : undefined,
+      timestamp: typeof event.message?.timestamp === "number" ? event.message.timestamp : undefined,
+    }));
+    if (resumed.resumed > 0) return NextResponse.json({ ok: true, workspaceId, eventKey: event.eventKey, started: resumed.resumed, skipped: 0, failed: 0, resumed: true });
+    if ("failed" in resumed && resumed.failed) return NextResponse.json({ ok: false, workspaceId, eventKey: event.eventKey, started: 0, skipped: 0, failed: 1 }, { status: 500 });
+  }
 
   const result = await runWithWhatsAppWorkspace(workspaceId, () => dispatchWhatsAppAutomationEvent(event));
   return NextResponse.json({ ok: true, workspaceId, eventKey: event.eventKey, ...result });
