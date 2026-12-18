@@ -81,7 +81,10 @@ export async function POST(request: Request) {
           });
         },
         shouldUseSafeReply: async (message) => {
-          const campaign = await recordWhatsAppCampaignInbound({ waId: message.waId, messageId: message.messageId, timestamp: message.timestamp, text: message.text }); if (campaign.optedOut || !legacyReplies) return false;
+          console.log("[DEBUG] shouldUseSafeReply called, legacyReplies:", legacyReplies);
+          const campaign = await recordWhatsAppCampaignInbound({ waId: message.waId, messageId: message.messageId, timestamp: message.timestamp, text: message.text }); 
+          console.log("[DEBUG] Campaign check:", { optedOut: campaign.optedOut, legacyReplies });
+          if (campaign.optedOut || !legacyReplies) return false;
           console.log("[DEBUG] About to dispatch automations for message:", message.messageId);
           const automation = await dispatchMessageAutomations(message);
           console.log("[DEBUG] Automation dispatch result:", automation);
