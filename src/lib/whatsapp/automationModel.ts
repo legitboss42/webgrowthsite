@@ -221,6 +221,7 @@ export function validateWhatsAppAutomationInput(value: Record<string, unknown>):
 }
 export function normalizeWhatsAppAutomationRow(row: Record<string, unknown>): WhatsAppAutomation {
   const checked = validateWhatsAppAutomationInput({ name: row.name, description: row.description, status: row.status, triggerType: row.trigger_type, triggerConfig: row.trigger_config, conditionJoin: row.condition_join, conditions: row.conditions, actions: row.actions });
+  if (!checked.ok) console.error("[DEBUG-AUTO] automation failed validation and will not run", JSON.stringify({ id: row.id, name: row.name, error: checked.error }));
   const value: WhatsAppAutomationInput = checked.ok ? checked.value : { name: cleanString(row.name, 80) || "Invalid automation", description: cleanString(row.description, 240), status: "PAUSED", triggerType: "NEW_MESSAGE", triggerConfig: {}, conditionJoin: "AND", conditions: [], actions: [{ type: "STOP" }] };
   return { id: String(row.id || ""), ...value, version: Math.max(1, Number(row.version) || 1), createdByMemberId: typeof row.created_by_member_id === "string" ? row.created_by_member_id : undefined, updatedByMemberId: typeof row.updated_by_member_id === "string" ? row.updated_by_member_id : undefined, activatedAt: typeof row.activated_at === "string" ? row.activated_at : undefined, pausedAt: typeof row.paused_at === "string" ? row.paused_at : undefined, createdAt: typeof row.created_at === "string" ? row.created_at : undefined, updatedAt: typeof row.updated_at === "string" ? row.updated_at : undefined };
 }
