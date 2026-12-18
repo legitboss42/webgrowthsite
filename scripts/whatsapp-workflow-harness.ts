@@ -112,7 +112,7 @@ async function recordInbound(messageId: string, text: string) {
     headers: { apikey: SERVICE_KEY, Authorization: `Bearer ${SERVICE_KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({
       conversation_id: (await rest<{ id: string }>(`whatsapp_conversations?contact_id=eq.${await contactId()}&select=id&order=last_message_at.desc&limit=1`)).rows[0]?.id,
-      wa_id: WA_ID, direction: "inbound", message_text: text, whatsapp_message_id: messageId,
+      direction: "inbound", message_text: text, whatsapp_message_id: messageId,
       message_type: "text", delivery_status: "delivered", message_timestamp: new Date().toISOString(), created_at: new Date().toISOString(),
     }),
   });
