@@ -81,15 +81,17 @@ export async function POST(request: Request) {
           });
         },
         shouldUseSafeReply: async (message) => {
-          console.log("[DEBUG] shouldUseSafeReply called, legacyReplies:", legacyReplies);
           const campaign = await recordWhatsAppCampaignInbound({ waId: message.waId, messageId: message.messageId, timestamp: message.timestamp, text: message.text }); 
-          console.log("[DEBUG] Campaign check:", { optedOut: campaign.optedOut, legacyReplies });
-          if (campaign.optedOut || !legacyReplies) return false;
-          console.log("[DEBUG] About to dispatch automations for message:", message.messageId);
+          if (campaign.optedOut) return false;
+          
+          // Always dispatch automations (workflows handle replies now that agent-ops is disabled)
           const automation = await dispatchMessageAutomations(message);
-          console.log("[DEBUG] Automation dispatch result:", automation);
           try { await processWhatsAppAIAutomationTags({ waId: message.waId }); } catch (error) { console.error("WhatsApp AI automation bridge failed", error); }
           if (automation.started > 0) return false;
+          
+          // Only use legacy safe replies if explicitly enabled
+          if (!legacyReplies) return false;
+          
           try { const ai = await processWhatsAppAIInbound({ waId: message.waId, messageId: message.messageId, text: message.text, timestamp: message.timestamp }); if (ai.handled) return false; } catch (error) { console.error("WhatsApp AI inbound handling failed", error); }
           return true;
         },
