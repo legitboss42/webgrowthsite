@@ -171,10 +171,17 @@ async function repeatPendingQuestion(event: WhatsAppAutomationEvent): Promise<bo
   const waId = text(event.waId); if (!waId) return false;
   let jobs: Record<string, unknown>[] | null = null;
   try { jobs = await readWhatsAppRows<Record<string, unknown>>("whatsapp_automation_jobs?status=eq.WAITING_INPUT&select=*&order=created_at.asc&limit=100"); } catch { return false; }
+  // Timestamp of the inbound message that might be a reply. If the question was sent
+  // at/after this message, it's the opening message that triggered the question — not a
+  // customer reply to an existing question — so we must NOT repeat in that case.
+  const messageAt = typeof event.message?.timestamp === "number" ? event.message.timestamp * 1000 : Date.now();
   for (const job of jobs || []) {
     const payload = object(job.payload); if (payload.kind !== "QUESTION") continue;
     const ctx = payload.context as WhatsAppAutomationRuntimeContext;
     if (!ctx?.contact?.waId || !sameWaId(ctx.contact.waId, waId)) continue;
+    // Only repeat for questions that were already waiting when this message arrived.
+    const jobCreatedAt = typeof job.created_at === "string" ? Date.parse(job.created_at) : Number.NaN;
+    if (Number.isFinite(jobCreatedAt) && jobCreatedAt >= messageAt - 1000) continue;
     const choices = Array.isArray(payload.choices) ? payload.choices as WhatsAppAutomationQuestionOption[] : [];
     if (!choices.length) continue;
     const question = resolveWhatsAppAutomationText(typeof payload.questionText === "string" ? payload.questionText : "", ctx);
