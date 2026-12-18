@@ -337,6 +337,7 @@ async function main() {
   const sitemapIndexSource = await read("src/app/sitemap-index.xml/route.ts");
   const footerSource = await read("src/components/Footer.tsx");
   const contactPageSource = await read("src/app/contact/page.tsx");
+  const contactHeroSource = await read("src/components/contact/ContactHero.tsx");
   const contactClientSource = await read("src/components/ContactClient.tsx");
   const thankYouPageSource = await read("src/app/thank-you/page.tsx");
 
@@ -427,12 +428,13 @@ async function main() {
 
   ensureIncludes(
     contactPageSource,
-    "Contact Web Growth | Website Review and SEO Enquiries",
+    "Contact Web Growth | Website and AI Readiness Review",
     "contact page title"
   );
-  ensureIncludes(contactPageSource, "Request a website review from Web Growth. Send your website link or business details for guidance on clarity, trust, speed, mobile experience and enquiries.", "contact page meta description");
-  ensureIncludes(contactPageSource, "Request a Website Review", "contact page H1");
-  ensureIncludes(contactPageSource, 'path: "/contact/"', "contact page canonical path");
+  ensureIncludes(contactPageSource, "Request a practical website and AI readiness review from Web Growth. Pick your focus and biggest bottleneck to get a tailored starting recommendation, or launch a pre-filled WhatsApp message directly.", "contact page meta description");
+  ensureIncludes(contactHeroSource, "Request a Practical", "contact page H1");
+  ensureIncludes(contactHeroSource, "Website and AI Readiness Review", "contact page H1 gold span");
+  ensureIncludes(contactPageSource, 'const PAGE_PATH = "/contact/"', "contact page canonical path");
   ensureExcludes(contactPageSource, "noIndex: true", "contact page noindex");
   ensureIncludes(contactClientSource, "Name", "contact form field");
   ensureIncludes(contactClientSource, "Email", "contact form field");
@@ -444,7 +446,7 @@ async function main() {
   ensureIncludes(contactClientSource, "Budget range", "contact form field");
   ensureIncludes(contactClientSource, "Timeline", "contact form field");
   ensureIncludes(contactClientSource, "Message", "contact form field");
-  ensureIncludes(contactPageSource, 'buildWhatsAppUrl(', "contact WhatsApp link");
+  ensureIncludes(contactHeroSource, "buildWhatsAppUrl(", "contact WhatsApp link");
   ensureIncludes(thankYouPageSource, "Thank You | Web Growth", "thank-you title");
   ensureIncludes(thankYouPageSource, "Your request has been received by Web Growth.", "thank-you meta description");
   ensureIncludes(thankYouPageSource, "index: false", "thank-you noindex");

@@ -1,21 +1,26 @@
 import Link from "next/link";
 import WgCrest from "@/components/home/WgCrest";
-import { BUSINESS_PHONE_DISPLAY, CONTACT_EMAIL, CONTACT_EMAIL_HREF } from "@/lib/site";
+import {
+  BUSINESS_PHONE_DISPLAY,
+  CONTACT_EMAIL,
+  CONTACT_EMAIL_HREF,
+  buildWhatsAppUrl,
+} from "@/lib/site";
 
-/* Footer ported verbatim from the approved comp (Obsidian rebuild):
-   brand crest column, Academy / Free Tools / Services / Company columns,
-   and a bottom legal bar with the Client Dashboard link tucked discreetly
-   in (dashboard stays footer-only, never in the header). */
+/* Footer ported from the approved comp's shared footer (mockup 04-06):
+   brand column with the WhatsApp deep link, then Services / Free Tools /
+   Regions & Guides / Company in comp order, and the bottom legal bar with
+   the Client Dashboard link tucked discreetly in (dashboard stays
+   footer-only, never in the header). The three utility service links stay
+   in the bottom bar because scripts/validate-seo.mjs requires them
+   crawlable from Footer.tsx (owner-approved link policy). */
 
-const academyLinks = [
-  { href: "/blog/", label: "All Guides" },
-  { href: "/blog/small-business-website-maintenance-plan/", label: "Maintenance Plans" },
-  { href: "/blog/small-business-seo-monthly-cost/", label: "Monthly SEO Cost" },
-  { href: "/blog/how-we-automate-blog-to-social-content/", label: "Blog to Social AI" },
-  { href: "/website-design-lagos/", label: "Website Design Lagos" },
-  { href: "/website-design-united-kingdom/", label: "Website Design United Kingdom" },
-  { href: "/ecommerce/", label: "Ecommerce Websites" },
-  { href: "/local-business/", label: "Local Businesses" },
+const serviceLinks = [
+  { href: "/services/ai-setup-for-businesses/", label: "AI Setup", featured: true },
+  { href: "/services/business-website-design/", label: "Business Websites" },
+  { href: "/services/website-redesign/", label: "Website Redesign" },
+  { href: "/services/search-engine-optimisation/", label: "SEO Services" },
+  { href: "/services/website-maintenance/", label: "Website Maintenance" },
 ];
 
 const toolLinks = [
@@ -27,37 +32,34 @@ const toolLinks = [
   { href: "/tools/website-launch-checklist/", label: "Launch Checklist" },
 ];
 
-const serviceLinks = [
-  { href: "/services/ai-setup-for-businesses/", label: "AI Setup", featured: true },
-  { href: "/services/business-automation/", label: "Business Automation" },
-  { href: "/services/business-website-design/", label: "Business Websites" },
-  { href: "/services/website-redesign/", label: "Website Redesign" },
-  { href: "/services/search-engine-optimisation/", label: "SEO Setup" },
-  { href: "/services/website-maintenance/", label: "Website Maintenance" },
-];
-
-/* Validator-required service links kept out of the Services column so the
-   column matches the comp's six-link height; they live in the bottom bar
-   instead, still real visible crawlable links in Footer.tsx. */
-const utilityLinks = [
-  { href: "/services/landing-page-design/", label: "Landing Pages" },
-  { href: "/services/ecommerce-website-design/", label: "eCommerce Websites" },
-  { href: "/services/website-audit/", label: "Website Audit" },
+const regionLinks = [
+  { href: "/website-design-lagos/", label: "Website Design Lagos" },
+  { href: "/website-design-united-kingdom/", label: "Website Design UK" },
+  { href: "/blog/", label: "Academy Guides" },
+  { href: "/blog/small-business-website-maintenance-plan/", label: "Maintenance Guide" },
 ];
 
 const companyLinks = [
   { href: "/about/", label: "About" },
-  { href: "/portfolio/", label: "Case Studies" },
   { href: "/pricing/", label: "Pricing" },
-  { href: "/faq/", label: "FAQ" },
+  { href: "/portfolio/", label: "Case Studies" },
   { href: "/contact/", label: "Contact" },
+  { href: "/faq/", label: "FAQ" },
 ];
 
 const legalLinks = [
-  { href: "/privacy/", label: "Privacy" },
-  { href: "/terms/", label: "Terms" },
+  { href: "/privacy/", label: "Privacy Policy" },
+  { href: "/terms/", label: "Terms of Service" },
   { href: "/editorial-policy/", label: "Editorial Policy" },
   { href: "/disclaimer/", label: "Disclaimer" },
+];
+
+/* Required by scripts/validate-seo.mjs footerRequiredLinks: these service
+   pages must stay crawlable from the footer source. */
+const utilityLinks = [
+  { href: "/services/landing-page-design/", label: "Landing Pages" },
+  { href: "/services/ecommerce-website-design/", label: "eCommerce Websites" },
+  { href: "/services/website-audit/", label: "Website Audit" },
 ];
 
 function FooterColumn({ title, links }: { title: string; links: ReadonlyArray<{ href: string; label: string; featured?: boolean }> }) {
@@ -107,8 +109,8 @@ export default function Footer() {
               </div>
             </div>
             <p className="max-w-xs text-sm leading-relaxed text-[#A9B4C6]">
-              Fast Next.js business websites, technical SEO foundations, free
-              planning tools, and practical AI setups with full human control.
+              Fast business websites, technical SEO foundations, free
+              planning tools, and practical AI setups owned by your business.
             </p>
             <div className="space-y-1 font-mono text-xs text-[#A9B4C6]">
               <div>
@@ -123,12 +125,25 @@ export default function Footer() {
                   {BUSINESS_PHONE_DISPLAY}
                 </a>
               </div>
+              <div>
+                WhatsApp:{" "}
+                <a
+                  href={buildWhatsAppUrl(
+                    "Hello Web Growth, I would like to ask about a website or AI project."
+                  )}
+                  target="_blank"
+                  rel="noopener"
+                  className="text-[#DEC48E] hover:underline"
+                >
+                  Chat on WhatsApp
+                </a>
+              </div>
             </div>
           </div>
 
-          <FooterColumn title="Academy &amp; Regions" links={academyLinks} />
-          <FooterColumn title="Free Tools" links={toolLinks} />
           <FooterColumn title="Services" links={serviceLinks} />
+          <FooterColumn title="Free Tools" links={toolLinks} />
+          <FooterColumn title="Regions &amp; Guides" links={regionLinks} />
           <FooterColumn title="Company" links={companyLinks} />
         </div>
 
@@ -146,8 +161,8 @@ export default function Footer() {
                 {link.label}
               </Link>
             ))}
-            <Link href="/dashboard/" className="text-[#B89B62] hover:text-[#F1DFB6]">
-              Client Dashboard -&gt;
+            <Link href="/dashboard/" className="text-[#B89B62] hover:text-[#DEC48E]">
+              Client Dashboard
             </Link>
           </div>
         </div>

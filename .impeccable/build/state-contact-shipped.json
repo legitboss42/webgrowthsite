@@ -1,0 +1,246 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-12-17T13:45:36.416Z",
+  "comp": ".impeccable/reference/contact-1440-full.png",
+  "direction": null,
+  "breakpoint": "1440x2462",
+  "artifact": null,
+  "phase": "review",
+  "phases": {
+    "comps": {
+      "status": "skipped",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-12-17T13:45:36.416Z",
+          "text": "started with an approved comp; the comp round happened before this state (surface round or manual)"
+        }
+      ],
+      "gate": null,
+      "forced": null
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-12-17T13:45:36.416Z",
+      "closedAt": "2026-12-17T13:51:30.567Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "9 regions, 0 plates, 4 text regions measured",
+        "at": "2026-12-17T13:51:30.567Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "closed",
+      "openedAt": "2026-12-17T13:51:30.567Z",
+      "closedAt": "2026-12-17T14:01:55.344Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no plates owed",
+        "at": "2026-12-17T14:01:55.322Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "closed",
+      "openedAt": "2026-12-17T14:01:55.344Z",
+      "closedAt": "2026-12-17T14:24:19.427Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "hero 91% (match)",
+        "score": 0.9092,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/hero/report.json",
+        "sideBySide": "/home/victorious/work/webgrowthsite/.impeccable/review/diff/hero/side-by-side.png",
+        "advisories": [
+          "(advisory, above the 72% bar; fix in the polish pass before responsive) 1 reading:",
+          "  text hero-text: 2 lines in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape"
+        ],
+        "regionVerdicts": {
+          "header": "match",
+          "hero-text": "drift",
+          "contact-cards": "match",
+          "triage-studio": "match",
+          "remote-header": "match",
+          "globe-panel": "drift",
+          "post-contact": "drift",
+          "footer": "drift",
+          "ambient-bg": "match"
+        },
+        "at": "2026-12-17T14:24:19.385Z"
+      },
+      "forced": null,
+      "readingsSeen": {
+        "text hero-text: 2 lines in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 2
+      },
+      "records": 1,
+      "history": [
+        {
+          "at": "2026-12-17T14:24:19.427Z",
+          "score": 0.9092,
+          "worstIds": [],
+          "blockingReasons": [],
+          "regionVerdicts": {
+            "header": "match",
+            "hero-text": "drift",
+            "contact-cards": "match",
+            "triage-studio": "match",
+            "remote-header": "match",
+            "globe-panel": "drift",
+            "post-contact": "drift",
+            "footer": "drift",
+            "ambient-bg": "match"
+          },
+          "artifactHash": null
+        }
+      ]
+    },
+    "sections": {
+      "status": "closed",
+      "openedAt": "2026-12-17T14:24:19.427Z",
+      "closedAt": "2026-12-17T14:24:46.263Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-17T14:24:46.263Z"
+      },
+      "forced": null
+    },
+    "motion": {
+      "status": "closed",
+      "openedAt": "2026-12-17T14:24:46.263Z",
+      "closedAt": "2026-12-17T14:25:38.149Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-17T14:25:38.149Z"
+      },
+      "forced": null
+    },
+    "responsive": {
+      "status": "closed",
+      "openedAt": "2026-12-17T14:25:38.149Z",
+      "closedAt": "2026-12-18T07:08:28.617Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "desktop 91% (match)",
+        "score": 0.9143,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/desktop/report.json",
+        "sideBySide": "/home/victorious/work/webgrowthsite/.impeccable/review/diff/desktop/side-by-side.png",
+        "regionVerdicts": {
+          "header": "match",
+          "hero-text": "match",
+          "contact-cards": "match",
+          "triage-studio": "match",
+          "remote-header": "match",
+          "globe-panel": "drift",
+          "post-contact": "drift",
+          "footer": "match",
+          "ambient-bg": "match"
+        },
+        "at": "2026-12-18T07:08:26.594Z"
+      },
+      "forced": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:29:07.774Z",
+          "score": 0.9092,
+          "worstIds": [],
+          "blockingReasons": []
+        },
+        {
+          "at": "2026-12-18T07:08:26.601Z",
+          "score": 0.9143,
+          "worstIds": [],
+          "blockingReasons": []
+        }
+      ]
+    },
+    "review": {
+      "status": "closed",
+      "openedAt": "2026-12-18T07:08:28.617Z",
+      "closedAt": "2026-12-18T07:08:33.473Z",
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": {
+    "disposition": "ship",
+    "at": "2026-12-18T07:08:32.362Z",
+    "phaseAtFinish": "review",
+    "artifactInputsScope": "",
+    "artifactInputsSha256": "92ac109a84b0791600febd50e1067fcf1d17c73d9423681d0f564a837f064790",
+    "spent": [
+      ".impeccable/review/aisetup-900.png",
+      ".impeccable/review/aisetup-full-repro.png",
+      ".impeccable/review/aisetup-fullpage.png",
+      ".impeccable/review/desktop.png",
+      ".impeccable/review/diff-top.png",
+      ".impeccable/review/diff/desktop/heatmap.png",
+      ".impeccable/review/diff/desktop/raw-report.json",
+      ".impeccable/review/diff/desktop/regions/ambient-bg.png",
+      ".impeccable/review/diff/desktop/regions/contact-cards.png",
+      ".impeccable/review/diff/desktop/regions/footer.png",
+      ".impeccable/review/diff/desktop/regions/globe-panel.png",
+      ".impeccable/review/diff/desktop/regions/header.png",
+      ".impeccable/review/diff/desktop/regions/hero-text.png",
+      ".impeccable/review/diff/desktop/regions/post-contact.png",
+      ".impeccable/review/diff/desktop/regions/remote-header.png",
+      ".impeccable/review/diff/desktop/regions/triage-studio.png",
+      ".impeccable/review/diff/desktop/report.json",
+      ".impeccable/review/diff/desktop/side-by-side.png",
+      ".impeccable/review/diff/hero/heatmap.png",
+      ".impeccable/review/diff/hero/raw-report.json",
+      ".impeccable/review/diff/hero/regions/ambient-bg.png",
+      ".impeccable/review/diff/hero/regions/contact-cards.png",
+      ".impeccable/review/diff/hero/regions/footer.png",
+      ".impeccable/review/diff/hero/regions/globe-panel.png",
+      ".impeccable/review/diff/hero/regions/header.png",
+      ".impeccable/review/diff/hero/regions/hero-text.png",
+      ".impeccable/review/diff/hero/regions/post-contact.png",
+      ".impeccable/review/diff/hero/regions/remote-header.png",
+      ".impeccable/review/diff/hero/regions/triage-studio.png",
+      ".impeccable/review/diff/hero/report.json",
+      ".impeccable/review/diff/hero/side-by-side.png",
+      ".impeccable/review/first-viewport-sbs.png",
+      ".impeccable/review/fv-header-build.png",
+      ".impeccable/review/fv-header-comp.png",
+      ".impeccable/review/hero-repro.png",
+      ".impeccable/review/mobile.png",
+      ".impeccable/review/pair-console.png",
+      ".impeccable/review/pair-cta-right.png",
+      ".impeccable/review/pair-fin-cta.png",
+      ".impeccable/review/pair-growth.png",
+      ".impeccable/review/pair-header.png",
+      ".impeccable/review/pair-herobtn.png",
+      ".impeccable/review/pair-heroh1.png"
+    ]
+  },
+  "plates": {},
+  "responsiveInputSha256": "92ac109a84b0791600febd50e1067fcf1d17c73d9423681d0f564a837f064790",
+  "responsiveInputScope": ""
+}

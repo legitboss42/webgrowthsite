@@ -5,63 +5,63 @@
       "kind": "chrome",
       "codeDrawn": true,
       "pixelBox": { "x": 0, "y": 0, "w": 1440, "h": 81 },
-      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp (owner decision), 6-link nav with Case Studies active, gold 'Start a Review' CTA; bottom hairline at y80"
+      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp (owner decision), nav links with 'Start a Review' gold CTA; bottom hairline at y80"
     },
     {
       "id": "hero-text",
       "kind": "text",
       "codeDrawn": true,
-      "pixelBox": { "x": 112, "y": 137, "w": 508, "h": 463 },
-      "note": "left hero column (5 of 12): kicker pill 'CASE STUDIES & PROOF' (mock-badge prefix stripped per owner chrome precedent), H1 'Selected Websites, Platforms, and AI Workflows Without Inflated Claims.' with gold-silk span, lead paragraph, gold CTA 'Discuss Your Project' to /contact/ plus glass 'Browse All Work' anchor to #portfolio-grid"
+      "pixelBox": { "x": 112, "y": 137, "w": 508, "h": 330 },
+      "note": "left hero column: kicker pill 'LOW-FRICTION REVIEW FUNNEL' (mock-badge prefix 'MOCKUP 06/14 /' stripped per owner chrome precedent), H1 'Request a Practical Website and AI Readiness Review.' with gold-silk span on 'Website and AI', lead paragraph 'Skip vague discovery calls. Pick your focus and biggest bottleneck on the right to get a tailored starting recommendation, or launch a pre-filled WhatsApp message directly.'"
     },
     {
-      "id": "case-stage",
+      "id": "contact-cards",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": { "x": 112, "y": 494, "w": 483, "h": 155 },
+      "note": "two stacked glass direct-contact cards: 'DIRECT WHATSAPP' mono label + '+234 806 670 6336' bold + right-aligned 'Chat Now ->' wa.me link; 'DIRECT EMAIL' + 'admin@webgrowth.info' + right-aligned 'Email Us ->' mailto link"
+    },
+    {
+      "id": "triage-studio",
       "kind": "chrome",
       "codeDrawn": true,
-      "pixelBox": { "x": 636, "y": 150, "w": 692, "h": 450 },
-      "note": "right glass case-study stage (7 of 12), border-beam: miniature browser chrome (3 dots, url pill, 'Client Build' badge), 3 stage tabs (J Luxe Medical Aesthetics / NOUN Compass / Blog-to-Social AI), stage title + description, 'Delivered Architecture Flow' beam trace with 3 nodes, proof note and 'Inspect Details' link to the J Luxe case study blog post; client island cycles the three stages"
+      "pixelBox": { "x": 635, "y": 137, "w": 693, "h": 752 },
+      "note": "right glass enquiry studio (border-beam panel): 'STEP 1: WHAT IS YOUR PRIMARY FOCUS?' 2x2 focus buttons (AI Setup for My Business active), 'STEP 2: WHAT IS YOUR BIGGEST BOTTLENECK RIGHT NOW?' 2x2 bottleneck buttons (Slow WhatsApp and lead replies active), 'RECOMMENDED STARTING PATH' box with first-paint recommendation, 'STEP 3: SEND YOUR REVIEW REQUEST' form (Your Name / Work Email, Current Website URL (optional), notes textarea 'Briefly describe what you want fixed or automated...'), gold 'Request Written Review ->' + glass 'Send Pre-Filled WhatsApp' buttons, inline hint row; client island, first paint matches the comp verbatim"
     },
     {
-      "id": "accountability",
+      "id": "remote-header",
       "kind": "text",
       "codeDrawn": true,
-      "pixelBox": { "x": 112, "y": 599, "w": 1216, "h": 74 },
-      "note": "full-width accountability banner: mono '[ACCOUNTABILITY]' marker plus the honest-proof notice (outcomes describe delivered design and implementation improvements; no measured traffic, ranking, revenue or conversion claims unless a case study names baseline, date range and measurement source)"
+      "pixelBox": { "x": 112, "y": 1137, "w": 508, "h": 320 },
+      "note": "remote collaboration column: kicker 'REMOTE COLLABORATION', H2 'Built in Lagos. Serving Nigeria, the United Kingdom, and International SMBs.' (3 lines), paragraph about Lagos (WAT) / London (GMT/BST) process over written specs, Loom walkthroughs, WhatsApp and email, links 'Website Design Lagos ->' and 'Website Design UK ->'"
     },
     {
-      "id": "grid-header",
-      "kind": "text",
+      "id": "globe-panel",
+      "kind": "chrome",
       "codeDrawn": true,
-      "pixelBox": { "x": 112, "y": 833, "w": 1216, "h": 117 },
-      "note": "grid section head above the gold divider: eyebrow 'TRANSPARENTLY LABELED WORK', H2 'Client Builds, In-House Platforms, AI Systems, and Previews', right-aligned filter pill group (All Work (7) / Client Builds / In-House Platforms / AI & Automation / Concept Previews) in a rounded glass tray"
+      "pixelBox": { "x": 736, "y": 1065, "w": 592, "h": 419 },
+      "note": "glass globe panel: mono row 'Lagos, NG (WAT) <-> London, UK (GMT)' left and 'Drag Globe to Rotate' right, centered 2D canvas dot-matrix globe with gold dots and warm glow (code-drawn, no three.js per lightweight stack rule), drag to rotate"
     },
     {
-      "id": "portfolio-cards",
+      "id": "post-contact",
       "kind": "text",
       "codeDrawn": true,
-      "pixelBox": { "x": 112, "y": 1046, "w": 1216, "h": 834 },
-      "note": "3-column 3D-tilt card grid (rows 3/3/1), owner directive: real work only, no generated or mock imagery. Every card shows the real project as its full-card background (owner directive: the image IS the background): the real view is laid across the whole card with object-cover under a dark obsidian scrim gradient so type stays legible, content sits on top. J Luxe Medical Aesthetics, TLC Interiors Limited, Treats by Ann, i-Fitness and BaseYield use the repo's desktop/tablet/mobile composite covers from the previous design; NOUN Compass uses its live-site composite (public/images/portfolio/nouncompass-cover.webp); Blog-to-Social Automation Engine uses the live workflow guide article composite (public/images/portfolio/blog-to-social-cover.webp, captured from webgrowth.info), with the owner's own workflow capture to swap in later. Card bodies keep url bar, category badge, title, description and links: J Luxe (Client Build, read case study + live site), NOUN Compass (In-House Platform, visit link), Blog-to-Social (AI & Automation, read workflow guide), four Concept Previews with open-preview links; border-beam on the first three, plain glass on previews"
-    },
-    {
-      "id": "framework",
-      "kind": "text",
-      "codeDrawn": true,
-      "pixelBox": { "x": 112, "y": 2066, "w": 1216, "h": 311 },
-      "note": "decision framework: eyebrow 'OUR DECISION FRAMEWORK', H2 'How Every Project Is Shaped', desktop-only progress-sweep hairline, then 4 glass step cards (01 / CONTEXT, 02 / STRUCTURE, 03 / PRESENTATION, 04 / GROWTH PATH) each with mono index, H3 and body copy"
+      "pixelBox": { "x": 112, "y": 1659, "w": 1216, "h": 300 },
+      "note": "post-contact section: kicker 'ZERO PUSHY SALES SCRIPTS', H2 'What Happens After You Reach Out', 3 glass cards (STEP 01 / WITHIN 24 HOURS 'No Pushy Sales Scripts'; STEP 02 / PRACTICAL OBSERVATIONS 'Written Observations First'; STEP 03 / CLEAR SCOPE 'Transparent Scope Before Commitment'), cards at x112-504 / x524-916 / x936-1328, y1776-1958"
     },
     {
       "id": "footer",
       "kind": "chrome",
       "codeDrawn": true,
-      "pixelBox": { "x": 0, "y": 2473, "w": 1440, "h": 408 },
-      "note": "shared shipped footer: brand column with wordmark and description, SERVICES / FREE TOOLS / REGIONS & GUIDES / COMPANY columns, bottom bar with copyright and policy links plus footer-only Client Dashboard link; top hairline at y2473"
+      "pixelBox": { "x": 0, "y": 2054, "w": 1440, "h": 408 },
+      "note": "shared shipped footer: brand column with wordmark and description, SERVICES / FREE TOOLS / BUSINESS & AREAS / COMPANY columns, bottom bar with copyright and policy links plus footer-only Client Dashboard link; top hairline at y2054"
     },
     {
       "id": "ambient-bg",
       "kind": "chrome",
       "codeDrawn": true,
       "container": true,
-      "pixelBox": { "x": 0, "y": 0, "w": 1440, "h": 2881 },
+      "pixelBox": { "x": 0, "y": 0, "w": 1440, "h": 2462 },
       "note": "single fixed WebGL2 ambient silk-shader canvas plus film grain, shared site-wide; ground #05070A with subtle gold-navy silk drift, no per-section backgrounds"
     }
   ]

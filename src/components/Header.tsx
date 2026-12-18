@@ -11,14 +11,16 @@ type NavLink = {
   matchPrefix?: string;
 };
 
-/* Nav per the approved comp (mockup 01): six links, no Dashboard (footer only). */
+/* Nav per the approved comp's shared header (mockup 04-06): seven links in
+   comp order, no Dashboard (footer only). */
 const primaryLinks: NavLink[] = [
   { href: "/services/", label: "Services", matchPrefix: "/services" },
   { href: "/services/ai-setup-for-businesses/", label: "AI Setup" },
   { href: "/portfolio/", label: "Case Studies", matchPrefix: "/portfolio" },
+  { href: "/pricing/", label: "Pricing", matchPrefix: "/pricing" },
   { href: "/tools/", label: "Free Tools", matchPrefix: "/tools" },
   { href: "/blog/", label: "Academy", matchPrefix: "/blog" },
-  { href: "/pricing/", label: "Pricing", matchPrefix: "/pricing" },
+  { href: "/about/", label: "About", matchPrefix: "/about" },
 ];
 
 function normalize(path: string) {
@@ -109,7 +111,7 @@ export default function Header() {
           </Link>
 
           <nav
-            className="hidden items-center gap-7 text-sm font-medium text-[#A9B4C6] lg:flex"
+            className="hidden items-center gap-6 text-sm font-medium text-[#A9B4C6] lg:flex"
             aria-label="Primary navigation"
           >
             {primaryLinks.map((item) => {
@@ -145,7 +147,7 @@ export default function Header() {
               href="/contact/"
               className="btn-gold hidden items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold sm:inline-flex"
             >
-              Work With Us
+              Start a Review -&gt;
             </Link>
 
             <button
@@ -215,7 +217,7 @@ export default function Header() {
               tabIndex={menuOpen ? 0 : -1}
               className="btn-gold flex w-full items-center justify-center rounded-xl px-4 py-3 font-semibold"
             >
-              Work With Us
+              Start a Review -&gt;
             </Link>
           </div>
         </nav>
