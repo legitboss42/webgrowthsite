@@ -1,19 +1,29 @@
 {
   "tool": "comp-spec",
   "version": 1,
-  "createdAt": "2026-12-18T07:36:42.114Z",
-  "comp": ".impeccable/reference/about-1440-full.png",
+  "createdAt": "2026-12-18T11:03:42.168Z",
+  "comp": ".impeccable/reference/faq-1440-full.png",
   "warnings": [
     "region header: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region hero-text: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region lens-panel: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region article-answer: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region article-why: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region founder-identity: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region founder-story: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region standards: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region process: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
-    "region trust-panel: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region hero-studio: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region timeline-note: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-heading: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-00: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-01: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-02: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-03: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-04: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-05: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-06: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-07: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-08: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-09: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-10: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-11: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-12: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region faq-item-13: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region router: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region footer: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region ambient-bg: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
     "region ambient-bg: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
@@ -21,111 +31,115 @@
   "uncoveredInkCells": [],
   "compSize": {
     "width": 1440,
-    "height": 4057
+    "height": 3355
   },
-  "aspect": 0.3549,
+  "aspect": 0.4292,
   "orientation": "portrait",
   "palette": [
     {
       "hex": "#08090d",
-      "coverage": 0.9681
+      "coverage": 0.9789
     },
     {
       "hex": "#f7f7f7",
-      "coverage": 0.0107
+      "coverage": 0.0064
     },
     {
-      "hex": "#8696a6",
-      "coverage": 0.0102
+      "hex": "#8494a4",
+      "coverage": 0.0057
     },
     {
-      "hex": "#2f322c",
-      "coverage": 0.006
+      "hex": "#383426",
+      "coverage": 0.0051
     },
     {
-      "hex": "#596270",
-      "coverage": 0.0049
+      "hex": "#192b2e",
+      "coverage": 0.0039
     }
   ],
   "bands": [
     {
-      "y": 0.0055,
+      "y": 0.0067,
       "strength": 0.2634
     },
     {
-      "y": 0.0471,
-      "strength": 0.3512
+      "y": 0.0705,
+      "strength": 0.5511
     },
     {
-      "y": 0.0859,
-      "strength": 0.5305
+      "y": 0.0973,
+      "strength": 0.3357
     },
     {
-      "y": 0.1247,
-      "strength": 0.3693
+      "y": 0.1711,
+      "strength": 0.3045
     },
     {
-      "y": 0.1524,
-      "strength": 0.2475
+      "y": 0.2349,
+      "strength": 0.4021
     },
     {
-      "y": 0.2465,
-      "strength": 0.6918
+      "y": 0.2752,
+      "strength": 0.3265
     },
     {
-      "y": 0.3684,
-      "strength": 0.6275
+      "y": 0.3591,
+      "strength": 0.2007
     },
     {
-      "y": 0.4127,
-      "strength": 0.315
+      "y": 0.3893,
+      "strength": 0.2673
     },
     {
-      "y": 0.4349,
-      "strength": 0.2304
+      "y": 0.4161,
+      "strength": 0.2248
     },
     {
-      "y": 0.4681,
-      "strength": 0.3199
+      "y": 0.443,
+      "strength": 0.3552
     },
     {
-      "y": 0.5069,
-      "strength": 0.2572
+      "y": 0.5067,
+      "strength": 0.2911
     },
     {
-      "y": 0.5762,
-      "strength": 0.4354
+      "y": 0.5604,
+      "strength": 0.3203
     },
     {
-      "y": 0.615,
-      "strength": 0.4807
+      "y": 0.5906,
+      "strength": 0.2473
     },
     {
-      "y": 0.6676,
-      "strength": 0.3429
+      "y": 0.6174,
+      "strength": 0.3621
     },
     {
-      "y": 0.7479,
-      "strength": 0.3837
+      "y": 0.6443,
+      "strength": 0.3105
     },
     {
-      "y": 0.7867,
-      "strength": 0.7282
+      "y": 0.6711,
+      "strength": 0.4005
     },
     {
-      "y": 0.8504,
-      "strength": 0.4739
+      "y": 0.7685,
+      "strength": 0.3331
     },
     {
-      "y": 0.9141,
-      "strength": 0.2116
+      "y": 0.802,
+      "strength": 0.8257
     },
     {
-      "y": 0.9391,
+      "y": 0.8423,
+      "strength": 0.3855
+    },
+    {
+      "y": 0.9262,
       "strength": 0.2036
     },
     {
-      "y": 0.9806,
+      "y": 0.9765,
       "strength": 0.2329
     }
   ],
@@ -133,14 +147,14 @@
     {
       "id": "header",
       "kind": "chrome",
-      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp (owner decision), nav keeps shipped Academy item per owner decision 2026-12-18 (mockup 07 FAQ nav variant not shipped), 'Start a Review' gold CTA; bottom hairline at y80",
+      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp, nav keeps shipped Academy item per owner decision 2026-12-18, 'Start a Review' gold CTA; bottom hairline at y80. Identical to phases 04-07; already shipped.",
       "grid": null,
       "codeDrawn": true,
       "box": {
         "x": 0,
         "y": 0,
         "w": 1,
-        "h": 0.02
+        "h": 0.0241
       },
       "px": {
         "x": 0,
@@ -152,27 +166,27 @@
       "palette": [
         {
           "hex": "#080808",
-          "coverage": 0.9414
+          "coverage": 0.9409
         },
         {
           "hex": "#bfa36c",
-          "coverage": 0.0437
+          "coverage": 0.0438
         },
         {
-          "hex": "#242415",
-          "coverage": 0.0084
+          "hex": "#242414",
+          "coverage": 0.0077
+        },
+        {
+          "hex": "#8d9dad",
+          "coverage": 0.0043
         },
         {
           "hex": "#988048",
           "coverage": 0.0033
-        },
-        {
-          "hex": "#f8f8f8",
-          "coverage": 0.0032
         }
       ],
       "detail": {
-        "energy": 18.7787
+        "energy": 18.7475
       },
       "medium": "semantic",
       "plate": null,
@@ -185,246 +199,46 @@
     {
       "id": "hero-text",
       "kind": "text",
-      "note": "left hero column: kicker pill 'ABOUT & FOUNDER' (mock-badge prefix 'MOCKUP 07/14 /' stripped per owner chrome precedent), H1 'Premium Websites and Practical Business AI, Built With Discipline.' with gold-silk span on 'Practical Business AI', lead paragraph 'Web Growth is led by Victorious ...', CTA row btn-gold 'Request a Website Review ->' to /contact/ + btn-glass 'View Case Studies' to /portfolio/, checks row 'Founder-Led Execution / Zero Fabricated Claims / Full Client Ownership' at y634",
+      "note": "left hero column: badge pill 'CLEAR ANSWERS & OBJECTIONS' (mock-badge prefix 'MOCKUP 08/14 /' stripped per owner chrome precedent) with status-pulse dot #DEC48E, bg #0F1622 border #B89B62/35; H1 'Clear Answers on ' + gold-silk span 'Pricing, Timelines, Ownership, and Business AI' + '.' (xl:text-[3.05rem] extrabold, data-seo-tag 'H1 | Primary KW: website design and AI setup FAQ'); lead 'Direct, plain-English answers for business owners deciding whether Web Growth is the right fit for a website build, redesign, SEO cleanup, or AI workflow setup. No vague sales copy.'; mono chip row '01 Realistic 2 to 8 Week Timelines' / '02 100% Client Ownership' / '03 Zero AI API Markup' (bg #0A0E16 border #B89B62/30 text #DEC48E, wraps 2+1)",
       "grid": null,
       "codeDrawn": true,
       "box": {
         "x": 0.0778,
-        "y": 0.0338,
-        "w": 0.3354,
-        "h": 0.1316
+        "y": 0.0408,
+        "w": 0.4083,
+        "h": 0.1159
       },
       "px": {
         "x": 112,
         "y": 137,
-        "w": 483,
-        "h": 534
+        "w": 588,
+        "h": 389
       },
-      "aspect": 0.9045,
+      "aspect": 1.5116,
       "palette": [
         {
-          "hex": "#080808",
-          "coverage": 0.8072
+          "hex": "#08090b",
+          "coverage": 0.8845
         },
         {
-          "hex": "#f7f7f6",
-          "coverage": 0.0705
+          "hex": "#f6f3ef",
+          "coverage": 0.0437
         },
         {
-          "hex": "#0a1829",
-          "coverage": 0.0534
+          "hex": "#d3ba83",
+          "coverage": 0.0297
         },
         {
-          "hex": "#cdb27a",
-          "coverage": 0.0416
+          "hex": "#e8d9b8",
+          "coverage": 0.0227
         },
         {
-          "hex": "#8d9aab",
-          "coverage": 0.0273
+          "hex": "#3b3d32",
+          "coverage": 0.0195
         }
       ],
       "detail": {
-        "energy": 43.699
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      },
-      "type": {
-        "comp": {
-          "lines": 5,
-          "glyphs": 67,
-          "capHeightPx": 39,
-          "inkIsDark": false,
-          "allCaps": false,
-          "advance": 0.6575,
-          "advTall": 0.5068,
-          "advX": 0.6575,
-          "gap": 0.0822,
-          "xRatio": 0.7397,
-          "stemW": 0.2103,
-          "contrast": 1.1739,
-          "serif": null,
-          "densTall": 0.7107,
-          "densX": 0.6352,
-          "weight": 0.7107
-        },
-        "widthClass": "normal",
-        "weightClass": "black"
-      }
-    },
-    {
-      "id": "lens-panel",
-      "kind": "chrome",
-      "note": "right studio-glass border-beam panel 'The Web Growth Architecture Lens': 44px code-drawn WebGL2 orb canvas (2D radial-gradient fallback), mono sub 'Inspect how strategy, engineering, and AI connect under one roof', pill 'SEO / UX / CRO / AI', 3 tabs (01 Websites & Conversion active first paint), lens stage eyebrow DISCIPLINE 01 / WEBSITES & CONVERSION, H2 'Clarity Before Decoration', desc, Connected Execution Chain 3 nodes + beam-pulse SVG, guardrail row + 'Founder-reviewed before launch'; client island, first paint matches comp verbatim",
-      "grid": null,
-      "codeDrawn": true,
-      "box": {
-        "x": 0.441,
-        "y": 0.0417,
-        "w": 0.4813,
-        "h": 0.1158
-      },
-      "px": {
-        "x": 635,
-        "y": 169,
-        "w": 693,
-        "h": 470
-      },
-      "aspect": 1.4745,
-      "palette": [
-        {
-          "hex": "#080916",
-          "coverage": 0.9063
-        },
-        {
-          "hex": "#182848",
-          "coverage": 0.045
-        },
-        {
-          "hex": "#343128",
-          "coverage": 0.0281
-        },
-        {
-          "hex": "#333b4a",
-          "coverage": 0.0124
-        },
-        {
-          "hex": "#8a99a9",
-          "coverage": 0.0082
-        }
-      ],
-      "detail": {
-        "energy": 16.8674
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      }
-    },
-    {
-      "id": "article-answer",
-      "kind": "text",
-      "note": "left studio-glass article: kicker 'DIRECT ANSWER', H2 'What is Web Growth?', paragraph on premium websites, SEO systems and practical business AI, Academy and free diagnostic tools",
-      "grid": null,
-      "codeDrawn": true,
-      "box": {
-        "x": 0.0778,
-        "y": 0.2228,
-        "w": 0.4139,
-        "h": 0.0754
-      },
-      "px": {
-        "x": 112,
-        "y": 904,
-        "w": 596,
-        "h": 306
-      },
-      "aspect": 1.9477,
-      "palette": [
-        {
-          "hex": "#080a15",
-          "coverage": 0.9175
-        },
-        {
-          "hex": "#8594a6",
-          "coverage": 0.0413
-        },
-        {
-          "hex": "#515968",
-          "coverage": 0.0175
-        },
-        {
-          "hex": "#f7f7f7",
-          "coverage": 0.0122
-        },
-        {
-          "hex": "#382828",
-          "coverage": 0.0116
-        }
-      ],
-      "detail": {
-        "energy": 26.4406
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      },
-      "type": {
-        "comp": {
-          "lines": 6,
-          "glyphs": 308,
-          "capHeightPx": 12,
-          "inkIsDark": false,
-          "allCaps": false,
-          "advance": 0.6129,
-          "advTall": 0.4179,
-          "advX": 0.613,
-          "gap": 0.1393,
-          "xRatio": 0.7459,
-          "stemW": 0.1352,
-          "contrast": 1.0286,
-          "serif": 0.6099,
-          "densTall": 0.4511,
-          "densX": 0.4993,
-          "weight": 0.4511
-        },
-        "widthClass": "normal",
-        "weightClass": "regular"
-      }
-    },
-    {
-      "id": "article-why",
-      "kind": "text",
-      "note": "right studio-glass article: kicker 'WHY IT EXISTS', H2 'Most websites fail before the visitor decides.', paragraph on trust path and turning visitors into enquiries",
-      "grid": null,
-      "codeDrawn": true,
-      "box": {
-        "x": 0.5083,
-        "y": 0.2228,
-        "w": 0.4139,
-        "h": 0.0754
-      },
-      "px": {
-        "x": 732,
-        "y": 904,
-        "w": 596,
-        "h": 306
-      },
-      "aspect": 1.9477,
-      "palette": [
-        {
-          "hex": "#080a15",
-          "coverage": 0.9174
-        },
-        {
-          "hex": "#8392a3",
-          "coverage": 0.0281
-        },
-        {
-          "hex": "#f7f7f7",
-          "coverage": 0.0257
-        },
-        {
-          "hex": "#352826",
-          "coverage": 0.0146
-        },
-        {
-          "hex": "#5b6271",
-          "coverage": 0.0142
-        }
-      ],
-      "detail": {
-        "energy": 29.4177
+        "energy": 45.0887
       },
       "medium": "semantic",
       "plate": null,
@@ -436,217 +250,94 @@
       "type": {
         "comp": {
           "lines": 3,
-          "glyphs": 151,
-          "capHeightPx": 11.8,
+          "glyphs": 49,
+          "capHeightPx": 36.2,
           "inkIsDark": false,
           "allCaps": false,
-          "advance": 0.5949,
-          "advTall": 0.453,
-          "advX": 0.5949,
-          "gap": 0.17,
-          "xRatio": 0.7547,
-          "stemW": 0.1104,
-          "contrast": 1.0138,
-          "serif": 0.4724,
-          "densTall": 0.3835,
-          "densX": 0.4254,
-          "weight": 0.3835
-        },
-        "widthClass": "normal",
-        "weightClass": "regular"
-      }
-    },
-    {
-      "id": "founder-identity",
-      "kind": "text",
-      "note": "founder identity card: V crest box, kicker 'FOUNDER-LED PRACTICE', H3 'Victorious', 'Founder Web Growth', rows Primary Base Lagos, Nigeria (WAT) / Client Reach Nigeria, UK & Remote / Core Stack Next.js / SEO / AI Ops, Dedicated Route /victorious/ (kept per owner fold-in decision: /victorious/ keeps its own route), btn-glass 'Open Full Founder Page (/victorious/) ->'",
-      "grid": null,
-      "codeDrawn": true,
-      "box": {
-        "x": 0.1118,
-        "y": 0.3537,
-        "w": 0.2437,
-        "h": 0.1415
-      },
-      "px": {
-        "x": 161,
-        "y": 1435,
-        "w": 351,
-        "h": 574
-      },
-      "aspect": 0.6115,
-      "palette": [
-        {
-          "hex": "#080912",
-          "coverage": 0.9555
-        },
-        {
-          "hex": "#3b3b32",
-          "coverage": 0.0169
-        },
-        {
-          "hex": "#0c2838",
-          "coverage": 0.0129
-        },
-        {
-          "hex": "#081838",
-          "coverage": 0.011
-        },
-        {
-          "hex": "#f8f8f8",
-          "coverage": 0.0037
-        }
-      ],
-      "detail": {
-        "energy": 10.3856
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      },
-      "type": {
-        "comp": {
-          "lines": 6,
-          "glyphs": 146,
-          "capHeightPx": 8.9,
-          "inkIsDark": false,
-          "allCaps": false,
-          "advance": 0.5792,
-          "advTall": 0.5846,
-          "advX": 0.5792,
-          "gap": 0.1931,
-          "xRatio": 0.7217,
-          "stemW": 0.1639,
-          "contrast": 1.186,
-          "serif": 1.485,
-          "densTall": 0.5076,
-          "densX": 0.5083,
-          "weight": 0.5076
-        },
-        "widthClass": "condensed",
-        "weightClass": "medium"
-      }
-    },
-    {
-      "id": "founder-story",
-      "kind": "text",
-      "note": "founder story column: kicker 'FOUNDER STORY', H2 'A practical design and systems practice built to keep strategy connected to execution.', 2 paragraphs, 6-item expertise grid (Premium business website design & Next.js builds / Website redesign & SEO migration planning / Technical SEO, schema & content architecture / Practical business AI setup (WhatsApp, booking, CRM) / Core Web Vitals, accessibility & mobile UX / GA4, Search Console & conversion tracking)",
-      "grid": null,
-      "codeDrawn": true,
-      "box": {
-        "x": 0.3778,
-        "y": 0.3549,
-        "w": 0.5104,
-        "h": 0.1405
-      },
-      "px": {
-        "x": 544,
-        "y": 1440,
-        "w": 735,
-        "h": 570
-      },
-      "aspect": 1.2895,
-      "palette": [
-        {
-          "hex": "#080814",
-          "coverage": 0.8889
-        },
-        {
-          "hex": "#f5f5f5",
-          "coverage": 0.0379
-        },
-        {
-          "hex": "#8d9aaa",
-          "coverage": 0.0342
-        },
-        {
-          "hex": "#414553",
-          "coverage": 0.0239
-        },
-        {
-          "hex": "#67717d",
-          "coverage": 0.0151
-        }
-      ],
-      "detail": {
-        "energy": 37.7257
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      },
-      "type": {
-        "comp": {
-          "lines": 2,
-          "glyphs": 63,
-          "capHeightPx": 26.5,
-          "inkIsDark": false,
-          "allCaps": false,
-          "advance": 0.6601,
-          "advTall": 0.4904,
-          "advX": 0.7167,
-          "gap": 0.0754,
-          "xRatio": 0.7174,
-          "stemW": 0.1986,
-          "contrast": 1.1147,
+          "advance": 0.6761,
+          "advTall": 0.2254,
+          "advX": 0.6849,
+          "gap": 0.0845,
+          "xRatio": 0.7397,
+          "stemW": 0.2105,
+          "contrast": 1.1612,
           "serif": 1,
-          "densTall": 0.5442,
-          "densX": 0.6267,
-          "weight": 0.5442
+          "densTall": 0.793,
+          "densX": 0.6404,
+          "weight": 0.793
         },
         "widthClass": "normal",
-        "weightClass": "medium"
+        "weightClass": "black",
+        "chosen": {
+          "family": "Albert Sans",
+          "weight": 700,
+          "fontSizePx": 52,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 21,
+            "capHeightPx": 35.5,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.6479,
+            "advTall": 0.493,
+            "advX": 0.6479,
+            "gap": 0.1408,
+            "xRatio": 0.7042,
+            "stemW": 0.1987,
+            "contrast": 1.1691,
+            "serif": 1,
+            "densTall": 0.6805,
+            "densX": 0.6223,
+            "weight": 0.6805
+          },
+          "stamp": "0e639452b2bf"
+        }
       }
     },
     {
-      "id": "standards",
-      "kind": "text",
-      "note": "WORKING PHILOSOPHY section: kicker, H2 'The Standards Behind Every Build', 6 card-3d tilt cards in 2 rows of 3 at x112/525/939 y2350/2564 w389 h190: 01 POSITIONING Clarity Before Decoration / 02 SPEED Performance as Trust / 03 ARCHITECTURE Search and Conversion Together / 04 BUSINESS AI No AI Theatre (border-beam) / 05 COMMERCIAL FIT Responsible Monetization / 06 ACCOUNTABILITY No Fake Claims",
+      "id": "hero-studio",
+      "kind": "control",
+      "note": "search + filter studio card (studio-glass border-beam rounded-2xl p-6): header 'Search Questions Instantly' + live count badge '14 Answers' (mono, bg #132E4D text #DEC48E border #DEC48E/40, updates to 'N Answers'/'1 Answer' on filter); search input placeholder 'Search e.g. timeline, ownership, WhatsApp AI, API cost, refund...' (bg #05070A border #B89B62/35, gold magnifier icon right); 6 category pills 2 rows: 'All Topics' active (bg #132E4D text #DEC48E border #DEC48E/50 semibold) then 'Timelines & Process' 'Pricing & Scope' 'Ownership' 'AI Setup & Privacy' 'SEO & Support' (bg #05070A text #94A3B8 border white/10); footer row 'Timeline policy synced with /pricing/' (mono #94A3B8) + 'Expand All' toggle button (mono #DEC48E, flips to 'Collapse All'; collapse clears open set, single toggle resets label)",
       "grid": null,
       "codeDrawn": true,
       "box": {
-        "x": 0.0778,
-        "y": 0.5484,
-        "w": 0.8444,
-        "h": 0.1306
+        "x": 0.5139,
+        "y": 0.0569,
+        "w": 0.4083,
+        "h": 0.0838
       },
       "px": {
-        "x": 112,
-        "y": 2225,
-        "w": 1216,
-        "h": 530
+        "x": 740,
+        "y": 191,
+        "w": 588,
+        "h": 281
       },
-      "aspect": 2.2943,
+      "aspect": 2.0925,
       "palette": [
         {
-          "hex": "#080910",
-          "coverage": 0.9576
+          "hex": "#080911",
+          "coverage": 0.9311
         },
         {
-          "hex": "#f7f7f7",
-          "coverage": 0.0142
+          "hex": "#192847",
+          "coverage": 0.022
         },
         {
-          "hex": "#8494a5",
-          "coverage": 0.0129
+          "hex": "#413327",
+          "coverage": 0.0201
         },
         {
-          "hex": "#362b26",
-          "coverage": 0.0081
+          "hex": "#1b2929",
+          "coverage": 0.0145
         },
         {
-          "hex": "#5b636f",
-          "coverage": 0.0072
+          "hex": "#4a535f",
+          "coverage": 0.0123
         }
       ],
       "detail": {
-        "energy": 18.1999
+        "energy": 13.9042
       },
       "medium": "semantic",
       "plate": null,
@@ -654,147 +345,125 @@
       "surface": {
         "flat": false,
         "rules": false
-      },
-      "type": {
-        "comp": {
-          "lines": 5,
-          "glyphs": 441,
-          "capHeightPx": 11.8,
-          "inkIsDark": false,
-          "allCaps": false,
-          "advance": 0.5878,
-          "advTall": 0.5569,
-          "advX": 0.5878,
-          "gap": 0.1548,
-          "xRatio": 0.733,
-          "stemW": 0.1089,
-          "contrast": 0.919,
-          "serif": 0.496,
-          "densTall": 0.4365,
-          "densX": 0.4764,
-          "weight": 0.4365
-        },
-        "widthClass": "normal",
-        "weightClass": "regular"
       }
     },
     {
-      "id": "process",
+      "id": "timeline-note",
       "kind": "text",
-      "note": "HOW WE WORK section: kicker, H2 'Build Around the Decision Journey', lg-only progress-sweep line, 3 cards at x112/524/936 y3065 w392 h206: 01 DIAGNOSIS 'Understand the business before the interface' / 02 CONVERSION 'Build the trust path' / 03 INFRASTRUCTURE 'Protect the growth foundation'",
+      "note": "editorial consistency note card (mt-8 rounded-2xl bg #0A0E16/90 border #B89B62/30 px-5 py-3.5): mono gold label '[TIMELINE CLARITY]' + 'Every project timeline below aligns directly with our published Pricing & Scope tiers: 2 to 3 weeks for Foundation websites, 3 to 5 weeks for Growth builds, 5 to 8 weeks for Platform builds, and 1 to 2 weeks for focused single-workflow AI setups.' with 'Pricing & Scope' as gold link to /pricing/ (Next Link, no dash separator in shipped copy)",
       "grid": null,
       "codeDrawn": true,
       "box": {
         "x": 0.0778,
-        "y": 0.7202,
+        "y": 0.1663,
         "w": 0.8444,
-        "h": 0.0863
+        "h": 0.0209
       },
       "px": {
         "x": 112,
-        "y": 2922,
+        "y": 558,
         "w": 1216,
-        "h": 350
+        "h": 70
       },
-      "aspect": 3.4743,
+      "aspect": 17.3714,
       "palette": [
         {
-          "hex": "#08090e",
-          "coverage": 0.9546
+          "hex": "#080818",
+          "coverage": 0.848
         },
         {
-          "hex": "#f7f7f7",
-          "coverage": 0.0191
+          "hex": "#383828",
+          "coverage": 0.0877
         },
         {
-          "hex": "#8592a1",
-          "coverage": 0.0111
+          "hex": "#8290a3",
+          "coverage": 0.0373
         },
         {
-          "hex": "#32343d",
-          "coverage": 0.0086
-        },
-        {
-          "hex": "#525c64",
-          "coverage": 0.0065
-        }
-      ],
-      "detail": {
-        "energy": 19.6725
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      },
-      "type": {
-        "comp": {
-          "lines": 2,
-          "glyphs": 125,
-          "capHeightPx": 12.4,
-          "inkIsDark": false,
-          "allCaps": false,
-          "advance": 0.551,
-          "advTall": 0.6456,
-          "advX": 0.551,
-          "gap": 0.1378,
-          "xRatio": 0.7122,
-          "stemW": 0.202,
-          "contrast": 1.365,
-          "serif": 0.8427,
-          "densTall": 0.5357,
-          "densX": 0.4537,
-          "weight": 0.5357
-        },
-        "widthClass": "condensed",
-        "weightClass": "medium"
-      }
-    },
-    {
-      "id": "trust-panel",
-      "kind": "text",
-      "note": "studio-glass trust panel: kicker 'TRUST & ACCOUNTABILITY', H3 'No fake claims. No hidden standards.', paragraph on published standards, links Editorial Policy -> /editorial-policy/, Disclaimer -> /disclaimer/, gold 'Read Full FAQ ->' (mockup data-switch-page button becomes Next link to /faq/)",
-      "grid": null,
-      "codeDrawn": true,
-      "box": {
-        "x": 0.0778,
-        "y": 0.8134,
-        "w": 0.8444,
-        "h": 0.0547
-      },
-      "px": {
-        "x": 112,
-        "y": 3300,
-        "w": 1216,
-        "h": 222
-      },
-      "aspect": 5.4775,
-      "palette": [
-        {
-          "hex": "#080813",
-          "coverage": 0.9503
-        },
-        {
-          "hex": "#363227",
-          "coverage": 0.0225
-        },
-        {
-          "hex": "#bda16a",
+          "hex": "#4d5a63",
           "coverage": 0.014
         },
         {
-          "hex": "#f8f8f8",
-          "coverage": 0.0081
-        },
-        {
-          "hex": "#8492a2",
-          "coverage": 0.0052
+          "hex": "#363848",
+          "coverage": 0.013
         }
       ],
       "detail": {
-        "energy": 13.8902
+        "energy": 21.5138
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 209,
+          "capHeightPx": 11.3,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5884,
+          "advTall": 0.4416,
+          "advX": 0.6328,
+          "gap": 0.1177,
+          "xRatio": 0.7455,
+          "stemW": 0.1713,
+          "contrast": 1.075,
+          "serif": 0.2663,
+          "densTall": 0.5236,
+          "densX": 0.5775,
+          "weight": 0.5236
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "faq-heading",
+      "kind": "text",
+      "note": "accordion section H2 'Frequently Asked Questions' (font-display text-2xl sm:text-3xl bold #F8FAFC mb-6, x240 y756 w960 h36; data-seo-tag 'H2 | FAQPage Schema Accordion Group (14 Questions)'). Section band y692-2350 (py-10 lg:py-16), max-w-5xl container x208 w1024, content x240 w960.",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.2253,
+        "w": 0.6667,
+        "h": 0.0107
+      },
+      "px": {
+        "x": 240,
+        "y": 756,
+        "w": 960,
+        "h": 36
+      },
+      "aspect": 26.6667,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.8836
+        },
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.0861
+        },
+        {
+          "hex": "#4d4d53",
+          "coverage": 0.0133
+        },
+        {
+          "hex": "#88888b",
+          "coverage": 0.0107
+        },
+        {
+          "hex": "#c4cacb",
+          "coverage": 0.0063
+        }
+      ],
+      "detail": {
+        "energy": 63.3554
       },
       "medium": "semantic",
       "plate": null,
@@ -806,94 +475,1162 @@
       "type": {
         "comp": {
           "lines": 1,
-          "glyphs": 25,
-          "capHeightPx": 47.1,
+          "glyphs": 24,
+          "capHeightPx": 22.8,
           "inkIsDark": false,
           "allCaps": false,
-          "advance": 0.3506,
-          "advTall": 0.4887,
-          "advX": 0.2762,
-          "gap": 0.0425,
-          "xRatio": 0.8084,
-          "stemW": 0.0664,
-          "contrast": 1.1066,
-          "serif": null,
-          "densTall": 0.2589,
-          "densX": 0.2598,
-          "weight": 0.2589
+          "advance": 0.6367,
+          "advTall": 0.6367,
+          "advX": 0.6586,
+          "gap": 0.0878,
+          "xRatio": 0.7146,
+          "stemW": 0.1909,
+          "contrast": 1.0922,
+          "serif": 1,
+          "densTall": 0.5406,
+          "densX": 0.6216,
+          "weight": 0.5406
         },
-        "widthClass": "compressed",
-        "weightClass": "light",
-        "chosen": {
-          "family": "Cairo Play",
-          "weight": 300,
-          "fontSizePx": 64,
-          "source": "index",
-          "fp": {
-            "lines": 1,
-            "glyphs": 26,
-            "capHeightPx": 47.5,
-            "inkIsDark": true,
-            "allCaps": false,
-            "advance": 0.5263,
-            "advTall": 0.4947,
-            "advX": 0.5263,
-            "gap": 0.1684,
-            "xRatio": 0.6947,
-            "stemW": 0.0678,
-            "contrast": 1.1024,
-            "serif": null,
-            "densTall": 0.2699,
-            "densX": 0.2999,
-            "weight": 0.2699
-          },
-          "stamp": "6b6dcb23cd85"
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "faq-item-00",
+      "kind": "text",
+      "note": "accordion item 0: category 'Timelines & Process', question 'How long does it take to build or redesign a business website?'. OPEN in comp (border #DEC48E/50): answer panel visible below toggle (text sm #94A3B8 border-t white/[0.07]); answer verbatim in faq-items-extract.json idx 0. OWNER-APPROVED REPHRASE THIS PHASE: comp answer ends 'We do not rush builds into low-quality 48-hour templates.' which carries the banned 48-hour figure; rephrase without it, keep meaning (no rushed template builds)",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.2432,
+        "w": 0.6667,
+        "h": 0.0465
+      },
+      "px": {
+        "x": 240,
+        "y": 816,
+        "w": 960,
+        "h": 156
+      },
+      "aspect": 6.1538,
+      "palette": [
+        {
+          "hex": "#080a14",
+          "coverage": 0.9333
+        },
+        {
+          "hex": "#78684e",
+          "coverage": 0.0226
+        },
+        {
+          "hex": "#818f9f",
+          "coverage": 0.0226
+        },
+        {
+          "hex": "#505a68",
+          "coverage": 0.0118
+        },
+        {
+          "hex": "#272a3a",
+          "coverage": 0.0095
         }
+      ],
+      "detail": {
+        "energy": 19.3173
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 229,
+          "capHeightPx": 11.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6013,
+          "advTall": 0.4209,
+          "advX": 0.6313,
+          "gap": 0.1203,
+          "xRatio": 0.7192,
+          "stemW": 0.1552,
+          "contrast": 1.002,
+          "serif": 0.6333,
+          "densTall": 0.5123,
+          "densX": 0.589,
+          "weight": 0.5123
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "faq-item-01",
+      "kind": "text",
+      "note": "accordion item 1: category 'Timelines & Process', question 'How fast can a starter AI workflow go live?'. CLOSED in comp (border white/[0.08], mono '+' icon); answer hidden",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.2933,
+        "w": 0.6667,
+        "h": 0.023
+      },
+      "px": {
+        "x": 240,
+        "y": 984,
+        "w": 960,
+        "h": 77
+      },
+      "aspect": 12.4675,
+      "palette": [
+        {
+          "hex": "#090a14",
+          "coverage": 0.9735
+        },
+        {
+          "hex": "#192929",
+          "coverage": 0.0126
+        },
+        {
+          "hex": "#f1f1f1",
+          "coverage": 0.0083
+        },
+        {
+          "hex": "#b6b6bb",
+          "coverage": 0.0028
+        },
+        {
+          "hex": "#3d3940",
+          "coverage": 0.0028
+        }
+      ],
+      "detail": {
+        "energy": 12.0677
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 27,
+          "capHeightPx": 12.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7429,
+          "advTall": 0.8805,
+          "advX": 0.7292,
+          "gap": 0.0825,
+          "xRatio": 0.7416,
+          "stemW": 0.1996,
+          "contrast": 1.1075,
+          "serif": 0.748,
+          "densTall": 0.545,
+          "densX": 0.6219,
+          "weight": 0.545
+        },
+        "widthClass": "wide",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "faq-item-02",
+      "kind": "text",
+      "note": "accordion item 2: category 'Timelines & Process', question 'What do you need from me to start?'. CLOSED in comp (border white/[0.08], mono '+' icon); answer hidden",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.3198,
+        "w": 0.6667,
+        "h": 0.023
+      },
+      "px": {
+        "x": 240,
+        "y": 1073,
+        "w": 960,
+        "h": 77
+      },
+      "aspect": 12.4675,
+      "palette": [
+        {
+          "hex": "#080a14",
+          "coverage": 0.9741
+        },
+        {
+          "hex": "#192829",
+          "coverage": 0.0144
+        },
+        {
+          "hex": "#eff0f0",
+          "coverage": 0.0078
+        },
+        {
+          "hex": "#94949b",
+          "coverage": 0.0022
+        },
+        {
+          "hex": "#716141",
+          "coverage": 0.0015
+        }
+      ],
+      "detail": {
+        "energy": 10.6067
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 24,
+          "capHeightPx": 12.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7291,
+          "advTall": 0.564,
+          "advX": 0.7429,
+          "gap": 0.0825,
+          "xRatio": 0.7419,
+          "stemW": 0.1971,
+          "contrast": 1.0842,
+          "serif": 0.7165,
+          "densTall": 0.5526,
+          "densX": 0.6404,
+          "weight": 0.5526
+        },
+        "widthClass": "wide",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "faq-item-03",
+      "kind": "text",
+      "note": "accordion item 3: category 'Timelines & Process', question 'How many revisions are included?'. CLOSED in comp (border white/[0.08], mono '+' icon); answer hidden",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.3463,
+        "w": 0.6667,
+        "h": 0.023
+      },
+      "px": {
+        "x": 240,
+        "y": 1162,
+        "w": 960,
+        "h": 77
+      },
+      "aspect": 12.4675,
+      "palette": [
+        {
+          "hex": "#080a14",
+          "coverage": 0.9738
+        },
+        {
+          "hex": "#182828",
+          "coverage": 0.0139
+        },
+        {
+          "hex": "#ececee",
+          "coverage": 0.0079
+        },
+        {
+          "hex": "#9ea3a8",
+          "coverage": 0.0023
+        },
+        {
+          "hex": "#4d474d",
+          "coverage": 0.0021
+        }
+      ],
+      "detail": {
+        "energy": 10.1394
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 24,
+          "capHeightPx": 12.3,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6891,
+          "advTall": 0.3108,
+          "advX": 0.7161,
+          "gap": 0.0811,
+          "xRatio": 0.7461,
+          "stemW": 0.1945,
+          "contrast": 1.0887,
+          "serif": null,
+          "densTall": 0.696,
+          "densX": 0.6278,
+          "weight": 0.696
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "faq-item-04",
+      "kind": "text",
+      "note": "accordion item 4: category 'Timelines & Process', question 'What happens after I submit an enquiry?'. CLOSED in comp (border white/[0.08], mono '+' icon); answer hidden",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.3729,
+        "w": 0.6667,
+        "h": 0.023
+      },
+      "px": {
+        "x": 240,
+        "y": 1251,
+        "w": 960,
+        "h": 77
+      },
+      "aspect": 12.4675,
+      "palette": [
+        {
+          "hex": "#080a14",
+          "coverage": 0.9705
+        },
+        {
+          "hex": "#182828",
+          "coverage": 0.0138
+        },
+        {
+          "hex": "#efeff3",
+          "coverage": 0.01
+        },
+        {
+          "hex": "#aeaeb2",
+          "coverage": 0.003
+        },
+        {
+          "hex": "#53585c",
+          "coverage": 0.0027
+        }
+      ],
+      "detail": {
+        "energy": 11.6942
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 31,
+          "capHeightPx": 12.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6329,
+          "advTall": 0.4678,
+          "advX": 0.6604,
+          "gap": 0.0825,
+          "xRatio": 0.742,
+          "stemW": 0.1962,
+          "contrast": 1.0898,
+          "serif": 0.701,
+          "densTall": 0.5736,
+          "densX": 0.673,
+          "weight": 0.5736
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "faq-item-05",
+      "kind": "text",
+      "note": "accordion item 5: category 'Pricing & Scope', question 'How does Web Growth pricing work?'. CLOSED in comp (border white/[0.08], mono '+' icon); answer hidden",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.3994,
+        "w": 0.6667,
+        "h": 0.023
+      },
+      "px": {
+        "x": 240,
+        "y": 1340,
+        "w": 960,
+        "h": 77
+      },
+      "aspect": 12.4675,
+      "palette": [
+        {
+          "hex": "#080a14",
+          "coverage": 0.9702
+        },
+        {
+          "hex": "#192828",
+          "coverage": 0.0151
+        },
+        {
+          "hex": "#f1f1f1",
+          "coverage": 0.0101
+        },
+        {
+          "hex": "#4c4651",
+          "coverage": 0.0024
+        },
+        {
+          "hex": "#b8b8bc",
+          "coverage": 0.0022
+        }
+      ],
+      "detail": {
+        "energy": 11.0487
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 23,
+          "capHeightPx": 12.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7433,
+          "advTall": 0.7984,
+          "advX": 0.7158,
+          "gap": 0.0826,
+          "xRatio": 0.742,
+          "stemW": 0.2034,
+          "contrast": 1.1132,
+          "serif": 0.6488,
+          "densTall": 0.5526,
+          "densX": 0.6325,
+          "weight": 0.5526
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "faq-item-06",
+      "kind": "text",
+      "note": "accordion item 6: category 'Pricing & Scope', question 'Can I request only one focused service, or combine services?'. CLOSED in comp (border white/[0.08], mono '+' icon); answer hidden",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.4259,
+        "w": 0.6667,
+        "h": 0.023
+      },
+      "px": {
+        "x": 240,
+        "y": 1429,
+        "w": 960,
+        "h": 77
+      },
+      "aspect": 12.4675,
+      "palette": [
+        {
+          "hex": "#080a14",
+          "coverage": 0.9597
+        },
+        {
+          "hex": "#1a2929",
+          "coverage": 0.0157
+        },
+        {
+          "hex": "#efeff2",
+          "coverage": 0.0145
+        },
+        {
+          "hex": "#b3b4b8",
+          "coverage": 0.0069
+        },
+        {
+          "hex": "#4f5558",
+          "coverage": 0.0032
+        }
+      ],
+      "detail": {
+        "energy": 15.1561
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 45,
+          "capHeightPx": 12.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.716,
+          "advTall": 0.4406,
+          "advX": 0.716,
+          "gap": 0.0826,
+          "xRatio": 0.742,
+          "stemW": 0.1975,
+          "contrast": 1.0919,
+          "serif": 0.6951,
+          "densTall": 0.5741,
+          "densX": 0.64,
+          "weight": 0.5741
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "faq-item-07",
+      "kind": "text",
+      "note": "accordion item 7: category 'Pricing & Scope', question 'Do you offer refunds?'. CLOSED in comp (border white/[0.08], mono '+' icon); answer hidden",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.4525,
+        "w": 0.6667,
+        "h": 0.023
+      },
+      "px": {
+        "x": 240,
+        "y": 1518,
+        "w": 960,
+        "h": 77
+      },
+      "aspect": 12.4675,
+      "palette": [
+        {
+          "hex": "#080a14",
+          "coverage": 0.9777
+        },
+        {
+          "hex": "#1a2929",
+          "coverage": 0.0155
+        },
+        {
+          "hex": "#f1f1f1",
+          "coverage": 0.0051
+        },
+        {
+          "hex": "#483838",
+          "coverage": 0.0008
+        },
+        {
+          "hex": "#a88858",
+          "coverage": 0.0008
+        }
+      ],
+      "detail": {
+        "energy": 7.5953
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 13,
+          "capHeightPx": 12.3,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6752,
+          "advTall": 0.7562,
+          "advX": 0.6752,
+          "gap": 0.0675,
+          "xRatio": 0.7665,
+          "stemW": 0.1958,
+          "contrast": 1.0761,
+          "serif": null,
+          "densTall": 0.5254,
+          "densX": 0.633,
+          "weight": 0.5254
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "faq-item-08",
+      "kind": "text",
+      "note": "accordion item 8: category 'Ownership', question 'Do I own my domain, hosting, website code, and AI workflows?'. OPEN in comp (border #DEC48E/50): answer panel visible below toggle (text sm #94A3B8 border-t white/[0.07]); answer verbatim in faq-items-extract.json idx 8",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.479,
+        "w": 0.6667,
+        "h": 0.0465
+      },
+      "px": {
+        "x": 240,
+        "y": 1607,
+        "w": 960,
+        "h": 156
+      },
+      "aspect": 6.1538,
+      "palette": [
+        {
+          "hex": "#080a14",
+          "coverage": 0.9438
+        },
+        {
+          "hex": "#78684f",
+          "coverage": 0.0215
+        },
+        {
+          "hex": "#82909f",
+          "coverage": 0.0155
+        },
+        {
+          "hex": "#313842",
+          "coverage": 0.0122
+        },
+        {
+          "hex": "#f2f2f2",
+          "coverage": 0.007
+        }
+      ],
+      "detail": {
+        "energy": 17.4805
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 187,
+          "capHeightPx": 11.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6068,
+          "advTall": 0.4551,
+          "advX": 0.6068,
+          "gap": 0.1214,
+          "xRatio": 0.7257,
+          "stemW": 0.1571,
+          "contrast": 1.0017,
+          "serif": 0.6359,
+          "densTall": 0.5261,
+          "densX": 0.5516,
+          "weight": 0.5261
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "faq-item-09",
+      "kind": "text",
+      "note": "accordion item 9: category 'AI Setup & Privacy', question 'How are AI API and third-party software costs billed?'. OPEN in comp (border #DEC48E/50): answer panel visible below toggle (text sm #94A3B8 border-t white/[0.07]); answer verbatim in faq-items-extract.json idx 9",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.5288,
+        "w": 0.6667,
+        "h": 0.0465
+      },
+      "px": {
+        "x": 240,
+        "y": 1774,
+        "w": 960,
+        "h": 156
+      },
+      "aspect": 6.1538,
+      "palette": [
+        {
+          "hex": "#080914",
+          "coverage": 0.9441
+        },
+        {
+          "hex": "#78684f",
+          "coverage": 0.0216
+        },
+        {
+          "hex": "#657281",
+          "coverage": 0.0169
+        },
+        {
+          "hex": "#91a0b3",
+          "coverage": 0.0099
+        },
+        {
+          "hex": "#343848",
+          "coverage": 0.0075
+        }
+      ],
+      "detail": {
+        "energy": 16.9482
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 193,
+          "capHeightPx": 11.6,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6012,
+          "advTall": 0.4509,
+          "advX": 0.6016,
+          "gap": 0.1203,
+          "xRatio": 0.7194,
+          "stemW": 0.1563,
+          "contrast": 1.0125,
+          "serif": 0.6463,
+          "densTall": 0.5105,
+          "densX": 0.5569,
+          "weight": 0.5105
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "faq-item-10",
+      "kind": "text",
+      "note": "accordion item 10: category 'AI Setup & Privacy', question 'How do you protect our business data and prevent AI mistakes?'. CLOSED in comp (border white/[0.08], mono '+' icon); answer hidden",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.5788,
+        "w": 0.6667,
+        "h": 0.023
+      },
+      "px": {
+        "x": 240,
+        "y": 1942,
+        "w": 960,
+        "h": 77
+      },
+      "aspect": 12.4675,
+      "palette": [
+        {
+          "hex": "#090a14",
+          "coverage": 0.9596
+        },
+        {
+          "hex": "#1b2829",
+          "coverage": 0.0147
+        },
+        {
+          "hex": "#eff0f1",
+          "coverage": 0.0134
+        },
+        {
+          "hex": "#acafb2",
+          "coverage": 0.0096
+        },
+        {
+          "hex": "#595f5f",
+          "coverage": 0.0027
+        }
+      ],
+      "detail": {
+        "energy": 16.2061
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 45,
+          "capHeightPx": 12.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6607,
+          "advTall": 0.5781,
+          "advX": 0.6745,
+          "gap": 0.0826,
+          "xRatio": 0.7415,
+          "stemW": 0.1957,
+          "contrast": 1.091,
+          "serif": 0.7094,
+          "densTall": 0.5659,
+          "densX": 0.64,
+          "weight": 0.5659
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "faq-item-11",
+      "kind": "text",
+      "note": "accordion item 11: category 'AI Setup & Privacy', question 'Will my team know how to manage or pause the AI workflows after handover?'. CLOSED in comp (border white/[0.08], mono '+' icon); answer hidden",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.6054,
+        "w": 0.6667,
+        "h": 0.023
+      },
+      "px": {
+        "x": 240,
+        "y": 2031,
+        "w": 960,
+        "h": 77
+      },
+      "aspect": 12.4675,
+      "palette": [
+        {
+          "hex": "#080a14",
+          "coverage": 0.9496
+        },
+        {
+          "hex": "#1b2829",
+          "coverage": 0.0171
+        },
+        {
+          "hex": "#eceeef",
+          "coverage": 0.0159
+        },
+        {
+          "hex": "#b8b9bd",
+          "coverage": 0.0088
+        },
+        {
+          "hex": "#838688",
+          "coverage": 0.0086
+        }
+      ],
+      "detail": {
+        "energy": 19.8759
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 49,
+          "capHeightPx": 12.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6471,
+          "advTall": 0.5645,
+          "advX": 0.6884,
+          "gap": 0.0826,
+          "xRatio": 0.7417,
+          "stemW": 0.1958,
+          "contrast": 1.0931,
+          "serif": 0.6789,
+          "densTall": 0.5595,
+          "densX": 0.6191,
+          "weight": 0.5595
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "faq-item-12",
+      "kind": "text",
+      "note": "accordion item 12: category 'SEO & Support', question 'Is ongoing support and maintenance available after launch?'. CLOSED in comp (border white/[0.08], mono '+' icon); answer hidden",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.6319,
+        "w": 0.6667,
+        "h": 0.023
+      },
+      "px": {
+        "x": 240,
+        "y": 2120,
+        "w": 960,
+        "h": 77
+      },
+      "aspect": 12.4675,
+      "palette": [
+        {
+          "hex": "#080a14",
+          "coverage": 0.9601
+        },
+        {
+          "hex": "#1b2a2a",
+          "coverage": 0.0166
+        },
+        {
+          "hex": "#f6f6f6",
+          "coverage": 0.009
+        },
+        {
+          "hex": "#c2c3c5",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#858990",
+          "coverage": 0.0061
+        }
+      ],
+      "detail": {
+        "energy": 15.6087
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 48,
+          "capHeightPx": 12.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6609,
+          "advTall": 0.4406,
+          "advX": 0.6609,
+          "gap": 0.0826,
+          "xRatio": 0.7418,
+          "stemW": 0.1934,
+          "contrast": 1.0809,
+          "serif": 0.7042,
+          "densTall": 0.5648,
+          "densX": 0.6458,
+          "weight": 0.5648
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "faq-item-13",
+      "kind": "text",
+      "note": "accordion item 13: category 'SEO & Support', question 'Do you guarantee Google rankings, revenue, or AdSense approval?'. CLOSED in comp (border white/[0.08], mono '+' icon); answer hidden",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.1667,
+        "y": 0.6584,
+        "w": 0.6667,
+        "h": 0.023
+      },
+      "px": {
+        "x": 240,
+        "y": 2209,
+        "w": 960,
+        "h": 77
+      },
+      "aspect": 12.4675,
+      "palette": [
+        {
+          "hex": "#090a14",
+          "coverage": 0.9574
+        },
+        {
+          "hex": "#f2f2f3",
+          "coverage": 0.0215
+        },
+        {
+          "hex": "#192828",
+          "coverage": 0.0147
+        },
+        {
+          "hex": "#c3c6c9",
+          "coverage": 0.0033
+        },
+        {
+          "hex": "#878c8c",
+          "coverage": 0.0032
+        }
+      ],
+      "detail": {
+        "energy": 17.315
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 43,
+          "capHeightPx": 12.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6609,
+          "advTall": 0.6609,
+          "advX": 0.6609,
+          "gap": 0.0826,
+          "xRatio": 0.7411,
+          "stemW": 0.1995,
+          "contrast": 1.1103,
+          "serif": 0.6892,
+          "densTall": 0.553,
+          "densX": 0.6447,
+          "weight": 0.553
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "router",
+      "kind": "text",
+      "note": "3-path router (section py-16 lg:py-24): gold-divider hairline at y2446 (gradient gold, max-w-7xl, mb-14); kicker 'WHAT HAPPENS NEXT' (mono xs uppercase tracking-[0.2em] #B89B62); H2 'Choose the Right Next Step' (font-display 3xl/4xl bold, y2539); 3 studio-glass cards y2611-2851 (x112/525/938 w389): 1) 'UNSURE WHAT IS BROKEN?' + 'Start With a Website & AI Review' + 'Share your URL or manual bottleneck and get practical written observations before committing to a full build.' + btn-gold 'Request a Review ->' to /contact/; 2) 'COMPARING SERVICES?' + 'Inspect a Service Scope' + 'Review deliverables, exclusions, and timelines across Website Maintenance, Redesign, Design, and Technical SEO.' + btn-glass 'Preview Service Template ->' (mockup data-switch-page='service'; shipped build links /services/ since detail pages are a later phase); 3) 'PREFER WHATSAPP?' + 'Message Us Directly' + 'Ask a quick scope or timeline question on WhatsApp (+234 806 670 6336) with zero pushy sales scripts.' + btn-glass 'Chat on WhatsApp ->' to wa.me/2348066706336 with prefilled text 'Hello Web Growth, I have a question from your FAQ page.' (target _blank rel noopener)",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.7288,
+        "w": 0.8444,
+        "h": 0.121
+      },
+      "px": {
+        "x": 112,
+        "y": 2445,
+        "w": 1216,
+        "h": 406
+      },
+      "aspect": 2.9951,
+      "palette": [
+        {
+          "hex": "#080a10",
+          "coverage": 0.9334
+        },
+        {
+          "hex": "#363025",
+          "coverage": 0.0213
+        },
+        {
+          "hex": "#f5f5f5",
+          "coverage": 0.0179
+        },
+        {
+          "hex": "#cdb27a",
+          "coverage": 0.0148
+        },
+        {
+          "hex": "#aa8d58",
+          "coverage": 0.0126
+        }
+      ],
+      "detail": {
+        "energy": 21.2491
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-18T11:06:08.007Z",
+        "note": "no separable lettering in the crop; size by the region box"
       }
     },
     {
       "id": "footer",
       "kind": "chrome",
-      "note": "shared shipped footer (contact phase): brand column, SERVICES / FREE TOOLS / Regions & Guides / COMPANY columns, bottom bar with copyright, policy links and footer-only Client Dashboard link; top hairline at y3569",
+      "note": "shared shipped global footer (gold hairline top border rgba(184,155,98,0.2) at y2947): brand block + SERVICES / FREE TOOLS / REGIONS & GUIDES / COMPANY columns (COMPANY order per owner decision: About, Founder (Victorious), Pricing, Case Studies, FAQ, Contact) + contact lines + legal bar (Privacy Policy, Terms of Service, Editorial Policy, Disclaimer, Client Dashboard) + '© 2026 Web Growth. All rights reserved.'. Identical sitewide since phase 07 fixes; already shipped.",
       "grid": null,
       "codeDrawn": true,
       "box": {
         "x": 0,
-        "y": 0.8797,
+        "y": 0.8784,
         "w": 1,
-        "h": 0.1203
+        "h": 0.1216
       },
       "px": {
         "x": 0,
-        "y": 3569,
+        "y": 2947,
         "w": 1440,
-        "h": 488
+        "h": 408
       },
-      "aspect": 2.9508,
+      "aspect": 3.5294,
       "palette": [
         {
           "hex": "#080808",
-          "coverage": 0.9755
+          "coverage": 0.964
         },
         {
-          "hex": "#8391a3",
-          "coverage": 0.0118
+          "hex": "#8494a5",
+          "coverage": 0.0131
         },
         {
-          "hex": "#535a68",
-          "coverage": 0.006
+          "hex": "#2f373e",
+          "coverage": 0.0082
         },
         {
-          "hex": "#2a3338",
-          "coverage": 0.0059
+          "hex": "#282818",
+          "coverage": 0.0077
         },
         {
-          "hex": "#d8c888",
-          "coverage": 0.0007
+          "hex": "#596271",
+          "coverage": 0.0069
         }
       ],
       "detail": {
-        "energy": 8.0946
+        "energy": 9.7212
       },
       "medium": "semantic",
       "plate": null,
@@ -906,7 +1643,7 @@
     {
       "id": "ambient-bg",
       "kind": "chrome",
-      "note": "single fixed WebGL2 ambient silk-shader canvas plus film grain, shared site-wide; ground #05070A with subtle gold-navy silk drift, no per-section backgrounds",
+      "note": "single fixed WebGL2 ambient silk-shader canvas plus film grain, shared site-wide; ground #05070A with subtle gold-navy silk drift, no per-section backgrounds. Same shipped ambient layer as phases 04-07.",
       "grid": null,
       "codeDrawn": true,
       "container": true,
@@ -920,33 +1657,33 @@
         "x": 0,
         "y": 0,
         "w": 1440,
-        "h": 4057
+        "h": 3355
       },
-      "aspect": 0.3549,
+      "aspect": 0.4292,
       "palette": [
         {
           "hex": "#08090d",
-          "coverage": 0.9681
+          "coverage": 0.9789
         },
         {
           "hex": "#f7f7f7",
-          "coverage": 0.0107
+          "coverage": 0.0064
         },
         {
-          "hex": "#8696a6",
-          "coverage": 0.0102
+          "hex": "#8494a4",
+          "coverage": 0.0057
         },
         {
-          "hex": "#2f322c",
-          "coverage": 0.006
+          "hex": "#383426",
+          "coverage": 0.0051
         },
         {
-          "hex": "#596270",
-          "coverage": 0.0049
+          "hex": "#192b2e",
+          "coverage": 0.0039
         }
       ],
       "detail": {
-        "energy": 14.9093
+        "energy": 12.4341
       },
       "medium": "semantic",
       "plate": null,
@@ -957,9 +1694,9 @@
       }
     }
   ],
-  "compSha256": "371d01259804cebe9c83e82a00fce3c66f1220d82c4037bd72a5309598d86fbd",
+  "compSha256": "1eded09acc764c9001b945e80c306b07bcb8f3fc5a5d16cd151ec19737cd0fe9",
   "regionsSource": {
     "path": ".impeccable/build/regions.json",
-    "sha256": "5f8734a7c0095a1dc0a21c28a11dfb34cc57225b620b1122a0b20ac8ae134250"
+    "sha256": "58bc3d8857ac12546a4111b758e51e314edd8248ee4c8e8d26788f43d322b2a9"
   }
 }

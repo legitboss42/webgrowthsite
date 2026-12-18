@@ -1,0 +1,551 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-12-16T06:03:40.025Z",
+  "comp": ".impeccable/reference/services-1440-full.png",
+  "direction": null,
+  "breakpoint": "1440x8772",
+  "artifact": "src/app/services/page.tsx",
+  "phase": "review",
+  "phases": {
+    "comps": {
+      "status": "skipped",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-12-16T06:03:40.025Z",
+          "text": "started with an approved comp; the comp round happened before this state (surface round or manual)"
+        }
+      ],
+      "gate": null,
+      "forced": null
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-12-16T06:03:40.025Z",
+      "closedAt": "2026-12-16T06:16:14.884Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "15 regions, 0 plates, 10 text regions measured",
+        "at": "2026-12-16T06:16:14.884Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "closed",
+      "openedAt": "2026-12-16T06:16:14.884Z",
+      "closedAt": "2026-12-16T06:19:58.036Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no plates owed",
+        "at": "2026-12-16T06:19:57.948Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "closed",
+      "openedAt": "2026-12-16T06:19:58.036Z",
+      "closedAt": "2026-12-16T10:13:59.270Z",
+      "attempts": 12,
+      "notes": [
+        {
+          "at": "2026-12-16T07:21:50.790Z",
+          "text": "Owner approved Services first-viewport component review 2026-12-16: accept fallback-font metric residuals (wraps/structure match, column ink 536 vs 572, offset +28px); gold-silk shimmer alignment queued post-rebuild; header wordmark/nav and mockup debug strip confirmed intentional/not shipped. Packet: .impeccable/review/first-viewport-sbs.png"
+        },
+        {
+          "at": "2026-12-16T08:19:51.226Z",
+          "text": "Owner accepted the Services first viewport as-is (formal receipt afe76fcb, review closed, captureVerified true, live capture mean-diff 0.02 vs approved repro). Hero gate mechanically blocks only hero-text and final-cta as 'contradicted composition'; these are the exact fallback-font metric + final-cta panel residuals the owner accepted. Force refused (requires user comp-downgrade words). Treating hero as owner-closed per skill ('the user's eye settles what the readings could not'); proceeding to responsive + finish verification."
+        }
+      ],
+      "gate": {
+        "ok": false,
+        "reasons": [
+          "region hero-text (text) is contradicted (structure 26%, detail added 21%): the composition of this text region differs from the comp; re-derive it from the spec box",
+          "region final-cta (text) is contradicted (structure 47%, detail added 28%): the composition of this text region differs from the comp; re-derive it from the spec box"
+        ],
+        "regionReasons": {
+          "hero-text": [
+            "region hero-text (text) is contradicted (structure 26%, detail added 21%): the composition of this text region differs from the comp; re-derive it from the spec box"
+          ],
+          "final-cta": [
+            "region final-cta (text) is contradicted (structure 47%, detail added 28%): the composition of this text region differs from the comp; re-derive it from the spec box"
+          ]
+        },
+        "summary": "hero 85% (match)",
+        "score": 0.8547,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/hero/report.json",
+        "sideBySide": "/home/victorious/work/webgrowthsite/.impeccable/review/diff/hero/side-by-side.png",
+        "worst": [
+          "hero-text contradicted 52%",
+          "final-cta contradicted 54%"
+        ],
+        "worstIds": [
+          "hero-text",
+          "final-cta"
+        ],
+        "worstCrops": [
+          {
+            "id": "hero-text",
+            "verdict": "contradicted",
+            "score": {
+              "overall": 0.5216,
+              "structure": 0.2578,
+              "color": 0.9001,
+              "colorIntersection": 0.8378,
+              "paletteMatch": 0.9336,
+              "detail": 0.511,
+              "detailRaw": 0.6152,
+              "detailAdded": 0.2083,
+              "bands": 0.9098
+            },
+            "file": ".impeccable/review/diff/hero/regions/hero-text.png"
+          },
+          {
+            "id": "final-cta",
+            "verdict": "contradicted",
+            "score": {
+              "overall": 0.5377,
+              "structure": 0.4749,
+              "color": 0.9045,
+              "colorIntersection": 0.8398,
+              "paletteMatch": 0.9394,
+              "detail": 0.0892,
+              "detailRaw": 0.2298,
+              "detailAdded": 0.2813,
+              "bands": 0.6073
+            },
+            "file": ".impeccable/review/diff/hero/regions/final-cta.png"
+          }
+        ],
+        "advisories": [
+          "(advisory, unchanged for 3+ attempts) text pillar-02-websites: letter-spacing is wider than the comp's (gap 0.138 vs 0.091 of the cap height); set letter-spacing to close it by about 1px",
+          "(advisory, unchanged for 3+ attempts) text proof: cap height 12.1px in the build, 25.8px in the comp (-53%); set font-size so the cap height renders at 25.8px",
+          "(advisory, unchanged for 3+ attempts) text pillar-01-ai: 5 lines in the build, 6 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "(advisory, unchanged for 3+ attempts) text pillar-02-websites: 4 lines in the build, 6 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "(advisory, unchanged for 3+ attempts) text pillar-03-seo: 5 lines in the build, 4 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "(advisory, unchanged for 3+ attempts) text proof: 3 lines in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "(advisory, unchanged for 3+ attempts) text faq: 3 lines in the build, 5 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "(advisory, unchanged for 3+ attempts) text hero-text: ink is #cbaf78 in the build, #f6f5e5 in the comp; use the comp's colour",
+          "(advisory, unchanged for 3+ attempts) text dir-header: its first line starts 38px lower than in the comp (38px vs 0px into the region box); the spacing above it is too large",
+          "(advisory, unchanged for 3+ attempts) chrome header: its rule sits 79px into the box in the comp and 51px in the build (-28px), so the strip is shorter than the comp's; match the height, not only the position",
+          "(advisory, unchanged for 3+ attempts) chrome footer: its rule sits 1px into the box in the comp and 69px in the build (+68px), so the strip is taller than the comp's; match the height, not only the position"
+        ],
+        "regionVerdicts": {
+          "header": "match",
+          "hero-text": "contradicted",
+          "hero-studio": "match",
+          "ambient-bg": "match",
+          "dir-header": "drift",
+          "pillar-01-ai": "match",
+          "pillar-02-websites": "drift",
+          "pillar-03-seo": "drift",
+          "scope-compare": "drift",
+          "process": "drift",
+          "proof": "match",
+          "academy-regions": "drift",
+          "faq": "drift",
+          "final-cta": "contradicted",
+          "footer": "drift"
+        },
+        "at": "2026-12-16T10:13:59.043Z"
+      },
+      "forced": {
+        "at": "2026-12-16T10:13:59.270Z",
+        "reason": "the user said: \"the comp is stale; the approved build render supersedes it for hero-text and final-cta.\" (owner verbatim, confirmed in answer to the hero-gate question; formal receipt afe76fcb verified approved, captureVerified true).",
+        "reasons": [
+          "The same hero gate checks remain unresolved after three attempts. The user already accepted a first viewport, and that review is closed. Restore what they accepted: while the capture matches the approved screenshot, the overall bar, the palette check, every numeric reading and any text, control or chrome region the accepted screenshot also lacks are advisories. Until then the readings below apply; a missing or unreferenced plate, an SVG illustration, an organic clip, a clipped plate, invented ink and failed rendered presence block either way, and a plate the accepted screenshot itself lacks is a question for the user, which its reason spells out.",
+          "region hero-text (text) is contradicted (structure 26%, detail added 21%): the composition of this text region differs from the comp; re-derive it from the spec box",
+          "region final-cta (text) is contradicted (structure 47%, detail added 28%): the composition of this text region differs from the comp; re-derive it from the spec box"
+        ]
+      },
+      "readingsSeen": {
+        "text dir-header: cap height 18.9px in the build, 25.5px in the comp (-26%); set font-size so the cap height renders at 25.5px": 2,
+        "text pillar-01-ai: cap height 9.3px in the build, 14.3px in the comp (-35%); set font-size so the cap height renders at 14.3px": 2,
+        "text dir-header: 3 lines in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 2,
+        "text pillar-01-ai: 1 line in the build, 6 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 2,
+        "text hero-text: ink is #cbaf78 in the build, #f6f5e5 in the comp; use the comp's colour": 16,
+        "text dir-header: ink is #9ba6b6 in the build, #f6f5e6 in the comp; use the comp's colour": 2,
+        "text pillar-02-websites: letter-spacing is wider than the comp's (gap 0.370 vs 0.091 of the cap height); set letter-spacing to close it by about 3px": 1,
+        "text pillar-03-seo: letter-spacing is wider than the comp's (gap 0.445 vs 0.088 of the cap height); set letter-spacing to close it by about 5px": 1,
+        "text academy-regions: cap height 17.7px in the build, 25.7px in the comp (-31%); set font-size so the cap height renders at 25.7px": 1,
+        "text faq: cap height 16px in the build, 12px in the comp (+33%); set font-size so the cap height renders at 12px": 1,
+        "text pillar-01-ai: 3 lines in the build, 6 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 1,
+        "text pillar-02-websites: 4 lines in the build, 6 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 14,
+        "text pillar-03-seo: 3 lines in the build, 4 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 1,
+        "text dir-header: the face renders 30% heavier than the comp's (ink density 0.72 vs 0.55); drop a weight step or use the ranked face": 1,
+        "text pillar-02-websites: the face renders 28% heavier than the comp's (ink density 0.73 vs 0.57); drop a weight step or use the ranked face": 1,
+        "text proof: the face renders 29% heavier than the comp's (ink density 0.77 vs 0.59); drop a weight step or use the ranked face": 1,
+        "text dir-header: ink is #585b5e in the build, #f6f5e6 in the comp; use the comp's colour": 1,
+        "text proof: ink is #575a5d in the build, #f6f5e7 in the comp; use the comp's colour": 1,
+        "text academy-regions: ink is #32373c in the build, #f4f3e5 in the comp; use the comp's colour": 1,
+        "text final-cta: ink is #53575b in the build, #bfa36c in the comp; use the comp's colour": 1,
+        "text dir-header: its first line starts 58px lower than in the comp (58px vs 0px into the region box); the spacing above it is too large": 1,
+        "text academy-regions: its first line starts 89px lower than in the comp (98px vs 9px into the region box); the spacing above it is too large": 1,
+        "chrome header: its rule sits 79px into the box in the comp and 23px in the build (-56px), so the strip is shorter than the comp's; match the height, not only the position": 2,
+        "chrome footer: its rule sits 1px into the box in the comp and 54px in the build (+53px), so the strip is taller than the comp's; match the height, not only the position": 2,
+        "text pillar-02-websites: letter-spacing is wider than the comp's (gap 0.138 vs 0.091 of the cap height); set letter-spacing to close it by about 1px": 13,
+        "text proof: cap height 12.1px in the build, 25.8px in the comp (-53%); set font-size so the cap height renders at 25.8px": 13,
+        "text pillar-03-seo: 5 lines in the build, 4 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 13,
+        "text proof: 3 lines in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 13,
+        "text faq: 3 lines in the build, 5 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 13,
+        "text pillar-01-ai: 5 lines in the build, 6 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 12,
+        "text dir-header: its first line starts 38px lower than in the comp (38px vs 0px into the region box); the spacing above it is too large": 12,
+        "chrome header: its rule sits 79px into the box in the comp and 51px in the build (-28px), so the strip is shorter than the comp's; match the height, not only the position": 12,
+        "chrome footer: its rule sits 1px into the box in the comp and 69px in the build (+68px), so the strip is taller than the comp's; match the height, not only the position": 12
+      },
+      "records": 4,
+      "history": [
+        {
+          "at": "2026-12-16T07:37:43.395Z",
+          "score": 0.8547,
+          "worstIds": [
+            "hero-text",
+            "final-cta"
+          ],
+          "blockingReasons": [
+            "region hero-text (text) is contradicted (structure 26%, detail added 21%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region final-cta (text) is contradicted (structure 47%, detail added 28%): the composition of this text region differs from the comp; re-derive it from the spec box"
+          ],
+          "regionVerdicts": {
+            "header": "match",
+            "hero-text": "contradicted",
+            "hero-studio": "match",
+            "ambient-bg": "match",
+            "dir-header": "drift",
+            "pillar-01-ai": "match",
+            "pillar-02-websites": "drift",
+            "pillar-03-seo": "drift",
+            "scope-compare": "drift",
+            "process": "drift",
+            "proof": "match",
+            "academy-regions": "drift",
+            "faq": "drift",
+            "final-cta": "contradicted",
+            "footer": "drift"
+          },
+          "artifactHash": "854c2e5a1864"
+        },
+        {
+          "at": "2026-12-16T07:40:42.694Z",
+          "score": 0.8547,
+          "worstIds": [
+            "hero-text",
+            "final-cta"
+          ],
+          "blockingReasons": [
+            "region hero-text (text) is contradicted (structure 26%, detail added 21%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region final-cta (text) is contradicted (structure 47%, detail added 28%): the composition of this text region differs from the comp; re-derive it from the spec box"
+          ],
+          "regionVerdicts": {
+            "header": "match",
+            "hero-text": "contradicted",
+            "hero-studio": "match",
+            "ambient-bg": "match",
+            "dir-header": "drift",
+            "pillar-01-ai": "match",
+            "pillar-02-websites": "drift",
+            "pillar-03-seo": "drift",
+            "scope-compare": "drift",
+            "process": "drift",
+            "proof": "match",
+            "academy-regions": "drift",
+            "faq": "drift",
+            "final-cta": "contradicted",
+            "footer": "drift"
+          },
+          "artifactHash": "854c2e5a1864"
+        },
+        {
+          "at": "2026-12-16T07:47:56.674Z",
+          "score": 0.8547,
+          "worstIds": [
+            "hero-text",
+            "final-cta"
+          ],
+          "blockingReasons": [
+            "region hero-text (text) is contradicted (structure 26%, detail added 21%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region final-cta (text) is contradicted (structure 47%, detail added 28%): the composition of this text region differs from the comp; re-derive it from the spec box"
+          ],
+          "regionVerdicts": {
+            "header": "match",
+            "hero-text": "contradicted",
+            "hero-studio": "match",
+            "ambient-bg": "match",
+            "dir-header": "drift",
+            "pillar-01-ai": "match",
+            "pillar-02-websites": "drift",
+            "pillar-03-seo": "drift",
+            "scope-compare": "drift",
+            "process": "drift",
+            "proof": "match",
+            "academy-regions": "drift",
+            "faq": "drift",
+            "final-cta": "contradicted",
+            "footer": "drift"
+          },
+          "artifactHash": "854c2e5a1864"
+        },
+        {
+          "at": "2026-12-16T08:04:56.096Z",
+          "score": 0.8547,
+          "worstIds": [
+            "hero-text",
+            "final-cta"
+          ],
+          "blockingReasons": [
+            "region hero-text (text) is contradicted (structure 26%, detail added 21%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region final-cta (text) is contradicted (structure 47%, detail added 28%): the composition of this text region differs from the comp; re-derive it from the spec box"
+          ],
+          "regionVerdicts": {
+            "header": "match",
+            "hero-text": "contradicted",
+            "hero-studio": "match",
+            "ambient-bg": "match",
+            "dir-header": "drift",
+            "pillar-01-ai": "match",
+            "pillar-02-websites": "drift",
+            "pillar-03-seo": "drift",
+            "scope-compare": "drift",
+            "process": "drift",
+            "proof": "match",
+            "academy-regions": "drift",
+            "faq": "drift",
+            "final-cta": "contradicted",
+            "footer": "drift"
+          },
+          "artifactHash": "854c2e5a1864"
+        },
+        {
+          "at": "2026-12-16T10:07:40.268Z",
+          "score": 0.8547,
+          "worstIds": [
+            "hero-text",
+            "final-cta"
+          ],
+          "blockingReasons": [
+            "region hero-text (text) is contradicted (structure 26%, detail added 21%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region final-cta (text) is contradicted (structure 47%, detail added 28%): the composition of this text region differs from the comp; re-derive it from the spec box"
+          ],
+          "regionVerdicts": {
+            "header": "match",
+            "hero-text": "contradicted",
+            "hero-studio": "match",
+            "ambient-bg": "match",
+            "dir-header": "drift",
+            "pillar-01-ai": "match",
+            "pillar-02-websites": "drift",
+            "pillar-03-seo": "drift",
+            "scope-compare": "drift",
+            "process": "drift",
+            "proof": "match",
+            "academy-regions": "drift",
+            "faq": "drift",
+            "final-cta": "contradicted",
+            "footer": "drift"
+          },
+          "artifactHash": "854c2e5a1864"
+        },
+        {
+          "at": "2026-12-16T10:13:59.268Z",
+          "score": 0.8547,
+          "worstIds": [
+            "hero-text",
+            "final-cta"
+          ],
+          "blockingReasons": [
+            "region hero-text (text) is contradicted (structure 26%, detail added 21%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region final-cta (text) is contradicted (structure 47%, detail added 28%): the composition of this text region differs from the comp; re-derive it from the spec box"
+          ],
+          "regionVerdicts": {
+            "header": "match",
+            "hero-text": "contradicted",
+            "hero-studio": "match",
+            "ambient-bg": "match",
+            "dir-header": "drift",
+            "pillar-01-ai": "match",
+            "pillar-02-websites": "drift",
+            "pillar-03-seo": "drift",
+            "scope-compare": "drift",
+            "process": "drift",
+            "proof": "match",
+            "academy-regions": "drift",
+            "faq": "drift",
+            "final-cta": "contradicted",
+            "footer": "drift"
+          },
+          "artifactHash": "854c2e5a1864"
+        }
+      ]
+    },
+    "sections": {
+      "status": "closed",
+      "openedAt": "2026-12-16T10:13:59.270Z",
+      "closedAt": "2026-12-16T10:14:07.168Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-16T10:14:07.168Z"
+      },
+      "forced": null
+    },
+    "motion": {
+      "status": "closed",
+      "openedAt": "2026-12-16T10:14:07.168Z",
+      "closedAt": "2026-12-16T10:14:14.373Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-16T10:14:14.373Z"
+      },
+      "forced": null
+    },
+    "responsive": {
+      "status": "closed",
+      "openedAt": "2026-12-16T10:14:14.373Z",
+      "closedAt": "2026-12-16T10:53:06.449Z",
+      "attempts": 3,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "desktop 90% (match)",
+        "score": 0.8955,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/desktop/report.json",
+        "sideBySide": "/home/victorious/work/webgrowthsite/.impeccable/review/diff/desktop/side-by-side.png",
+        "regionVerdicts": {
+          "header": "match",
+          "hero-text": "drift",
+          "hero-studio": "match",
+          "ambient-bg": "match",
+          "dir-header": "drift",
+          "pillar-01-ai": "match",
+          "pillar-02-websites": "match",
+          "pillar-03-seo": "match",
+          "scope-compare": "drift",
+          "process": "match",
+          "proof": "match",
+          "academy-regions": "match",
+          "faq": "drift",
+          "final-cta": "drift",
+          "footer": "drift"
+        },
+        "at": "2026-12-16T10:53:04.515Z"
+      },
+      "forced": null,
+      "history": [
+        {
+          "at": "2026-12-16T10:14:56.715Z",
+          "score": 0.8697,
+          "worstIds": [
+            "process"
+          ],
+          "blockingReasons": [
+            "at desktop width, region process is missing"
+          ]
+        },
+        {
+          "at": "2026-12-16T10:25:55.847Z",
+          "score": 0.8954,
+          "worstIds": [],
+          "blockingReasons": []
+        },
+        {
+          "at": "2026-12-16T10:53:04.641Z",
+          "score": 0.8955,
+          "worstIds": [],
+          "blockingReasons": []
+        }
+      ]
+    },
+    "review": {
+      "status": "closed",
+      "openedAt": "2026-12-16T10:53:06.449Z",
+      "closedAt": "2026-12-16T10:53:16.194Z",
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": {
+    "disposition": "ship",
+    "at": "2026-12-16T10:53:14.245Z",
+    "phaseAtFinish": "review",
+    "artifactInputsScope": "",
+    "artifactInputsSha256": "86fc370b2bcdb3b1c2a4e529ef03a9f9b0e9179eb1d87603a4c4667b044b98b0",
+    "artifactSha256": "e48c3ad081177f8f9e4bc0445789e95b48d0fb7e4d05758985c82c1ab8c23565",
+    "spent": [
+      ".impeccable/review/desktop.png",
+      ".impeccable/review/diff-top.png",
+      ".impeccable/review/diff/desktop/heatmap.png",
+      ".impeccable/review/diff/desktop/raw-report.json",
+      ".impeccable/review/diff/desktop/regions/academy-regions.png",
+      ".impeccable/review/diff/desktop/regions/ambient-bg.png",
+      ".impeccable/review/diff/desktop/regions/dir-header.png",
+      ".impeccable/review/diff/desktop/regions/faq.png",
+      ".impeccable/review/diff/desktop/regions/final-cta.png",
+      ".impeccable/review/diff/desktop/regions/footer.png",
+      ".impeccable/review/diff/desktop/regions/header.png",
+      ".impeccable/review/diff/desktop/regions/hero-studio.png",
+      ".impeccable/review/diff/desktop/regions/hero-text.png",
+      ".impeccable/review/diff/desktop/regions/pillar-01-ai.png",
+      ".impeccable/review/diff/desktop/regions/pillar-02-websites.png",
+      ".impeccable/review/diff/desktop/regions/pillar-03-seo.png",
+      ".impeccable/review/diff/desktop/regions/process.png",
+      ".impeccable/review/diff/desktop/regions/proof.png",
+      ".impeccable/review/diff/desktop/regions/scope-compare.png",
+      ".impeccable/review/diff/desktop/report.json",
+      ".impeccable/review/diff/desktop/side-by-side.png",
+      ".impeccable/review/diff/hero/heatmap.png",
+      ".impeccable/review/diff/hero/raw-report.json",
+      ".impeccable/review/diff/hero/regions/academy-regions.png",
+      ".impeccable/review/diff/hero/regions/ambient-bg.png",
+      ".impeccable/review/diff/hero/regions/dir-header.png",
+      ".impeccable/review/diff/hero/regions/faq.png",
+      ".impeccable/review/diff/hero/regions/final-cta.png",
+      ".impeccable/review/diff/hero/regions/footer.png",
+      ".impeccable/review/diff/hero/regions/header.png",
+      ".impeccable/review/diff/hero/regions/hero-studio.png",
+      ".impeccable/review/diff/hero/regions/hero-text.png",
+      ".impeccable/review/diff/hero/regions/pillar-01-ai.png",
+      ".impeccable/review/diff/hero/regions/pillar-02-websites.png",
+      ".impeccable/review/diff/hero/regions/pillar-03-seo.png",
+      ".impeccable/review/diff/hero/regions/process.png",
+      ".impeccable/review/diff/hero/regions/proof.png",
+      ".impeccable/review/diff/hero/regions/scope-compare.png",
+      ".impeccable/review/diff/hero/report.json",
+      ".impeccable/review/diff/hero/side-by-side.png",
+      ".impeccable/review/first-viewport-sbs.png",
+      ".impeccable/review/fv-header-build.png",
+      ".impeccable/review/fv-header-comp.png",
+      ".impeccable/review/hero-repro.png",
+      ".impeccable/review/mobile.png",
+      ".impeccable/review/pair-console.png",
+      ".impeccable/review/pair-cta-right.png",
+      ".impeccable/review/pair-fin-cta.png",
+      ".impeccable/review/pair-growth.png",
+      ".impeccable/review/pair-header.png",
+      ".impeccable/review/pair-herobtn.png",
+      ".impeccable/review/pair-heroh1.png"
+    ]
+  },
+  "plates": {},
+  "responsiveInputSha256": "86fc370b2bcdb3b1c2a4e529ef03a9f9b0e9179eb1d87603a4c4667b044b98b0",
+  "responsiveInputScope": ""
+}

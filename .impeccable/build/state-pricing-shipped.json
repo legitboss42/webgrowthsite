@@ -1,0 +1,257 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-12-17T09:29:37.984Z",
+  "comp": ".impeccable/reference/pricing-1440-full.png",
+  "direction": null,
+  "breakpoint": "1440x4232",
+  "artifact": "src/app/pricing/page.tsx",
+  "phase": "review",
+  "phases": {
+    "comps": {
+      "status": "skipped",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-12-17T09:29:37.984Z",
+          "text": "started with an approved comp; the comp round happened before this state (surface round or manual)"
+        }
+      ],
+      "gate": null,
+      "forced": null
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-12-17T09:29:37.984Z",
+      "closedAt": "2026-12-17T09:43:16.275Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "10 regions, 0 plates, 6 text regions measured",
+        "at": "2026-12-17T09:43:16.275Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "closed",
+      "openedAt": "2026-12-17T09:43:16.275Z",
+      "closedAt": "2026-12-17T09:46:22.192Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no plates owed",
+        "at": "2026-12-17T09:46:22.156Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "closed",
+      "openedAt": "2026-12-17T09:46:22.192Z",
+      "closedAt": "2026-12-17T10:05:36.469Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "hero 90% (match)",
+        "score": 0.9041,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/hero/report.json",
+        "sideBySide": "/home/victorious/work/webgrowthsite/.impeccable/review/diff/hero/side-by-side.png",
+        "advisories": [
+          "(advisory, above the 72% bar; fix in the polish pass before responsive) 3 readings:",
+          "  text hero-text: ink is #f6f6f6 in the build, #c6aa73 in the comp; use the comp's colour",
+          "  text starting-tiers: ink is #ccb079 in the build, #f5f5f5 in the comp; use the comp's colour",
+          "  chrome header: its rule sits 79px into the box in the comp and 51px in the build (-28px), so the strip is shorter than the comp's; match the height, not only the position"
+        ],
+        "regionVerdicts": {
+          "header": "match",
+          "hero-text": "drift",
+          "hero-scope-studio": "match",
+          "starting-tiers": "match",
+          "ai-setup-tiers": "drift",
+          "audits-care": "match",
+          "value-comparison": "match",
+          "pricing-faq": "match",
+          "footer": "drift",
+          "ambient-bg": "match"
+        },
+        "at": "2026-12-17T10:05:36.429Z"
+      },
+      "forced": null,
+      "readingsSeen": {
+        "text hero-text: ink is #f6f6f6 in the build, #c6aa73 in the comp; use the comp's colour": 3,
+        "text starting-tiers: ink is #a3b1c1 in the build, #f5f5f5 in the comp; use the comp's colour": 1,
+        "text starting-tiers: ink is #ccb079 in the build, #f5f5f5 in the comp; use the comp's colour": 2,
+        "chrome header: its rule sits 79px into the box in the comp and 51px in the build (-28px), so the strip is shorter than the comp's; match the height, not only the position": 2
+      },
+      "records": 2,
+      "history": [
+        {
+          "at": "2026-12-17T10:05:36.469Z",
+          "score": 0.9041,
+          "worstIds": [],
+          "blockingReasons": [],
+          "regionVerdicts": {
+            "header": "match",
+            "hero-text": "drift",
+            "hero-scope-studio": "match",
+            "starting-tiers": "match",
+            "ai-setup-tiers": "drift",
+            "audits-care": "match",
+            "value-comparison": "match",
+            "pricing-faq": "match",
+            "footer": "drift",
+            "ambient-bg": "match"
+          },
+          "artifactHash": "aaf5a5e7c818"
+        }
+      ]
+    },
+    "sections": {
+      "status": "closed",
+      "openedAt": "2026-12-17T10:05:36.469Z",
+      "closedAt": "2026-12-17T10:06:49.008Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-17T10:06:49.008Z"
+      },
+      "forced": null
+    },
+    "motion": {
+      "status": "closed",
+      "openedAt": "2026-12-17T10:06:49.008Z",
+      "closedAt": "2026-12-17T10:08:45.216Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-17T10:08:45.216Z"
+      },
+      "forced": null
+    },
+    "responsive": {
+      "status": "closed",
+      "openedAt": "2026-12-17T10:08:45.216Z",
+      "closedAt": "2026-12-17T11:16:14.477Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "desktop 90% (match)",
+        "score": 0.904,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/desktop/report.json",
+        "sideBySide": "/home/victorious/work/webgrowthsite/.impeccable/review/diff/desktop/side-by-side.png",
+        "regionVerdicts": {
+          "header": "match",
+          "hero-text": "drift",
+          "hero-scope-studio": "match",
+          "starting-tiers": "match",
+          "ai-setup-tiers": "drift",
+          "audits-care": "match",
+          "value-comparison": "match",
+          "pricing-faq": "match",
+          "footer": "drift",
+          "ambient-bg": "match"
+        },
+        "at": "2026-12-17T11:16:13.027Z"
+      },
+      "forced": null,
+      "history": [
+        {
+          "at": "2026-12-17T10:10:44.077Z",
+          "score": 0.904,
+          "worstIds": [],
+          "blockingReasons": []
+        },
+        {
+          "at": "2026-12-17T11:16:13.030Z",
+          "score": 0.904,
+          "worstIds": [],
+          "blockingReasons": []
+        }
+      ]
+    },
+    "review": {
+      "status": "closed",
+      "openedAt": "2026-12-17T11:16:14.477Z",
+      "closedAt": "2026-12-17T11:16:22.481Z",
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": {
+    "disposition": "ship",
+    "at": "2026-12-17T11:16:21.048Z",
+    "phaseAtFinish": "review",
+    "artifactInputsScope": "",
+    "artifactInputsSha256": "5beb9696feeae27e5ab4625f7dcb8c5a8cf4c754958bc7715fb1fa0d87607fa8",
+    "artifactSha256": "a3c524d8f6b5cf5676d8bdfa5831f3feb94eb8a50a4e212e941f7943c8bdb2a4",
+    "spent": [
+      ".impeccable/review/aisetup-900.png",
+      ".impeccable/review/aisetup-full-repro.png",
+      ".impeccable/review/aisetup-fullpage.png",
+      ".impeccable/review/desktop.png",
+      ".impeccable/review/diff-top.png",
+      ".impeccable/review/diff/desktop/heatmap.png",
+      ".impeccable/review/diff/desktop/raw-report.json",
+      ".impeccable/review/diff/desktop/regions/ai-setup-tiers.png",
+      ".impeccable/review/diff/desktop/regions/ambient-bg.png",
+      ".impeccable/review/diff/desktop/regions/audits-care.png",
+      ".impeccable/review/diff/desktop/regions/footer.png",
+      ".impeccable/review/diff/desktop/regions/header.png",
+      ".impeccable/review/diff/desktop/regions/hero-scope-studio.png",
+      ".impeccable/review/diff/desktop/regions/hero-text.png",
+      ".impeccable/review/diff/desktop/regions/pricing-faq.png",
+      ".impeccable/review/diff/desktop/regions/starting-tiers.png",
+      ".impeccable/review/diff/desktop/regions/value-comparison.png",
+      ".impeccable/review/diff/desktop/report.json",
+      ".impeccable/review/diff/desktop/side-by-side.png",
+      ".impeccable/review/diff/hero/heatmap.png",
+      ".impeccable/review/diff/hero/raw-report.json",
+      ".impeccable/review/diff/hero/regions/ai-setup-tiers.png",
+      ".impeccable/review/diff/hero/regions/ambient-bg.png",
+      ".impeccable/review/diff/hero/regions/audits-care.png",
+      ".impeccable/review/diff/hero/regions/footer.png",
+      ".impeccable/review/diff/hero/regions/header.png",
+      ".impeccable/review/diff/hero/regions/hero-scope-studio.png",
+      ".impeccable/review/diff/hero/regions/hero-text.png",
+      ".impeccable/review/diff/hero/regions/pricing-faq.png",
+      ".impeccable/review/diff/hero/regions/starting-tiers.png",
+      ".impeccable/review/diff/hero/regions/value-comparison.png",
+      ".impeccable/review/diff/hero/report.json",
+      ".impeccable/review/diff/hero/side-by-side.png",
+      ".impeccable/review/first-viewport-sbs.png",
+      ".impeccable/review/fv-header-build.png",
+      ".impeccable/review/fv-header-comp.png",
+      ".impeccable/review/hero-repro.png",
+      ".impeccable/review/mobile.png",
+      ".impeccable/review/pair-console.png",
+      ".impeccable/review/pair-cta-right.png",
+      ".impeccable/review/pair-fin-cta.png",
+      ".impeccable/review/pair-growth.png",
+      ".impeccable/review/pair-header.png",
+      ".impeccable/review/pair-herobtn.png",
+      ".impeccable/review/pair-heroh1.png"
+    ]
+  },
+  "plates": {},
+  "responsiveInputSha256": "5beb9696feeae27e5ab4625f7dcb8c5a8cf4c754958bc7715fb1fa0d87607fa8",
+  "responsiveInputScope": ""
+}

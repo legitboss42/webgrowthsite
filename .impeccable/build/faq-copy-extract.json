@@ -1,0 +1,97 @@
+{
+  "h1": "\n                Clear Answers on <span class=\"text-gold-silk\">Pricing, Timelines, Ownership, and Business AI</span>.\n              ",
+  "lead": "\n                Direct, plain-English answers for business owners deciding whether Web Growth is the right fit for a website build, redesign, SEO cleanup, or AI workflow setup. No vague sales copy.\n              ",
+  "note": "\n            <span class=\"font-mono text-[11px] text-[#DEC48E] shrink-0 mt-0.5\">[TIMELINE CLARITY]</span>\n            <p class=\"text-xs sm:text-sm text-[#94A3B8] leading-relaxed\">\n              Every project timeline below aligns directly with our published <a href=\"https://webgrowth.info/pricing/\" data-seo-link=\"/pricing/\" class=\"text-[#DEC48E] hover:underline\">Pricing &amp; Scope</a> tiers: 2 to 3 weeks for Foundation websites, 3 to 5 weeks for Growth builds, 5 to 8 weeks for Platform builds, and 1 to 2 weeks for focused single-workflow AI setups.\n            </p>\n          ",
+  "noteText": "[TIMELINE CLARITY] Every project timeline below aligns directly with our published Pricing & Scope tiers: 2 to 3 weeks for Foundation websites, 3 to 5 weeks for Growth builds, 5 to 8 weeks for Platform builds, and 1 to 2 weeks for focused single-workflow AI setups.",
+  "routerKicker": "WHAT HAPPENS NEXT",
+  "routerH2": "Choose the Right Next Step",
+  "routerCards": [],
+  "items": [
+    {
+      "cat": "Timelines & Process",
+      "q": "How long does it take to build or redesign a business website?-",
+      "ansHtml": "Realistic timelines match our published pricing tiers: Foundation websites typically take 2 to 3 weeks, Growth websites take 3 to 5 weeks, and full Platform builds take 5 to 8 weeks. We do not rush builds into low-quality 48-hour templates.",
+      "ansText": "Realistic timelines match our published pricing tiers: Foundation websites typically take 2 to 3 weeks, Growth websites take 3 to 5 weeks, and full Platform builds take 5 to 8 weeks. We do not rush builds into low-quality 48-hour templates."
+    },
+    {
+      "cat": "Timelines & Process",
+      "q": "How fast can a starter AI workflow go live?+",
+      "ansHtml": null,
+      "ansText": null
+    },
+    {
+      "cat": "Timelines & Process",
+      "q": "What do you need from me to start?+",
+      "ansHtml": null,
+      "ansText": null
+    },
+    {
+      "cat": "Timelines & Process",
+      "q": "How many revisions are included?+",
+      "ansHtml": null,
+      "ansText": null
+    },
+    {
+      "cat": "Timelines & Process",
+      "q": "What happens after I submit an enquiry?+",
+      "ansHtml": null,
+      "ansText": null
+    },
+    {
+      "cat": "Pricing & Scope",
+      "q": "How does Web Growth pricing work?+",
+      "ansHtml": null,
+      "ansText": null
+    },
+    {
+      "cat": "Pricing & Scope",
+      "q": "Can I request only one focused service, or combine services?+",
+      "ansHtml": null,
+      "ansText": null
+    },
+    {
+      "cat": "Pricing & Scope",
+      "q": "Do you offer refunds?+",
+      "ansHtml": null,
+      "ansText": null
+    },
+    {
+      "cat": "Ownership",
+      "q": "Do I own my domain, hosting, website code, and AI workflows?-",
+      "ansHtml": "Yes. You retain 100% ownership. We guide setup and connection, and all domains, hosting accounts, code repositories, and AI API accounts stay under your business control with zero agency lock-in.",
+      "ansText": "Yes. You retain 100% ownership. We guide setup and connection, and all domains, hosting accounts, code repositories, and AI API accounts stay under your business control with zero agency lock-in."
+    },
+    {
+      "cat": "AI Setup & Privacy",
+      "q": "How are AI API and third-party software costs billed?-",
+      "ansHtml": "You pay AI and automation providers directly under your own business accounts at their published rates with zero markup from Web Growth. We engineer rule-first filters so monthly token usage stays lean.",
+      "ansText": "You pay AI and automation providers directly under your own business accounts at their published rates with zero markup from Web Growth. We engineer rule-first filters so monthly token usage stays lean."
+    },
+    {
+      "cat": "AI Setup & Privacy",
+      "q": "How do you protect our business data and prevent AI mistakes?+",
+      "ansHtml": null,
+      "ansText": null
+    },
+    {
+      "cat": "AI Setup & Privacy",
+      "q": "Will my team know how to manage or pause the AI workflows after handover?+",
+      "ansHtml": null,
+      "ansText": null
+    },
+    {
+      "cat": "SEO & Support",
+      "q": "Is ongoing support and maintenance available after launch?+",
+      "ansHtml": null,
+      "ansText": null
+    },
+    {
+      "cat": "SEO & Support",
+      "q": "Do you guarantee Google rankings, revenue, or AdSense approval?+",
+      "ansHtml": null,
+      "ansText": null
+    }
+  ],
+  "searchHead": "Search Questions Instantly",
+  "cardFootHtml": "<div class=\"grid grid-cols-1 lg:grid-cols-12 gap-10 items-center\"> <!-- Left Column (6 cols) --> <div class=\"lg:col-span-6 space-y-5\"> <div class=\"inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#0F1622] border border-[#B89B62]/35\"> <span class=\"w-2 h-2 rounded-full bg-[#DEC48E] status-pulse\"></span> <span class=\"font-mono text-[10.5px] font-medium tracking-wide text-[#DEC48E]\">MOCKUP 08/14 / CLEAR ANSWERS &amp; OBJECTIONS</span> </div> <h1 data-seo-tag=\"H1 | Primary KW: website design and AI setup FAQ\" class=\"font-display text-3xl sm:text-5xl xl:text-[3.05rem] font-extrabold text-[#F8FAFC] leading-[1.08]\"> Clear Answers on <span class=\"text-gold-silk\">Pricing, Timelines, Ownership, and Business AI</span>. </h1> <p class=\"text-base sm:text-[17px] text-[#94A3B8] leading-relaxed\"> Direct, plain-English answers for business owners deciding whether Web Growth is the right fit for a website build, redesign, SEO cleanup, or AI workflow setup. No vague sales copy. </p> <div class=\"flex flex-wrap gap-2.5 text-xs font-mono text-[#DEC48E]\"> <span class=\"px-3 py-1.5 rounded-lg bg-[#0A0E16] border border-[#B89B62]/30\">01 Realistic 2 to 8 Week Timelines</span> <span class=\"px-3 py-1.5 rounded-lg bg-[#0A0E16] border border-[#B89B62]/30\">02 100% Client Ownership</span> <span class=\"px-3 py-1.5 rounded-lg bg-[#0A0E16] border border-[#B89B62]/30\">03 Zero AI API Markup</span> </div> </div> <!-- Right Column: Search & Quick-Jump Control Card (6 cols) --> <div class=\"lg:col-span-6\"> <div class=\"studio-glass border-beam rounded-2xl p-6 space-y-5\"> <div class=\"flex items-center justify-between gap-2\"> <span class=\"font-display text-base font-bold text-[#F8FAFC]\">Search Questions Instantly</span> <span id=\"faqCountBadge\" class=\"font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-[#132E4D] text-[#DEC48E] border border-[#DEC48E]/40\">14 Answers</span> </div> <div class=\"relative\"> <input id=\"faqSearchInput\" type=\"search\" placeholder=\"Search e.g. timeline, ownership, WhatsApp AI, API cost, refund...\" class=\"w-full rounded-xl bg-[#05070A] border border-[#B89B62]/35 pl-4 pr-10 py-3.5 text-sm text-[#F8FAFC] placeholder-[#94A3B8] focus:outline-none focus:border-[#DEC48E]\"> <svg class=\"w-4 h-4 text-[#B89B62] absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"2\"> <path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z\"></path> </svg> </div> <!-- Category Filter Pills --> <div class=\"flex flex-wrap gap-2\"> <button type=\"button\" data-faq-cat=\"all\" class=\"faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#132E4D] text-[#DEC48E] border border-[#DEC48E]/50\">All Topics</button> <button type=\"button\" data-faq-cat=\"timelines\" class=\"faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#05070A] text-[#94A3B8] border border-white/10 hover:text-[#F8FAFC]\">Timelines &amp; Process</button> <button type=\"button\" data-faq-cat=\"pricing\" class=\"faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#05070A] text-[#94A3B8] border border-white/10 hover:text-[#F8FAFC]\">Pricing &amp; Scope</button> <button type=\"button\" data-faq-cat=\"ownership\" class=\"faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#05070A] text-[#94A3B8] border border-white/10 hover:text-[#F8FAFC]\">Ownership</button> <button type=\"button\" data-faq-cat=\"ai\" class=\"faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#05070A] text-[#94A3B8] border border-white/10 hover:text-[#F8FAFC]\">AI Setup &amp; Privacy</button> <button type=\"button\" data-faq-cat=\"seo\" class=\"faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#05070A] text-[#94A3B8] border border-white/10 hover:text-[#F8FAFC]\">SEO &amp; Support</button> </div> <div class=\"pt-3 border-t border-white/[0.08] flex items-center justify-between text-xs\"> <span class=\"font-mono text-[#94A3B8]\">Timeline policy synced with /pricing/</span> <button id=\"faqExpandAllBtn\" type=\"button\" class=\"font-mono text-[#DEC48E] hover:underline\">Expand All</button> </div> </div> </div> </div> <!-- Editorial Consistency Note (Highlights removal of old 48-hour claim) --> <div class=\"mt-8 rounded-2xl bg-[#0A0E16]/90 border border-[#B89B62]/30 px-5 py-3.5 flex items-start gap-3\"> <span class=\"font-mono text-[11px] text-[#DEC48E] shrink-0 mt-0.5\">[TIMELINE CLARITY]</span> <p class=\"text-xs sm:text-sm text-[#94A3B8] leading-relaxed\"> Every project timeline below aligns directly with our published <a href=\"https://webgrowth.info/pricing/\" data-seo-link=\"/pricing/\" class=\"text-[#DEC48E] hover:underline\">Pricing &amp; Scope</a> tiers: 2 to 3 weeks for Foundation websites, 3 to 5 weeks for Growth builds, 5 to 8 weeks for Platform builds, and 1 to 2 weeks for focused single-workflow AI setups. </p> </div>"
+}

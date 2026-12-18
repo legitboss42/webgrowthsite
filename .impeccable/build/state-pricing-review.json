@@ -1,0 +1,197 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-12-17T09:29:37.984Z",
+  "comp": ".impeccable/reference/pricing-1440-full.png",
+  "direction": null,
+  "breakpoint": "1440x4232",
+  "artifact": "src/app/pricing/page.tsx",
+  "phase": "review",
+  "phases": {
+    "comps": {
+      "status": "skipped",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-12-17T09:29:37.984Z",
+          "text": "started with an approved comp; the comp round happened before this state (surface round or manual)"
+        }
+      ],
+      "gate": null,
+      "forced": null
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-12-17T09:29:37.984Z",
+      "closedAt": "2026-12-17T09:43:16.275Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "10 regions, 0 plates, 6 text regions measured",
+        "at": "2026-12-17T09:43:16.275Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "closed",
+      "openedAt": "2026-12-17T09:43:16.275Z",
+      "closedAt": "2026-12-17T09:46:22.192Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no plates owed",
+        "at": "2026-12-17T09:46:22.156Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "closed",
+      "openedAt": "2026-12-17T09:46:22.192Z",
+      "closedAt": "2026-12-17T10:05:36.469Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "hero 90% (match)",
+        "score": 0.9041,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/hero/report.json",
+        "sideBySide": "/home/victorious/work/webgrowthsite/.impeccable/review/diff/hero/side-by-side.png",
+        "advisories": [
+          "(advisory, above the 72% bar; fix in the polish pass before responsive) 3 readings:",
+          "  text hero-text: ink is #f6f6f6 in the build, #c6aa73 in the comp; use the comp's colour",
+          "  text starting-tiers: ink is #ccb079 in the build, #f5f5f5 in the comp; use the comp's colour",
+          "  chrome header: its rule sits 79px into the box in the comp and 51px in the build (-28px), so the strip is shorter than the comp's; match the height, not only the position"
+        ],
+        "regionVerdicts": {
+          "header": "match",
+          "hero-text": "drift",
+          "hero-scope-studio": "match",
+          "starting-tiers": "match",
+          "ai-setup-tiers": "drift",
+          "audits-care": "match",
+          "value-comparison": "match",
+          "pricing-faq": "match",
+          "footer": "drift",
+          "ambient-bg": "match"
+        },
+        "at": "2026-12-17T10:05:36.429Z"
+      },
+      "forced": null,
+      "readingsSeen": {
+        "text hero-text: ink is #f6f6f6 in the build, #c6aa73 in the comp; use the comp's colour": 3,
+        "text starting-tiers: ink is #a3b1c1 in the build, #f5f5f5 in the comp; use the comp's colour": 1,
+        "text starting-tiers: ink is #ccb079 in the build, #f5f5f5 in the comp; use the comp's colour": 2,
+        "chrome header: its rule sits 79px into the box in the comp and 51px in the build (-28px), so the strip is shorter than the comp's; match the height, not only the position": 2
+      },
+      "records": 2,
+      "history": [
+        {
+          "at": "2026-12-17T10:05:36.469Z",
+          "score": 0.9041,
+          "worstIds": [],
+          "blockingReasons": [],
+          "regionVerdicts": {
+            "header": "match",
+            "hero-text": "drift",
+            "hero-scope-studio": "match",
+            "starting-tiers": "match",
+            "ai-setup-tiers": "drift",
+            "audits-care": "match",
+            "value-comparison": "match",
+            "pricing-faq": "match",
+            "footer": "drift",
+            "ambient-bg": "match"
+          },
+          "artifactHash": "aaf5a5e7c818"
+        }
+      ]
+    },
+    "sections": {
+      "status": "closed",
+      "openedAt": "2026-12-17T10:05:36.469Z",
+      "closedAt": "2026-12-17T10:06:49.008Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-17T10:06:49.008Z"
+      },
+      "forced": null
+    },
+    "motion": {
+      "status": "closed",
+      "openedAt": "2026-12-17T10:06:49.008Z",
+      "closedAt": "2026-12-17T10:08:45.216Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-17T10:08:45.216Z"
+      },
+      "forced": null
+    },
+    "responsive": {
+      "status": "closed",
+      "openedAt": "2026-12-17T10:08:45.216Z",
+      "closedAt": "2026-12-17T10:10:45.141Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "desktop 90% (match)",
+        "score": 0.904,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/desktop/report.json",
+        "sideBySide": "/home/victorious/work/webgrowthsite/.impeccable/review/diff/desktop/side-by-side.png",
+        "regionVerdicts": {
+          "header": "match",
+          "hero-text": "drift",
+          "hero-scope-studio": "match",
+          "starting-tiers": "match",
+          "ai-setup-tiers": "drift",
+          "audits-care": "match",
+          "value-comparison": "match",
+          "pricing-faq": "match",
+          "footer": "drift",
+          "ambient-bg": "match"
+        },
+        "at": "2026-12-17T10:10:44.075Z"
+      },
+      "forced": null,
+      "history": [
+        {
+          "at": "2026-12-17T10:10:44.077Z",
+          "score": 0.904,
+          "worstIds": [],
+          "blockingReasons": []
+        }
+      ]
+    },
+    "review": {
+      "status": "open",
+      "openedAt": "2026-12-17T10:10:45.141Z",
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": null,
+  "plates": {},
+  "responsiveInputSha256": "e74ecd9c1379ea57c3efc8e187eb5b4987d9a6122f1d6c77dea25b5519539a94",
+  "responsiveInputScope": ""
+}

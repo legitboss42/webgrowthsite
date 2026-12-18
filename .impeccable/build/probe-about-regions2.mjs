@@ -1,0 +1,22 @@
+import { chromium } from "playwright";
+const browser = await chromium.launch({ channel: "chrome" });
+const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+await page.goto("file:///home/victorious/work/webgrowthsite/_redesign-mockups/07-09-webgrowth-about-faq-service-detail-redesign.html", { waitUntil: "networkidle" });
+await page.evaluate(() => document.fonts.ready);
+await page.waitForTimeout(800);
+const out = await page.evaluate(() => {
+  const R = (el) => { if (!el) return null; const r = el.getBoundingClientRect(); return { x: Math.round(r.x+scrollX), y: Math.round(r.y+scrollY), w: Math.round(r.width), h: Math.round(r.height) }; };
+  const fp = document.querySelector("#founder-profile");
+  const res = {};
+  res.identityCard = R([...fp.querySelectorAll("div")].find(d => d.className.includes("rounded-2xl") && d.textContent.includes("Victorious")));
+  res.crest = R(fp.querySelector("[class*='V'] , .font-display"));
+  res.storyKicker = R([...fp.querySelectorAll("span,p,div")].find(d => d.textContent.trim() === "FOUNDER STORY"));
+  res.expertGrid = R([...fp.querySelectorAll("div")].find(d => d.className.includes("grid") && d.textContent.includes("Premium business website design")));
+  res.trust = R([...document.querySelectorAll("div,section")].find(d => d.textContent.trim().startsWith("TRUST & ACCOUNTABILITY") && d.children.length < 6));
+  res.trustPanel = R(document.querySelector("#founder-profile")?.parentElement ? [...document.querySelectorAll("div")].filter(d => d.className.includes("studio-glass")).pop() : null);
+  res.checks = R([...document.querySelectorAll("div")].find(d => d.textContent.trim().startsWith("Founder-Led Execution") && d.children.length === 3));
+  res.footer = R(document.querySelector("footer"));
+  return res;
+});
+console.log(JSON.stringify(out, null, 1));
+await browser.close();

@@ -1,0 +1,405 @@
+{
+  "height": 2866,
+  "nodes": [
+    {
+      "label": "grid.grid-cols-1",
+      "tag": "div",
+      "cls": "grid grid-cols-1 lg:grid-cols-12 gap-10 items-center",
+      "x": 112,
+      "y": 137,
+      "w": 1216,
+      "h": 389,
+      "text": "MOCKUP 08/14 / CLEAR ANSWERS & OBJECTIONS Clear Answers on Pricing, Timelines, O"
+    },
+    {
+      "label": "inline-flex.items-center",
+      "tag": "div",
+      "cls": "inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#0F1622] border border-[#B",
+      "x": 112,
+      "y": 137,
+      "w": 317,
+      "h": 30,
+      "text": "MOCKUP 08/14 / CLEAR ANSWERS & OBJECTIONS"
+    },
+    {
+      "label": "font-display.text-3xl",
+      "tag": "h1",
+      "cls": "font-display text-3xl sm:text-5xl xl:text-[3.05rem] font-extrabold text-[#F8FAFC] leading-",
+      "x": 112,
+      "y": 187,
+      "w": 588,
+      "h": 146,
+      "text": "Clear Answers on Pricing, Timelines, Ownership, and Business AI."
+    },
+    {
+      "label": "flex.items-center",
+      "tag": "div",
+      "cls": "flex items-center justify-between gap-2",
+      "x": 765,
+      "y": 216,
+      "w": 538,
+      "h": 24,
+      "text": "Search Questions Instantly 14 Answers"
+    },
+    {
+      "label": "font-mono.text-[11px]",
+      "tag": "span",
+      "cls": "font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-[#132E4D] text-[#DEC48E] border border",
+      "x": 1215,
+      "y": 217,
+      "w": 88,
+      "h": 23,
+      "text": "14 Answers"
+    },
+    {
+      "label": "w-full.rounded-xl",
+      "tag": "input",
+      "cls": "w-full rounded-xl bg-[#05070A] border border-[#B89B62]/35 pl-4 pr-10 py-3.5 text-sm text-[",
+      "x": 765,
+      "y": 260,
+      "w": 538,
+      "h": 50,
+      "text": ""
+    },
+    {
+      "label": "faq-cat-btn.px-3",
+      "tag": "button",
+      "cls": "faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#132E4D] text-[#DEC48E] borde",
+      "x": 765,
+      "y": 330,
+      "w": 82,
+      "h": 30,
+      "text": "All Topics"
+    },
+    {
+      "label": "faq-cat-btn.px-3",
+      "tag": "button",
+      "cls": "faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#05070A] text-[#94A3B8] border ",
+      "x": 855,
+      "y": 330,
+      "w": 135,
+      "h": 30,
+      "text": "Timelines & Process"
+    },
+    {
+      "label": "faq-cat-btn.px-3",
+      "tag": "button",
+      "cls": "faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#05070A] text-[#94A3B8] border ",
+      "x": 998,
+      "y": 330,
+      "w": 111,
+      "h": 30,
+      "text": "Pricing & Scope"
+    },
+    {
+      "label": "faq-cat-btn.px-3",
+      "tag": "button",
+      "cls": "faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#05070A] text-[#94A3B8] border ",
+      "x": 1118,
+      "y": 330,
+      "w": 83,
+      "h": 30,
+      "text": "Ownership"
+    },
+    {
+      "label": "faq-cat-btn.px-3",
+      "tag": "button",
+      "cls": "faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#05070A] text-[#94A3B8] border ",
+      "x": 765,
+      "y": 368,
+      "w": 126,
+      "h": 30,
+      "text": "AI Setup & Privacy"
+    },
+    {
+      "label": "faq-cat-btn.px-3",
+      "tag": "button",
+      "cls": "faq-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#05070A] text-[#94A3B8] border ",
+      "x": 899,
+      "y": 368,
+      "w": 108,
+      "h": 30,
+      "text": "SEO & Support"
+    },
+    {
+      "label": "pt-3.border-t",
+      "tag": "div",
+      "cls": "pt-3 border-t border-white/[0.08] flex items-center justify-between text-xs",
+      "x": 765,
+      "y": 418,
+      "w": 538,
+      "h": 29,
+      "text": "Timeline policy synced with /pricing/ Expand All"
+    },
+    {
+      "label": "font-mono.text-[#DEC48E]",
+      "tag": "button",
+      "cls": "font-mono text-[#DEC48E] hover:underline",
+      "x": 1231,
+      "y": 431,
+      "w": 72,
+      "h": 16,
+      "text": "Expand All"
+    },
+    {
+      "label": "mt-8.rounded-2xl",
+      "tag": "div",
+      "cls": "mt-8 rounded-2xl bg-[#0A0E16]/90 border border-[#B89B62]/30 px-5 py-3.5 flex items-start g",
+      "x": 112,
+      "y": 558,
+      "w": 1216,
+      "h": 70,
+      "text": "[TIMELINE CLARITY] Every project timeline below aligns directly with our publish"
+    },
+    {
+      "label": "text-[#DEC48E].hover:underline",
+      "tag": "a",
+      "cls": "text-[#DEC48E] hover:underline",
+      "x": 647,
+      "y": 575,
+      "w": 100,
+      "h": 16,
+      "text": "Pricing & Scope"
+    },
+    {
+      "label": "font-display.text-2xl",
+      "tag": "h2",
+      "cls": "font-display text-2xl sm:text-3xl font-bold text-[#F8FAFC] mb-6",
+      "x": 240,
+      "y": 756,
+      "w": 960,
+      "h": 36,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "label": "space-y-3",
+      "tag": "div",
+      "cls": "space-y-3",
+      "x": 240,
+      "y": 816,
+      "w": 960,
+      "h": 1470,
+      "text": "Timelines & ProcessHow long does it take to build or redesign a business website"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 817,
+      "w": 958,
+      "h": 75,
+      "text": "Timelines & ProcessHow long does it take to build or redesign a business website"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 985,
+      "w": 958,
+      "h": 75,
+      "text": "Timelines & ProcessHow fast can a starter AI workflow go live?+"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 1074,
+      "w": 958,
+      "h": 75,
+      "text": "Timelines & ProcessWhat do you need from me to start?+"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 1163,
+      "w": 958,
+      "h": 75,
+      "text": "Timelines & ProcessHow many revisions are included?+"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 1252,
+      "w": 958,
+      "h": 75,
+      "text": "Timelines & ProcessWhat happens after I submit an enquiry?+"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 1341,
+      "w": 958,
+      "h": 75,
+      "text": "Pricing & ScopeHow does Web Growth pricing work?+"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 1430,
+      "w": 958,
+      "h": 75,
+      "text": "Pricing & ScopeCan I request only one focused service, or combine services?+"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 1519,
+      "w": 958,
+      "h": 75,
+      "text": "Pricing & ScopeDo you offer refunds?+"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 1608,
+      "w": 958,
+      "h": 75,
+      "text": "OwnershipDo I own my domain, hosting, website code, and AI workflows?-"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 1775,
+      "w": 958,
+      "h": 75,
+      "text": "AI Setup & PrivacyHow are AI API and third-party software costs billed?-"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 1943,
+      "w": 958,
+      "h": 75,
+      "text": "AI Setup & PrivacyHow do you protect our business data and prevent AI mistakes?+"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 2032,
+      "w": 958,
+      "h": 75,
+      "text": "AI Setup & PrivacyWill my team know how to manage or pause the AI workflows afte"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 2121,
+      "w": 958,
+      "h": 75,
+      "text": "SEO & SupportIs ongoing support and maintenance available after launch?+"
+    },
+    {
+      "label": "faq-toggle-btn.w-full",
+      "tag": "button",
+      "cls": "faq-toggle-btn w-full text-left px-5 sm:px-6 py-4 flex items-start justify-between gap-4",
+      "x": 241,
+      "y": 2210,
+      "w": 958,
+      "h": 75,
+      "text": "SEO & SupportDo you guarantee Google rankings, revenue, or AdSense approval?+"
+    },
+    {
+      "label": "mt-3.font-display",
+      "tag": "h2",
+      "cls": "mt-3 font-display text-3xl sm:text-4xl font-bold text-[#F8FAFC]",
+      "x": 112,
+      "y": 2539,
+      "w": 1216,
+      "h": 40,
+      "text": "Choose the Right Next Step"
+    },
+    {
+      "label": "grid.grid-cols-1",
+      "tag": "div",
+      "cls": "grid grid-cols-1 md:grid-cols-3 gap-6 mt-8",
+      "x": 112,
+      "y": 2611,
+      "w": 1216,
+      "h": 240,
+      "text": "UNSURE WHAT IS BROKEN? Start With a Website & AI Review Share your URL or manual"
+    },
+    {
+      "label": "font-display.text-xl",
+      "tag": "h3",
+      "cls": "font-display text-xl font-bold text-[#F8FAFC]",
+      "x": 137,
+      "y": 2668,
+      "w": 339,
+      "h": 28,
+      "text": "Start With a Website & AI Review"
+    },
+    {
+      "label": "inline-flex.items-center",
+      "tag": "a",
+      "cls": "inline-flex items-center justify-center px-4 py-3 rounded-xl text-xs font-semibold btn-gol",
+      "x": 137,
+      "y": 2786,
+      "w": 339,
+      "h": 40,
+      "text": "Request a Review ->"
+    },
+    {
+      "label": "font-display.text-xl",
+      "tag": "h3",
+      "cls": "font-display text-xl font-bold text-[#F8FAFC]",
+      "x": 550,
+      "y": 2668,
+      "w": 339,
+      "h": 28,
+      "text": "Inspect a Service Scope"
+    },
+    {
+      "label": "inline-flex.items-center",
+      "tag": "button",
+      "cls": "inline-flex items-center justify-center px-4 py-3 rounded-xl text-xs font-semibold btn-gla",
+      "x": 550,
+      "y": 2784,
+      "w": 339,
+      "h": 42,
+      "text": "Preview Service Template ->"
+    },
+    {
+      "label": "font-display.text-xl",
+      "tag": "h3",
+      "cls": "font-display text-xl font-bold text-[#F8FAFC]",
+      "x": 964,
+      "y": 2668,
+      "w": 339,
+      "h": 28,
+      "text": "Message Us Directly"
+    },
+    {
+      "label": "inline-flex.items-center",
+      "tag": "a",
+      "cls": "inline-flex items-center justify-center px-4 py-3 rounded-xl text-xs font-semibold btn-gla",
+      "x": 964,
+      "y": 2784,
+      "w": 339,
+      "h": 42,
+      "text": "Chat on WhatsApp ->"
+    }
+  ]
+}

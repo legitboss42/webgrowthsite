@@ -1,0 +1,580 @@
+{
+  "tool": "comp-spec inspect-map",
+  "version": 1,
+  "referenceOnly": true,
+  "stateChanged": false,
+  "comp": ".impeccable/reference/pricing-1440-full.png",
+  "compSize": {
+    "width": 1440,
+    "height": 4232
+  },
+  "inputRegionCount": 10,
+  "regions": [
+    {
+      "id": "header",
+      "kind": "chrome",
+      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp (owner decision), nav with Case Studies + Pricing, gold Start a Review CTA, reused verbatim from homepage/services/AI-Setup rebuild",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.0191
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 81
+      },
+      "aspect": 17.7778,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.9405
+        },
+        {
+          "hex": "#bfa36c",
+          "coverage": 0.0441
+        },
+        {
+          "hex": "#242415",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#90a0b0",
+          "coverage": 0.0038
+        },
+        {
+          "hex": "#988048",
+          "coverage": 0.0033
+        }
+      ],
+      "detail": {
+        "energy": 19.0117
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 1,
+      "cropPath": "region-1.png"
+    },
+    {
+      "id": "hero-text",
+      "kind": "text",
+      "note": "left hero column: kicker pill, H1 'Transparent Website and Business AI Pricing Without Hidden Lock-In.' with gold-silk spans, lead paragraph, primary 'Book a Scope & AI Review' + secondary 'Compare Packages' CTAs, three trust checks (Fixed Scope Before Build / Zero AI API Markup / Realistic 2 to 8 Week Delivery). Comp kicker pill prints debug prefix 'MOCKUP 04/14 /'; owner precedent (mock badges and inspector chrome are not product UI) governs: build renders the pill with 'TRANSPARENT PRICING' only",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0736,
+        "y": 0.0331,
+        "w": 0.2292,
+        "h": 0.1252
+      },
+      "px": {
+        "x": 106,
+        "y": 140,
+        "w": 330,
+        "h": 530
+      },
+      "aspect": 0.6226,
+      "palette": [
+        {
+          "hex": "#090909",
+          "coverage": 0.7403
+        },
+        {
+          "hex": "#c3a770",
+          "coverage": 0.0938
+        },
+        {
+          "hex": "#f8f8f7",
+          "coverage": 0.0827
+        },
+        {
+          "hex": "#0a1828",
+          "coverage": 0.0573
+        },
+        {
+          "hex": "#8995a6",
+          "coverage": 0.0259
+        }
+      ],
+      "detail": {
+        "energy": 39.8883
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 2,
+      "cropPath": "region-2.png"
+    },
+    {
+      "id": "hero-scope-studio",
+      "kind": "chrome",
+      "note": "right glass panel 'Interactive Scope & Investment Studio': small WebGL orb, 'Live Estimate' badge, subtitle line, four website build tier buttons (AI Only / Foundation / Growth selected / Platform), two add-on rows with Included and Optional chips, 'ESTIMATED STARTING SCORE' row with gold 'Confirm Exact Scope' CTA and typical timeline line; interactive client island, code-drawn",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.4417,
+        "y": 0.0435,
+        "w": 0.475,
+        "h": 0.0964
+      },
+      "px": {
+        "x": 636,
+        "y": 184,
+        "w": 684,
+        "h": 408
+      },
+      "aspect": 1.6765,
+      "palette": [
+        {
+          "hex": "#080813",
+          "coverage": 0.8545
+        },
+        {
+          "hex": "#0f293d",
+          "coverage": 0.1036
+        },
+        {
+          "hex": "#292823",
+          "coverage": 0.018
+        },
+        {
+          "hex": "#d2c282",
+          "coverage": 0.0133
+        },
+        {
+          "hex": "#ab8f59",
+          "coverage": 0.0105
+        }
+      ],
+      "detail": {
+        "energy": 20.0399
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 3,
+      "cropPath": "region-3.png"
+    },
+    {
+      "id": "starting-tiers",
+      "kind": "text",
+      "note": "eyebrow 'CLEAR STARTING TIERS', H2 'Website Builds, AI Setup, and Ongoing Care', right-aligned track filter pill group (All Tracks selected / Website Builds / AI Setup & Automation / Audits & Monthly Care), 'Website Builds' label with '2 to 8 Weeks Delivery' note, then three package cards: Foundation 'From $1,500', Growth 'From $3,500' with Most Popular badge, Platform 'From $6,500'; each card carries kind label, price, description, timeline line, three bullets, quote CTA button",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.2174,
+        "w": 0.8444,
+        "h": 0.1607
+      },
+      "px": {
+        "x": 112,
+        "y": 920,
+        "w": 1216,
+        "h": 680
+      },
+      "aspect": 1.7882,
+      "palette": [
+        {
+          "hex": "#080a11",
+          "coverage": 0.9404
+        },
+        {
+          "hex": "#33332d",
+          "coverage": 0.0203
+        },
+        {
+          "hex": "#f5f5f5",
+          "coverage": 0.0186
+        },
+        {
+          "hex": "#8290a2",
+          "coverage": 0.0107
+        },
+        {
+          "hex": "#cdb27a",
+          "coverage": 0.01
+        }
+      ],
+      "detail": {
+        "energy": 22.086
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 4,
+      "cropPath": "region-4.png"
+    },
+    {
+      "id": "ai-setup-tiers",
+      "kind": "text",
+      "note": "'AI Setup and Automation' label with 'Client Owns All API Accounts' note, then three service cards: 'Website & AI Readiness Audit' (kicker ENTRY DIAGNOSTIC, Low-Friction Entry Scope), 'Starter Single-Workflow AI Setup' (kicker FIRST-TIME AI ADOPTERS, 1 to 2 Weeks meta), 'Connected Website + AI System' (kicker UNIFIED STACK, Custom Fixed Scope); each with description, meta row, CTA button (Request Readiness Audit / Explore AI Setup gold / Scope Connected System)",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.3856,
+        "w": 0.8444,
+        "h": 0.078
+      },
+      "px": {
+        "x": 112,
+        "y": 1632,
+        "w": 1216,
+        "h": 330
+      },
+      "aspect": 3.6848,
+      "palette": [
+        {
+          "hex": "#080a13",
+          "coverage": 0.9268
+        },
+        {
+          "hex": "#cdb47c",
+          "coverage": 0.0221
+        },
+        {
+          "hex": "#342d23",
+          "coverage": 0.0197
+        },
+        {
+          "hex": "#a88d59",
+          "coverage": 0.0161
+        },
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.0153
+        }
+      ],
+      "detail": {
+        "energy": 25.0966
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 5,
+      "cropPath": "region-5.png"
+    },
+    {
+      "id": "audits-care",
+      "kind": "text",
+      "note": "'Audits and Monthly Care' label with 'No Long-Term Lock-In' note, then two wide recurring-care cards: 'Monthly Website Maintenance & Support' (kicker ONGOING CARE, meta links View Maintenance Service / Read Maintenance Guide) and 'Technical SEO Retainer' (kicker SEARCH GROWTH, meta links View SEO Service / Read Monthly SEO Case Guide)",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.4802,
+        "w": 0.8444,
+        "h": 0.0638
+      },
+      "px": {
+        "x": 112,
+        "y": 2032,
+        "w": 1216,
+        "h": 270
+      },
+      "aspect": 4.5037,
+      "palette": [
+        {
+          "hex": "#080912",
+          "coverage": 0.9382
+        },
+        {
+          "hex": "#2f2a22",
+          "coverage": 0.0288
+        },
+        {
+          "hex": "#8290a0",
+          "coverage": 0.014
+        },
+        {
+          "hex": "#f4f4f4",
+          "coverage": 0.0121
+        },
+        {
+          "hex": "#545c6c",
+          "coverage": 0.0069
+        }
+      ],
+      "detail": {
+        "energy": 18.3098
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 6,
+      "cropPath": "region-6.png"
+    },
+    {
+      "id": "value-comparison",
+      "kind": "text",
+      "note": "eyebrow 'VALUE COMPARISON', H2 'Cheap Template + Disconnected Tools vs. Web Growth Connected System', right-aligned stack toggle pills (Template Stack / 50/50 Split selected / Web Growth System), drag-compare panel with pill 'Cheaper Template = Disconnected Tools', three limitation columns (Bloated Page Builders / Manual Copy-Paste / 100% Ownership) split by a center handle, caption line about costs of lost sales and rebuilds",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.5936,
+        "w": 0.8444,
+        "h": 0.1158
+      },
+      "px": {
+        "x": 112,
+        "y": 2512,
+        "w": 1216,
+        "h": 490
+      },
+      "aspect": 2.4816,
+      "palette": [
+        {
+          "hex": "#090c11",
+          "coverage": 0.9656
+        },
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.0186
+        },
+        {
+          "hex": "#83919f",
+          "coverage": 0.0058
+        },
+        {
+          "hex": "#525462",
+          "coverage": 0.0051
+        },
+        {
+          "hex": "#1c2844",
+          "coverage": 0.0049
+        }
+      ],
+      "detail": {
+        "energy": 17.7798
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 7,
+      "cropPath": "region-7.png"
+    },
+    {
+      "id": "pricing-faq",
+      "kind": "text",
+      "note": "centered FAQ: eyebrow 'PRICING & OWNERSHIP FAQ', H2 'Clear Answers on Timelines, Billing, and Ownership', four-item single-open accordion; first item open showing the timelines answer, others collapsed with plus icons (API costs, code/domain/workflow ownership, no ranking guarantees)",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.2111,
+        "y": 0.7713,
+        "w": 0.5778,
+        "h": 0.1087
+      },
+      "px": {
+        "x": 304,
+        "y": 3264,
+        "w": 832,
+        "h": 460
+      },
+      "aspect": 1.8087,
+      "palette": [
+        {
+          "hex": "#080a10",
+          "coverage": 0.9314
+        },
+        {
+          "hex": "#f6f6f6",
+          "coverage": 0.0324
+        },
+        {
+          "hex": "#202929",
+          "coverage": 0.017
+        },
+        {
+          "hex": "#8f99a5",
+          "coverage": 0.0111
+        },
+        {
+          "hex": "#786850",
+          "coverage": 0.0081
+        }
+      ],
+      "detail": {
+        "energy": 27.1888
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 8,
+      "cropPath": "region-8.png"
+    },
+    {
+      "id": "footer",
+      "kind": "chrome",
+      "note": "shared shipped footer: brand column with wordmark, description, contact lines; SERVICES / FREE TOOLS / REGIONS & GUIDES / COMPANY link columns; legal row with copyright, Privacy, Terms, Editorial, Disclaimer and the footer-only Client Dashboard link",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0,
+        "y": 0.9112,
+        "w": 1,
+        "h": 0.0577
+      },
+      "px": {
+        "x": 0,
+        "y": 3856,
+        "w": 1440,
+        "h": 244
+      },
+      "aspect": 5.9016,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.9614
+        },
+        {
+          "hex": "#8492a4",
+          "coverage": 0.0183
+        },
+        {
+          "hex": "#535a68",
+          "coverage": 0.0095
+        },
+        {
+          "hex": "#2a3339",
+          "coverage": 0.0094
+        },
+        {
+          "hex": "#897959",
+          "coverage": 0.0014
+        }
+      ],
+      "detail": {
+        "energy": 13.7474
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 9,
+      "cropPath": "region-9.png"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "error",
+      "code": "measurement",
+      "regionId": "ambient-bg",
+      "message": "region ambient-bg (chrome) covers 100% of the comp; a code region is one element (a headline, a table, a control, a rule, a bar), and one this large is a column holding several. Name each element inside it as its own region (every illustration or photo as a plate), or set \"container\": true on the region if it truly is one undivided element."
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region header: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region hero-text: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region hero-scope-studio: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region starting-tiers: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region ai-setup-tiers: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region audits-care: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region value-comparison: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region pricing-faq: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region footer: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)"
+    },
+    {
+      "severity": "warning",
+      "code": "uncovered-ink",
+      "regionId": null,
+      "message": "7 grid cells have detail outside named regions. This is a coverage heuristic, not proof of missing components."
+    }
+  ],
+  "overlaps": [],
+  "reviewGroups": {},
+  "uncoveredInkCells": [
+    "A0",
+    "D0",
+    "F1",
+    "B5",
+    "C7",
+    "D7",
+    "F7"
+  ],
+  "comparisonSheets": []
+}

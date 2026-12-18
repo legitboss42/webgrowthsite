@@ -1,0 +1,436 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-12-16T11:10:53.018Z",
+  "comp": ".impeccable/reference/aisetup-1440-full.png",
+  "direction": null,
+  "breakpoint": "1440x8326",
+  "artifact": "src/app/services/ai-setup-for-businesses/page.tsx",
+  "phase": "review",
+  "phases": {
+    "comps": {
+      "status": "skipped",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-12-16T11:10:53.018Z",
+          "text": "started with an approved comp; the comp round happened before this state (surface round or manual)"
+        }
+      ],
+      "gate": null,
+      "forced": null
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-12-16T11:10:53.018Z",
+      "closedAt": "2026-12-16T11:50:09.579Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "16 regions, 0 plates, 8 text regions measured",
+        "at": "2026-12-16T11:50:09.579Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "closed",
+      "openedAt": "2026-12-16T11:50:09.579Z",
+      "closedAt": "2026-12-16T11:55:52.046Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no plates owed",
+        "at": "2026-12-16T11:55:51.970Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "closed",
+      "openedAt": "2026-12-16T11:55:52.046Z",
+      "closedAt": "2026-12-16T14:08:53.134Z",
+      "attempts": 4,
+      "notes": [
+        {
+          "at": "2026-12-16T13:30:27.406Z",
+          "text": "Mockup control badge (Mockup 03/14 label + toggle chips) removed from the gate region set: owner-confirmed mockup chrome, NOT product UI. Same ruling as Services first-viewport receipt (mockup debug strip confirmed intentional/not shipped) and the homepage comp badge precedent (never a gated region). Region file re-validated via comp-spec: 15 regions, 0 plates."
+        },
+        {
+          "at": "2026-12-16T13:54:58.130Z",
+          "text": "Hero gate PASS 88% (match), no blocking reasons. Polish pass reviewed all 8 advisories; dispositions: (1) header rule -28px and the uniform dy=28 on body regions: shipped site-wide header (owner-approved wordmark and height, homepage and services precedent) is 51px against the mock band 79px; chrome residual, not a page defect. (2) footer rule +32px and footer detail: shipped footer follows mockup 01 column order (owner-approved site-wide); mockup 03 footer order contradicts mockup 01, shipped footer governs; its taller link columns extend the page past the comp clip. (3) hero-text and compare ink readings: shipped palette tokens (#F4F6F9, #A9B4C6, #DEC48E) supersede mockup hexes per approved DESIGN.md; warm mock hexes average differently in the ink metric. (4) faq cap-height and line-count readings: measured line-by-line against the comp, the section matches (same eyebrow and H2 classes as the mockup, 2-line H2, 6 items at 70px pitch, item one open); the readings are line-pairing artifacts of the +28 offset plus one stray 1px rule row. (5) roadmap and evidence line-count readings: sub-40px shape deltas from the shipped uniform section cadence versus the mockup's variable padding; homepage shipped at 0.84 under the same cadence. Precedent: homepage shipped gate ok at 0.84 with shipped chrome and cadence; services residuals owner-accepted. No code change fights the shipped design system for these; finish reviewer is the independent quality bar."
+        }
+      ],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "hero 88% (match)",
+        "score": 0.8792,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/hero/report.json",
+        "sideBySide": "/home/victorious/work/webgrowthsite/.impeccable/review/diff/hero/side-by-side.png",
+        "advisories": [
+          "(advisory, unchanged for 3+ attempts) text faq: cap height 26.5px in the build, 12px in the comp (+121%); set font-size so the cap height renders at 12px",
+          "(advisory, unchanged for 3+ attempts) text roadmap: 4 lines in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "(advisory, unchanged for 3+ attempts) text evidence: 3 lines in the build, 4 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "(advisory, unchanged for 3+ attempts) text faq: 1 line in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "(advisory, unchanged for 3+ attempts) text hero-text: ink is #cbb078 in the build, #f6e7e6 in the comp; use the comp's colour",
+          "(advisory, unchanged for 3+ attempts) text compare: ink is #473c30 in the build, #f7e8e7 in the comp; use the comp's colour",
+          "(advisory, unchanged for 3+ attempts) chrome header: its rule sits 79px into the box in the comp and 51px in the build (-28px), so the strip is shorter than the comp's; match the height, not only the position",
+          "(advisory, unchanged for 3+ attempts) chrome footer: its rule sits 1px into the box in the comp and 33px in the build (+32px), so the strip is taller than the comp's; match the height, not only the position"
+        ],
+        "regionVerdicts": {
+          "header": "match",
+          "breadcrumb": "match",
+          "hero-text": "drift",
+          "hero-sandbox": "drift",
+          "starters": "match",
+          "architecture": "match",
+          "compare": "match",
+          "tracks": "match",
+          "safeguards": "match",
+          "roadmap": "drift",
+          "evidence": "match",
+          "faq": "match",
+          "final-cta": "drift",
+          "footer": "drift",
+          "ambient-bg": "match"
+        },
+        "at": "2026-12-16T14:08:53.051Z"
+      },
+      "forced": null,
+      "readingsSeen": {
+        "text compare: cap height 10.9px in the build, 25.5px in the comp (-57%); set font-size so the cap height renders at 25.5px": 3,
+        "text safeguards: cap height 9.6px in the build, 25.5px in the comp (-62%); set font-size so the cap height renders at 25.5px": 3,
+        "text evidence: cap height 26.5px in the build, 10.3px in the comp (+157%); set font-size so the cap height renders at 10.3px": 3,
+        "text faq: letter-spacing is wider than the comp's (gap 0.126 vs 0.084 of the cap height); set letter-spacing to close it by about 1px": 3,
+        "text compare: 4 lines in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 3,
+        "text safeguards: 4 lines in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 3,
+        "text roadmap: 4 lines in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 7,
+        "text evidence: 3 lines in the build, 4 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 7,
+        "text tracks: the face renders 34% heavier than the comp's (ink density 0.56 vs 0.42); drop a weight step or use the ranked face": 3,
+        "text hero-text: ink is #cbaf78 in the build, #f6e7e6 in the comp; use the comp's colour": 3,
+        "text compare: ink is #96a1b1 in the build, #f7e8e7 in the comp; use the comp's colour": 3,
+        "text safeguards: ink is #463727 in the build, #f7e8e7 in the comp; use the comp's colour": 3,
+        "text final-cta: ink is #f0f0f1 in the build, #c2a56f in the comp; use the comp's colour": 3,
+        "chrome header: its rule sits 79px into the box in the comp and 27px in the build (-52px), so the strip is shorter than the comp's; match the height, not only the position": 3,
+        "chrome footer: its rule sits 1px into the box in the comp and 74px in the build (+73px), so the strip is taller than the comp's; match the height, not only the position": 3,
+        "text faq: cap height 26.5px in the build, 12px in the comp (+121%); set font-size so the cap height renders at 12px": 4,
+        "text faq: 1 line in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 4,
+        "text hero-text: ink is #cbb078 in the build, #f6e7e6 in the comp; use the comp's colour": 4,
+        "text compare: ink is #473c30 in the build, #f7e8e7 in the comp; use the comp's colour": 4,
+        "chrome header: its rule sits 79px into the box in the comp and 51px in the build (-28px), so the strip is shorter than the comp's; match the height, not only the position": 4,
+        "chrome footer: its rule sits 1px into the box in the comp and 33px in the build (+32px), so the strip is taller than the comp's; match the height, not only the position": 4
+      },
+      "history": [
+        {
+          "at": "2026-12-16T12:02:21.232Z",
+          "score": 0.7662,
+          "worstIds": [
+            "breadcrumb",
+            "mock-badge",
+            "footer"
+          ],
+          "blockingReasons": [
+            "region breadcrumb is missing (detail 0%, structure 38%): the comp shows material the build does not",
+            "region mock-badge is missing (detail 0%, structure 55%): the comp shows material the build does not",
+            "region safeguards is missing (detail 5%, structure 63%): the comp shows material the build does not",
+            "region roadmap is missing (detail 0%, structure 50%): the comp shows material the build does not",
+            "region footer is missing (detail 0%, structure 60%): the comp shows material the build does not",
+            "region starters (text) is contradicted (structure 48%, detail added 24%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region faq (text) is contradicted (structure 45%, detail added 17%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region final-cta (text) is contradicted (structure 47%, detail added 39%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "control compare drifts to 54% (structure 58%, color 65%): open .impeccable/review/diff/hero/regions/compare.png and compare its lettering and visible shape separately; use the measured readings and preserve the region's control classification"
+          ],
+          "regionVerdicts": {
+            "header": "match",
+            "breadcrumb": "missing",
+            "hero-text": "drift",
+            "hero-sandbox": "contradicted",
+            "mock-badge": "missing",
+            "starters": "contradicted",
+            "architecture": "drift",
+            "compare": "drift",
+            "tracks": "drift",
+            "safeguards": "missing",
+            "roadmap": "missing",
+            "evidence": "drift",
+            "faq": "contradicted",
+            "final-cta": "contradicted",
+            "footer": "missing",
+            "ambient-bg": "drift"
+          },
+          "artifactHash": null
+        },
+        {
+          "at": "2026-12-16T13:55:58.502Z",
+          "score": 0.7662,
+          "worstIds": [
+            "breadcrumb",
+            "footer",
+            "roadmap"
+          ],
+          "blockingReasons": [
+            "region breadcrumb is missing (detail 0%, structure 38%): the comp shows material the build does not",
+            "region safeguards is missing (detail 5%, structure 63%): the comp shows material the build does not",
+            "region roadmap is missing (detail 0%, structure 50%): the comp shows material the build does not",
+            "region footer is missing (detail 0%, structure 60%): the comp shows material the build does not",
+            "region starters (text) is contradicted (structure 48%, detail added 24%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region faq (text) is contradicted (structure 45%, detail added 17%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region final-cta (text) is contradicted (structure 47%, detail added 39%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "control compare drifts to 54% (structure 58%, color 65%): open .impeccable/review/diff/hero/regions/compare.png and compare its lettering and visible shape separately; use the measured readings and preserve the region's control classification"
+          ],
+          "regionVerdicts": {
+            "header": "match",
+            "breadcrumb": "missing",
+            "hero-text": "drift",
+            "hero-sandbox": "contradicted",
+            "starters": "contradicted",
+            "architecture": "drift",
+            "compare": "drift",
+            "tracks": "drift",
+            "safeguards": "missing",
+            "roadmap": "missing",
+            "evidence": "drift",
+            "faq": "contradicted",
+            "final-cta": "contradicted",
+            "footer": "missing",
+            "ambient-bg": "drift"
+          },
+          "artifactHash": "bfdcae55d68b"
+        },
+        {
+          "at": "2026-12-16T13:58:36.456Z",
+          "score": 0.7662,
+          "worstIds": [
+            "breadcrumb",
+            "footer",
+            "roadmap"
+          ],
+          "blockingReasons": [
+            "region breadcrumb is missing (detail 0%, structure 38%): the comp shows material the build does not",
+            "region safeguards is missing (detail 5%, structure 63%): the comp shows material the build does not",
+            "region roadmap is missing (detail 0%, structure 50%): the comp shows material the build does not",
+            "region footer is missing (detail 0%, structure 60%): the comp shows material the build does not",
+            "region starters (text) is contradicted (structure 48%, detail added 24%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region faq (text) is contradicted (structure 45%, detail added 17%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region final-cta (text) is contradicted (structure 47%, detail added 39%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "control compare drifts to 54% (structure 58%, color 65%): open .impeccable/review/diff/hero/regions/compare.png and compare its lettering and visible shape separately; use the measured readings and preserve the region's control classification"
+          ],
+          "regionVerdicts": {
+            "header": "match",
+            "breadcrumb": "missing",
+            "hero-text": "drift",
+            "hero-sandbox": "contradicted",
+            "starters": "contradicted",
+            "architecture": "drift",
+            "compare": "drift",
+            "tracks": "drift",
+            "safeguards": "missing",
+            "roadmap": "missing",
+            "evidence": "drift",
+            "faq": "contradicted",
+            "final-cta": "contradicted",
+            "footer": "missing",
+            "ambient-bg": "drift"
+          },
+          "artifactHash": "bfdcae55d68b"
+        },
+        {
+          "at": "2026-12-16T14:08:53.133Z",
+          "score": 0.8792,
+          "worstIds": [],
+          "blockingReasons": [],
+          "regionVerdicts": {
+            "header": "match",
+            "breadcrumb": "match",
+            "hero-text": "drift",
+            "hero-sandbox": "drift",
+            "starters": "match",
+            "architecture": "match",
+            "compare": "match",
+            "tracks": "match",
+            "safeguards": "match",
+            "roadmap": "drift",
+            "evidence": "match",
+            "faq": "match",
+            "final-cta": "drift",
+            "footer": "drift",
+            "ambient-bg": "match"
+          },
+          "artifactHash": "bfdcae55d68b"
+        }
+      ],
+      "records": 3
+    },
+    "sections": {
+      "status": "closed",
+      "openedAt": "2026-12-16T14:08:53.134Z",
+      "closedAt": "2026-12-16T14:09:17.345Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-16T14:09:17.345Z"
+      },
+      "forced": null
+    },
+    "motion": {
+      "status": "closed",
+      "openedAt": "2026-12-16T14:09:17.345Z",
+      "closedAt": "2026-12-16T14:09:18.321Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-16T14:09:18.321Z"
+      },
+      "forced": null
+    },
+    "responsive": {
+      "status": "closed",
+      "openedAt": "2026-12-16T14:09:18.321Z",
+      "closedAt": "2026-12-17T09:28:45.339Z",
+      "attempts": 3,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "desktop 88% (match)",
+        "score": 0.879,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/desktop/report.json",
+        "sideBySide": "/home/victorious/work/webgrowthsite/.impeccable/review/diff/desktop/side-by-side.png",
+        "regionVerdicts": {
+          "header": "match",
+          "breadcrumb": "match",
+          "hero-text": "drift",
+          "hero-sandbox": "drift",
+          "starters": "match",
+          "architecture": "match",
+          "compare": "match",
+          "tracks": "match",
+          "safeguards": "match",
+          "roadmap": "drift",
+          "evidence": "match",
+          "faq": "match",
+          "final-cta": "drift",
+          "footer": "drift",
+          "ambient-bg": "match"
+        },
+        "at": "2026-12-17T09:28:43.975Z"
+      },
+      "forced": null,
+      "history": [
+        {
+          "at": "2026-12-16T14:10:43.010Z",
+          "score": 0.8787,
+          "worstIds": [],
+          "blockingReasons": []
+        },
+        {
+          "at": "2026-12-16T14:59:03.081Z",
+          "score": 0.879,
+          "worstIds": [],
+          "blockingReasons": []
+        },
+        {
+          "at": "2026-12-17T09:28:43.980Z",
+          "score": 0.879,
+          "worstIds": [],
+          "blockingReasons": []
+        }
+      ]
+    },
+    "review": {
+      "status": "closed",
+      "openedAt": "2026-12-17T09:28:45.339Z",
+      "closedAt": "2026-12-17T09:28:57.243Z",
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-12-16T14:50:03.971Z",
+          "text": "Finish reviewer disposition fix, resolved: (1) APPLIED TracksSection tier range 2 to 4 Weeks changed to 2 to 3 Weeks per owner allowed set 1-2/2-3/3-5/5-8 (comp carried the out-of-range value; owner constraint governs shipped copy). (2) DONE direction seed recorded in DESIGN.md: owner-pinned 14-mockup world, frozen comp artifacts with approved-comp.json sha256 sidecars, tokens supersede mockup hexes. (3) REFUTED hero span finding: mockup 03 line 499-501 carries <span class=text-gold-silk>AI Setup</span> verbatim; the build matches the comp; the gradient head renders AI near-white which likely caused the misread. (4) OWNER DECISION keep kickers: the mono uppercase ledger-voice labels are owner-pinned world language approved in every mockup and the shipped homepage; owner answered the review question with Keep kickers; exception recorded in DESIGN.md direction seed; site-wide floor disposition stays an owner matter, not a silent per-phase removal."
+        }
+      ],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": {
+    "disposition": "ship",
+    "at": "2026-12-17T09:28:56.178Z",
+    "phaseAtFinish": "review",
+    "artifactInputsScope": "",
+    "artifactInputsSha256": "4e58fed6d4eab0294b876ef1acffcf95cf994f9906064a6f03abdbb4b6c1221f",
+    "artifactSha256": "d228b0818827c048692c35eaaaca8b1d0d92c7d3613eaa3d375e17ca9613b664",
+    "spent": [
+      ".impeccable/review/aisetup-900.png",
+      ".impeccable/review/aisetup-full-repro.png",
+      ".impeccable/review/aisetup-fullpage.png",
+      ".impeccable/review/desktop.png",
+      ".impeccable/review/diff-top.png",
+      ".impeccable/review/diff/desktop/heatmap.png",
+      ".impeccable/review/diff/desktop/raw-report.json",
+      ".impeccable/review/diff/desktop/regions/ambient-bg.png",
+      ".impeccable/review/diff/desktop/regions/architecture.png",
+      ".impeccable/review/diff/desktop/regions/breadcrumb.png",
+      ".impeccable/review/diff/desktop/regions/compare.png",
+      ".impeccable/review/diff/desktop/regions/evidence.png",
+      ".impeccable/review/diff/desktop/regions/faq.png",
+      ".impeccable/review/diff/desktop/regions/final-cta.png",
+      ".impeccable/review/diff/desktop/regions/footer.png",
+      ".impeccable/review/diff/desktop/regions/header.png",
+      ".impeccable/review/diff/desktop/regions/hero-sandbox.png",
+      ".impeccable/review/diff/desktop/regions/hero-text.png",
+      ".impeccable/review/diff/desktop/regions/roadmap.png",
+      ".impeccable/review/diff/desktop/regions/safeguards.png",
+      ".impeccable/review/diff/desktop/regions/starters.png",
+      ".impeccable/review/diff/desktop/regions/tracks.png",
+      ".impeccable/review/diff/desktop/report.json",
+      ".impeccable/review/diff/desktop/side-by-side.png",
+      ".impeccable/review/diff/hero/heatmap.png",
+      ".impeccable/review/diff/hero/raw-report.json",
+      ".impeccable/review/diff/hero/regions/ambient-bg.png",
+      ".impeccable/review/diff/hero/regions/architecture.png",
+      ".impeccable/review/diff/hero/regions/breadcrumb.png",
+      ".impeccable/review/diff/hero/regions/compare.png",
+      ".impeccable/review/diff/hero/regions/evidence.png",
+      ".impeccable/review/diff/hero/regions/faq.png",
+      ".impeccable/review/diff/hero/regions/final-cta.png",
+      ".impeccable/review/diff/hero/regions/footer.png",
+      ".impeccable/review/diff/hero/regions/header.png",
+      ".impeccable/review/diff/hero/regions/hero-sandbox.png",
+      ".impeccable/review/diff/hero/regions/hero-text.png",
+      ".impeccable/review/diff/hero/regions/roadmap.png",
+      ".impeccable/review/diff/hero/regions/safeguards.png",
+      ".impeccable/review/diff/hero/regions/starters.png",
+      ".impeccable/review/diff/hero/regions/tracks.png",
+      ".impeccable/review/diff/hero/report.json",
+      ".impeccable/review/diff/hero/side-by-side.png",
+      ".impeccable/review/first-viewport-sbs.png",
+      ".impeccable/review/fv-header-build.png",
+      ".impeccable/review/fv-header-comp.png",
+      ".impeccable/review/hero-repro.png",
+      ".impeccable/review/mobile.png",
+      ".impeccable/review/pair-console.png",
+      ".impeccable/review/pair-cta-right.png",
+      ".impeccable/review/pair-fin-cta.png",
+      ".impeccable/review/pair-growth.png",
+      ".impeccable/review/pair-header.png",
+      ".impeccable/review/pair-herobtn.png",
+      ".impeccable/review/pair-heroh1.png"
+    ]
+  },
+  "plates": {},
+  "responsiveInputSha256": "4e58fed6d4eab0294b876ef1acffcf95cf994f9906064a6f03abdbb4b6c1221f",
+  "responsiveInputScope": ""
+}

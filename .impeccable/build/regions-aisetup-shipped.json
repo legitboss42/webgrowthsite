@@ -1,0 +1,178 @@
+{
+  "regions": [
+    {
+      "id": "header",
+      "kind": "chrome",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 81
+      },
+      "note": "shared shipped sticky glass header, real wordmark /images/brand/web-growth-logo.webp (owner decision), nav + gold Book a Review CTA, reused verbatim from homepage/services rebuild"
+    },
+    {
+      "id": "breadcrumb",
+      "kind": "chrome",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 113,
+        "y": 143,
+        "w": 275,
+        "h": 11
+      },
+      "note": "small mono breadcrumb 'Home / Services / AI Setup for Businesses' above hero, secondary ink"
+    },
+    {
+      "id": "hero-text",
+      "kind": "text",
+      "pixelBox": {
+        "x": 106,
+        "y": 176,
+        "w": 489,
+        "h": 521
+      },
+      "note": "left hero column: H1 'Practical AI Setup for Small and Growing Businesses.', lead paragraph (one repetitive bottleneck, WhatsApp replies, 24/7 bookings, inbox triage, CRM follow-ups, human approval built in), primary gold CTA 'Book an AI Readiness Review' + secondary 'Explore Starter Workflows', trust check row: Runs on Your Own Accounts / Human Approval Guardrails / Zero Technical Team Required"
+    },
+    {
+      "id": "hero-sandbox",
+      "kind": "chrome",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 635,
+        "y": 137,
+        "w": 693,
+        "h": 564
+      },
+      "note": "AI Workflow Sandbox glass panel: 'Awaiting Approval' live badge, 4 scenario tabs (WhatsApp Lead, AI 24/7 Booking, AI Inbox Triage, AI SOP Assistant), source line + timestamp, incoming enquiry, 3-step pipeline rows, Drafted Output with Human Approval Gate (edit/approve), CRM log line; client-side tab switching, SSR default scenario"
+    },
+    {
+      "id": "starters",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 112,
+        "y": 967,
+        "w": 1216,
+        "h": 601
+      },
+      "note": "eyebrow 'HOW TO START USING AI IN MY BUSINESS', H2 'Where First-Time Businesses Start With AI Automation', lead (select your business model...), 4 business-model tab chips (01 Health & Care: Clinics, Salons & Wellness; 02 B2B Services: Agencies & Consultants; 03 Property: Real Estate & Property Teams; 04 Local Trade: Retail & Local Service Shops), then diagnostic blueprint panel: STARTER BLUEPRINT label, workflow title, TOP TIME DRAIN card, EXACT HUMAN APPROVAL CHECKPOINT card, CONNECTED TOOLS chips, gold 'Map This Workflow' CTA; interactive selector, SSR renders Clinics default"
+    },
+    {
+      "id": "architecture",
+      "kind": "chrome",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 112,
+        "y": 1769,
+        "w": 1216,
+        "h": 572
+      },
+      "note": "eyebrow 'INSIDE YOUR CONNECTED AI STACK', H2 'How Your Website, WhatsApp, and AI Workflows Connect Safely', view-mode toggle (Full AI Pipeline / Highlight Cost-Saving Rule Filter), pipeline diagram: 4 INPUT cards (Website Forms, WhatsApp Business, Email Inbox, Social Enquiries) routed through guardrail core with 3 numbered rules (Rule Filter: Hours/FAQs/$0 LLM; Business Knowledge: Approved Docs Only; Human Approval Gate: Quotes & Exceptions) into 4 OUTPUT cards (Calendar Bookings, CRM & Sheets, Staff Alerts, Audit Logs); SVG connector lines, client-side mode toggle, SSR full pipeline"
+    },
+    {
+      "id": "compare",
+      "kind": "control",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 112,
+        "y": 2607,
+        "w": 1216,
+        "h": 788
+      },
+      "note": "eyebrow 'STRUCTURED VS. AD-HOC', H2 'Trying AI Prompts Alone vs. Structured Business AI Setup', lead (drag the gold laser divider...), Show Ad-Hoc AI 50/50 Split / Show Web Growth Setup toggle, draggable divider comparison: left ad-hoc AI chat-tabs pane vs right Web Growth pane with numbered points (01 Bottleneck First, 02 Brand Grounded, 03 Native Integrations...); client-side drag island, SSR static 50/50"
+    },
+    {
+      "id": "tracks",
+      "kind": "text",
+      "pixelBox": {
+        "x": 112,
+        "y": 3468,
+        "w": 1216,
+        "h": 806
+      },
+      "note": "eyebrow 'ENGAGEMENT TRACKS', H2 'Flexible Ways to Introduce AI Into Your Business', 3 track cards: TRACK 01 First Workflow 'Single Workflow AI Starter' (Typical Delivery 1 to 2 Weeks, Pricing Model Fixed Scope After Review, CTA Request Starter Scope), TRACK 02 Most Complete Featured 'Connected Website + AI System' (2 to 4 Weeks, CTA Book an AI Readiness Review), TRACK 03 Optional Care 'Ongoing AI Care & Monitoring' (No Long-Term Lock-In, Optional Monthly Retainer); no numeric prices anywhere"
+    },
+    {
+      "id": "safeguards",
+      "kind": "text",
+      "pixelBox": {
+        "x": 112,
+        "y": 4475,
+        "w": 1216,
+        "h": 594
+      },
+      "note": "eyebrow 'OWNERSHIP & PRIVACY SAFEGUARDS', H2 'Built for Business Trust: Full Ownership and Practical Safeguards', 4 cards: You Own Every Account and Workflow / Human Approval Where Judgment Matters / NDPA and UK GDPR Aware Design / Rule-First API Cost Control"
+    },
+    {
+      "id": "roadmap",
+      "kind": "text",
+      "pixelBox": {
+        "x": 112,
+        "y": 5142,
+        "w": 1216,
+        "h": 383
+      },
+      "note": "eyebrow 'IMPLEMENTATION ROADMAP', H2 'From First Review to Live AI Workflow in Four Clear Steps', 4 step cards: STEP 01 Readiness Audit & Bottleneck Selection, STEP 02 Architecture & Rule Design, STEP 03 Build, Guardrails & Sandbox Tests, STEP 04 Team Handover & Live Monitoring"
+    },
+    {
+      "id": "evidence",
+      "kind": "text",
+      "pixelBox": {
+        "x": 112,
+        "y": 5726,
+        "w": 1216,
+        "h": 783
+      },
+      "note": "eyebrow 'HONEST EVIDENCE & RELATED SERVICES', H2 'Real Builds and Connected Growth Services', 3 case cards with source labels: webgrowth.info/blog 'Live In-House Workflow' Blog-to-Social Content Engine (Read workflow guide), jluxemedicalaesthetics.com 'Live Client Rebuild' J Luxe Medical Aesthetics, NOUN Compass in-house platform card; honest proof labels only, no fabricated metrics"
+    },
+    {
+      "id": "faq",
+      "kind": "text",
+      "pixelBox": {
+        "x": 304,
+        "y": 6582,
+        "w": 832,
+        "h": 626
+      },
+      "note": "centered FAQ: eyebrow + H2 'Common Questions About Setting Up AI in Your Business', 6-item accordion (technical skills, approval guardrails, ownership, API costs, single workflow start, AI Setup vs Automation platform); SSR all questions+answers in HTML, details/summary or button island, one-open-at-a-time"
+    },
+    {
+      "id": "final-cta",
+      "kind": "text",
+      "pixelBox": {
+        "x": 240,
+        "y": 7400,
+        "w": 960,
+        "h": 430
+      },
+      "note": "closing 960px panel: eyebrow 'NEXT STEP', H2 'Ready to Hand Off Your Most Repetitive Daily Bottleneck?', lead, primary gold CTA 'Book an AI Readiness Review' + 'Chat on WhatsApp Direct', contact row admin@webgrowth.info / +234 806 670 6336"
+    },
+    {
+      "id": "footer",
+      "kind": "chrome",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 0,
+        "y": 7926,
+        "w": 1440,
+        "h": 400
+      },
+      "note": "shared shipped footer (same as homepage/services rebuild): brand column + Services / Free Tools / Academy & Regions columns + Dashboard + legal row"
+    },
+    {
+      "id": "ambient-bg",
+      "kind": "chrome",
+      "codeDrawn": true,
+      "container": true,
+      "pixelBox": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 8326
+      },
+      "note": "single fixed WebGL2 ambient silk-shader canvas + film grain shared with homepage/services rebuild, mounted once app-wide; one undivided full-bleed element"
+    }
+  ]
+}

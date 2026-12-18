@@ -1,0 +1,1075 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-12-16T13:30:18.485Z",
+  "comp": ".impeccable/reference/aisetup-1440-full.png",
+  "warnings": [
+    "region header: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region breadcrumb: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region hero-sandbox: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region starters: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region architecture: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region compare: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region footer: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region ambient-bg: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region ambient-bg: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
+  ],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 1440,
+    "height": 8326
+  },
+  "aspect": 0.173,
+  "orientation": "portrait",
+  "palette": [
+    {
+      "hex": "#080a0c",
+      "coverage": 0.9699
+    },
+    {
+      "hex": "#f7e8e7",
+      "coverage": 0.0101
+    },
+    {
+      "hex": "#132038",
+      "coverage": 0.0077
+    },
+    {
+      "hex": "#85929f",
+      "coverage": 0.0063
+    },
+    {
+      "hex": "#272e26",
+      "coverage": 0.0059
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0027,
+      "strength": 0.2869
+    },
+    {
+      "y": 0.0405,
+      "strength": 0.5565
+    },
+    {
+      "y": 0.0662,
+      "strength": 0.6059
+    },
+    {
+      "y": 0.123,
+      "strength": 0.5504
+    },
+    {
+      "y": 0.1622,
+      "strength": 0.6664
+    },
+    {
+      "y": 0.2216,
+      "strength": 0.5235
+    },
+    {
+      "y": 0.3203,
+      "strength": 0.6237
+    },
+    {
+      "y": 0.3541,
+      "strength": 0.3114
+    },
+    {
+      "y": 0.4446,
+      "strength": 0.7494
+    },
+    {
+      "y": 0.4838,
+      "strength": 0.6386
+    },
+    {
+      "y": 0.5108,
+      "strength": 0.2135
+    },
+    {
+      "y": 0.5446,
+      "strength": 0.7672
+    },
+    {
+      "y": 0.5676,
+      "strength": 0.5885
+    },
+    {
+      "y": 0.6243,
+      "strength": 0.5222
+    },
+    {
+      "y": 0.6459,
+      "strength": 0.4669
+    },
+    {
+      "y": 0.6946,
+      "strength": 0.538
+    },
+    {
+      "y": 0.7149,
+      "strength": 0.5847
+    },
+    {
+      "y": 0.7473,
+      "strength": 0.3229
+    },
+    {
+      "y": 0.7946,
+      "strength": 0.5601
+    },
+    {
+      "y": 0.8378,
+      "strength": 0.3867
+    },
+    {
+      "y": 0.8635,
+      "strength": 0.3616
+    },
+    {
+      "y": 0.9027,
+      "strength": 0.6356
+    },
+    {
+      "y": 0.9243,
+      "strength": 0.3213
+    },
+    {
+      "y": 0.9662,
+      "strength": 0.2497
+    }
+  ],
+  "regions": [
+    {
+      "id": "header",
+      "kind": "chrome",
+      "note": "shared shipped sticky glass header, real wordmark /images/brand/web-growth-logo.webp (owner decision), nav + gold Book a Review CTA, reused verbatim from homepage/services rebuild",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.0097
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 81
+      },
+      "aspect": 17.7778,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.9295
+        },
+        {
+          "hex": "#bea26b",
+          "coverage": 0.046
+        },
+        {
+          "hex": "#182848",
+          "coverage": 0.0122
+        },
+        {
+          "hex": "#202415",
+          "coverage": 0.0086
+        },
+        {
+          "hex": "#3f484b",
+          "coverage": 0.0037
+        }
+      ],
+      "detail": {
+        "energy": 18.7908
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "breadcrumb",
+      "kind": "chrome",
+      "note": "small mono breadcrumb 'Home / Services / AI Setup for Businesses' above hero, secondary ink",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0785,
+        "y": 0.0172,
+        "w": 0.191,
+        "h": 0.0013
+      },
+      "px": {
+        "x": 113,
+        "y": 143,
+        "w": 275,
+        "h": 11
+      },
+      "aspect": 25,
+      "palette": [
+        {
+          "hex": "#090909",
+          "coverage": 0.8287
+        },
+        {
+          "hex": "#9b8868",
+          "coverage": 0.0506
+        },
+        {
+          "hex": "#383c34",
+          "coverage": 0.0421
+        },
+        {
+          "hex": "#7e8d9e",
+          "coverage": 0.0421
+        },
+        {
+          "hex": "#bdaa79",
+          "coverage": 0.0365
+        }
+      ],
+      "detail": {
+        "energy": 88.4269
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "hero-text",
+      "kind": "text",
+      "note": "left hero column: H1 'Practical AI Setup for Small and Growing Businesses.', lead paragraph (one repetitive bottleneck, WhatsApp replies, 24/7 bookings, inbox triage, CRM follow-ups, human approval built in), primary gold CTA 'Book an AI Readiness Review' + secondary 'Explore Starter Workflows', trust check row: Runs on Your Own Accounts / Human Approval Guardrails / Zero Technical Team Required",
+      "grid": null,
+      "box": {
+        "x": 0.0736,
+        "y": 0.0211,
+        "w": 0.3396,
+        "h": 0.0626
+      },
+      "px": {
+        "x": 106,
+        "y": 176,
+        "w": 489,
+        "h": 521
+      },
+      "aspect": 0.9386,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.7788
+        },
+        {
+          "hex": "#09192b",
+          "coverage": 0.0923
+        },
+        {
+          "hex": "#f6e7e6",
+          "coverage": 0.0539
+        },
+        {
+          "hex": "#ccb17a",
+          "coverage": 0.0434
+        },
+        {
+          "hex": "#ac8f5a",
+          "coverage": 0.0316
+        }
+      ],
+      "detail": {
+        "energy": 37.924
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-16T11:38:11.998Z",
+        "note": "no separable lettering in the crop; size by the region box"
+      }
+    },
+    {
+      "id": "hero-sandbox",
+      "kind": "chrome",
+      "note": "AI Workflow Sandbox glass panel: 'Awaiting Approval' live badge, 4 scenario tabs (WhatsApp Lead, AI 24/7 Booking, AI Inbox Triage, AI SOP Assistant), source line + timestamp, incoming enquiry, 3-step pipeline rows, Drafted Output with Human Approval Gate (edit/approve), CRM log line; client-side tab switching, SSR default scenario",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.441,
+        "y": 0.0165,
+        "w": 0.4813,
+        "h": 0.0677
+      },
+      "px": {
+        "x": 635,
+        "y": 137,
+        "w": 693,
+        "h": 564
+      },
+      "aspect": 1.2287,
+      "palette": [
+        {
+          "hex": "#09121b",
+          "coverage": 0.913
+        },
+        {
+          "hex": "#0c1c3c",
+          "coverage": 0.0524
+        },
+        {
+          "hex": "#3c444e",
+          "coverage": 0.0128
+        },
+        {
+          "hex": "#5f5d55",
+          "coverage": 0.0115
+        },
+        {
+          "hex": "#757e88",
+          "coverage": 0.0102
+        }
+      ],
+      "detail": {
+        "energy": 17.3644
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "starters",
+      "kind": "text",
+      "note": "eyebrow 'HOW TO START USING AI IN MY BUSINESS', H2 'Where First-Time Businesses Start With AI Automation', lead (select your business model...), 4 business-model tab chips (01 Health & Care: Clinics, Salons & Wellness; 02 B2B Services: Agencies & Consultants; 03 Property: Real Estate & Property Teams; 04 Local Trade: Retail & Local Service Shops), then diagnostic blueprint panel: STARTER BLUEPRINT label, workflow title, TOP TIME DRAIN card, EXACT HUMAN APPROVAL CHECKPOINT card, CONNECTED TOOLS chips, gold 'Map This Workflow' CTA; interactive selector, SSR renders Clinics default",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.1161,
+        "w": 0.8444,
+        "h": 0.0722
+      },
+      "px": {
+        "x": 112,
+        "y": 967,
+        "w": 1216,
+        "h": 601
+      },
+      "aspect": 2.0233,
+      "palette": [
+        {
+          "hex": "#090b0e",
+          "coverage": 0.948
+        },
+        {
+          "hex": "#f6e7e6",
+          "coverage": 0.0198
+        },
+        {
+          "hex": "#2e2921",
+          "coverage": 0.0127
+        },
+        {
+          "hex": "#8594a2",
+          "coverage": 0.0103
+        },
+        {
+          "hex": "#ccb079",
+          "coverage": 0.0091
+        }
+      ],
+      "detail": {
+        "energy": 22.0158
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 75,
+          "capHeightPx": 28.3,
+          "inkIsDark": false,
+          "allCaps": true,
+          "advance": 0.2353,
+          "advTall": 0.1961,
+          "advX": null,
+          "gap": 0.1176,
+          "xRatio": null,
+          "stemW": 0.0607,
+          "contrast": 0.8312,
+          "serif": 1,
+          "densTall": 0.1759,
+          "densX": null,
+          "weight": 0.1759
+        },
+        "widthClass": "compressed",
+        "weightClass": "light",
+        "chosen": {
+          "family": "Bad Script",
+          "weight": 400,
+          "fontSizePx": 40,
+          "source": "catalog",
+          "estimatedSize": true,
+          "stamp": "8202b031ff4b"
+        }
+      }
+    },
+    {
+      "id": "architecture",
+      "kind": "chrome",
+      "note": "eyebrow 'INSIDE YOUR CONNECTED AI STACK', H2 'How Your Website, WhatsApp, and AI Workflows Connect Safely', view-mode toggle (Full AI Pipeline / Highlight Cost-Saving Rule Filter), pipeline diagram: 4 INPUT cards (Website Forms, WhatsApp Business, Email Inbox, Social Enquiries) routed through guardrail core with 3 numbered rules (Rule Filter: Hours/FAQs/$0 LLM; Business Knowledge: Approved Docs Only; Human Approval Gate: Quotes & Exceptions) into 4 OUTPUT cards (Calendar Bookings, CRM & Sheets, Staff Alerts, Audit Logs); SVG connector lines, client-side mode toggle, SSR full pipeline",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.2125,
+        "w": 0.8444,
+        "h": 0.0687
+      },
+      "px": {
+        "x": 112,
+        "y": 1769,
+        "w": 1216,
+        "h": 572
+      },
+      "aspect": 2.1259,
+      "palette": [
+        {
+          "hex": "#090c12",
+          "coverage": 0.9531
+        },
+        {
+          "hex": "#373229",
+          "coverage": 0.0177
+        },
+        {
+          "hex": "#f7e8e7",
+          "coverage": 0.0166
+        },
+        {
+          "hex": "#182848",
+          "coverage": 0.0072
+        },
+        {
+          "hex": "#6e736e",
+          "coverage": 0.0054
+        }
+      ],
+      "detail": {
+        "energy": 17.2779
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "compare",
+      "kind": "control",
+      "note": "eyebrow 'STRUCTURED VS. AD-HOC', H2 'Trying AI Prompts Alone vs. Structured Business AI Setup', lead (drag the gold laser divider...), Show Ad-Hoc AI 50/50 Split / Show Web Growth Setup toggle, draggable divider comparison: left ad-hoc AI chat-tabs pane vs right Web Growth pane with numbered points (01 Bottleneck First, 02 Brand Grounded, 03 Native Integrations...); client-side drag island, SSR static 50/50",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.0778,
+        "y": 0.3131,
+        "w": 0.8444,
+        "h": 0.0946
+      },
+      "px": {
+        "x": 112,
+        "y": 2607,
+        "w": 1216,
+        "h": 788
+      },
+      "aspect": 1.5431,
+      "palette": [
+        {
+          "hex": "#080b0d",
+          "coverage": 0.9623
+        },
+        {
+          "hex": "#473c30",
+          "coverage": 0.0192
+        },
+        {
+          "hex": "#f7e8e7",
+          "coverage": 0.0097
+        },
+        {
+          "hex": "#8494a4",
+          "coverage": 0.0049
+        },
+        {
+          "hex": "#212b45",
+          "coverage": 0.0039
+        }
+      ],
+      "detail": {
+        "energy": 12.1551
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "tracks",
+      "kind": "text",
+      "note": "eyebrow 'ENGAGEMENT TRACKS', H2 'Flexible Ways to Introduce AI Into Your Business', 3 track cards: TRACK 01 First Workflow 'Single Workflow AI Starter' (Typical Delivery 1 to 2 Weeks, Pricing Model Fixed Scope After Review, CTA Request Starter Scope), TRACK 02 Most Complete Featured 'Connected Website + AI System' (2 to 4 Weeks, CTA Book an AI Readiness Review), TRACK 03 Optional Care 'Ongoing AI Care & Monitoring' (No Long-Term Lock-In, Optional Monthly Retainer); no numeric prices anywhere",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.4165,
+        "w": 0.8444,
+        "h": 0.0968
+      },
+      "px": {
+        "x": 112,
+        "y": 3468,
+        "w": 1216,
+        "h": 806
+      },
+      "aspect": 1.5087,
+      "palette": [
+        {
+          "hex": "#080b10",
+          "coverage": 0.95
+        },
+        {
+          "hex": "#8391a3",
+          "coverage": 0.0171
+        },
+        {
+          "hex": "#f5e7e5",
+          "coverage": 0.0145
+        },
+        {
+          "hex": "#1a2b38",
+          "coverage": 0.0097
+        },
+        {
+          "hex": "#515969",
+          "coverage": 0.0086
+        }
+      ],
+      "detail": {
+        "energy": 21.1
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 328,
+          "capHeightPx": 10.2,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5885,
+          "advTall": 0.559,
+          "advX": 0.5887,
+          "gap": 0.1239,
+          "xRatio": 0.7323,
+          "stemW": 0.1138,
+          "contrast": 1.0341,
+          "serif": 0.4953,
+          "densTall": 0.4185,
+          "densX": 0.4231,
+          "weight": 0.4185
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "safeguards",
+      "kind": "text",
+      "note": "eyebrow 'OWNERSHIP & PRIVACY SAFEGUARDS', H2 'Built for Business Trust: Full Ownership and Practical Safeguards', 4 cards: You Own Every Account and Workflow / Human Approval Where Judgment Matters / NDPA and UK GDPR Aware Design / Rule-First API Cost Control",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.5375,
+        "w": 0.8444,
+        "h": 0.0713
+      },
+      "px": {
+        "x": 112,
+        "y": 4475,
+        "w": 1216,
+        "h": 594
+      },
+      "aspect": 2.0471,
+      "palette": [
+        {
+          "hex": "#080a0e",
+          "coverage": 0.9579
+        },
+        {
+          "hex": "#f7e8e7",
+          "coverage": 0.0193
+        },
+        {
+          "hex": "#85919e",
+          "coverage": 0.0121
+        },
+        {
+          "hex": "#182848",
+          "coverage": 0.0067
+        },
+        {
+          "hex": "#3b3b48",
+          "coverage": 0.004
+        }
+      ],
+      "detail": {
+        "energy": 17.1663
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 52,
+          "capHeightPx": 25.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6667,
+          "advTall": 0.451,
+          "advX": 0.6667,
+          "gap": 0.1176,
+          "xRatio": 0.7451,
+          "stemW": 0.2083,
+          "contrast": 1.3176,
+          "serif": 1,
+          "densTall": 0.5777,
+          "densX": 0.6167,
+          "weight": 0.5777
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "roadmap",
+      "kind": "text",
+      "note": "eyebrow 'IMPLEMENTATION ROADMAP', H2 'From First Review to Live AI Workflow in Four Clear Steps', 4 step cards: STEP 01 Readiness Audit & Bottleneck Selection, STEP 02 Architecture & Rule Design, STEP 03 Build, Guardrails & Sandbox Tests, STEP 04 Team Handover & Live Monitoring",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.6176,
+        "w": 0.8444,
+        "h": 0.046
+      },
+      "px": {
+        "x": 112,
+        "y": 5142,
+        "w": 1216,
+        "h": 383
+      },
+      "aspect": 3.1749,
+      "palette": [
+        {
+          "hex": "#090b10",
+          "coverage": 0.9443
+        },
+        {
+          "hex": "#f6e8e6",
+          "coverage": 0.0272
+        },
+        {
+          "hex": "#8995a4",
+          "coverage": 0.011
+        },
+        {
+          "hex": "#5e6772",
+          "coverage": 0.0097
+        },
+        {
+          "hex": "#383b45",
+          "coverage": 0.0078
+        }
+      ],
+      "detail": {
+        "energy": 23.5915
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 170,
+          "capHeightPx": 13.9,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.4264,
+          "advTall": 0.8894,
+          "advX": 0.379,
+          "gap": 0.0948,
+          "xRatio": 0.7624,
+          "stemW": 0.2305,
+          "contrast": 1.6645,
+          "serif": 0.8432,
+          "densTall": 0.6207,
+          "densX": 0.4233,
+          "weight": 0.6207
+        },
+        "widthClass": "compressed",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "evidence",
+      "kind": "text",
+      "note": "eyebrow 'HONEST EVIDENCE & RELATED SERVICES', H2 'Real Builds and Connected Growth Services', 3 case cards with source labels: webgrowth.info/blog 'Live In-House Workflow' Blog-to-Social Content Engine (Read workflow guide), jluxemedicalaesthetics.com 'Live Client Rebuild' J Luxe Medical Aesthetics, NOUN Compass in-house platform card; honest proof labels only, no fabricated metrics",
+      "grid": null,
+      "box": {
+        "x": 0.0778,
+        "y": 0.6877,
+        "w": 0.8444,
+        "h": 0.094
+      },
+      "px": {
+        "x": 112,
+        "y": 5726,
+        "w": 1216,
+        "h": 783
+      },
+      "aspect": 1.553,
+      "palette": [
+        {
+          "hex": "#08090d",
+          "coverage": 0.9586
+        },
+        {
+          "hex": "#2a2921",
+          "coverage": 0.019
+        },
+        {
+          "hex": "#f3e6e4",
+          "coverage": 0.0118
+        },
+        {
+          "hex": "#8895a1",
+          "coverage": 0.008
+        },
+        {
+          "hex": "#676c75",
+          "coverage": 0.0026
+        }
+      ],
+      "detail": {
+        "energy": 13.3774
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 4,
+          "glyphs": 467,
+          "capHeightPx": 10.3,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5568,
+          "advTall": 0.5875,
+          "advX": 0.5875,
+          "gap": 0.1237,
+          "xRatio": 0.7333,
+          "stemW": 0.117,
+          "contrast": 1.0903,
+          "serif": 0.5625,
+          "densTall": 0.5222,
+          "densX": 0.4631,
+          "weight": 0.5222
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "faq",
+      "kind": "text",
+      "note": "centered FAQ: eyebrow + H2 'Common Questions About Setting Up AI in Your Business', 6-item accordion (technical skills, approval guardrails, ownership, API costs, single workflow start, AI Setup vs Automation platform); SSR all questions+answers in HTML, details/summary or button island, one-open-at-a-time",
+      "grid": null,
+      "box": {
+        "x": 0.2111,
+        "y": 0.7905,
+        "w": 0.5778,
+        "h": 0.0752
+      },
+      "px": {
+        "x": 304,
+        "y": 6582,
+        "w": 832,
+        "h": 626
+      },
+      "aspect": 1.3291,
+      "palette": [
+        {
+          "hex": "#090b11",
+          "coverage": 0.9386
+        },
+        {
+          "hex": "#f2e5e3",
+          "coverage": 0.0359
+        },
+        {
+          "hex": "#9a9fa3",
+          "coverage": 0.0106
+        },
+        {
+          "hex": "#5f6267",
+          "coverage": 0.0094
+        },
+        {
+          "hex": "#353941",
+          "coverage": 0.0055
+        }
+      ],
+      "detail": {
+        "energy": 27.2026
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 138,
+          "capHeightPx": 12,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6956,
+          "advTall": 0.779,
+          "advX": 0.6955,
+          "gap": 0.0835,
+          "xRatio": 0.748,
+          "stemW": 0.2219,
+          "contrast": 1.2806,
+          "serif": 0.7208,
+          "densTall": 0.5911,
+          "densX": 0.6742,
+          "weight": 0.5911
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "final-cta",
+      "kind": "text",
+      "note": "closing 960px panel: eyebrow 'NEXT STEP', H2 'Ready to Hand Off Your Most Repetitive Daily Bottleneck?', lead, primary gold CTA 'Book an AI Readiness Review' + 'Chat on WhatsApp Direct', contact row admin@webgrowth.info / +234 806 670 6336",
+      "grid": null,
+      "box": {
+        "x": 0.1667,
+        "y": 0.8888,
+        "w": 0.6667,
+        "h": 0.0516
+      },
+      "px": {
+        "x": 240,
+        "y": 7400,
+        "w": 960,
+        "h": 430
+      },
+      "aspect": 2.2326,
+      "palette": [
+        {
+          "hex": "#090d16",
+          "coverage": 0.928
+        },
+        {
+          "hex": "#c2a56f",
+          "coverage": 0.03
+        },
+        {
+          "hex": "#f7e8e7",
+          "coverage": 0.022
+        },
+        {
+          "hex": "#8996a3",
+          "coverage": 0.0101
+        },
+        {
+          "hex": "#182c3a",
+          "coverage": 0.0099
+        }
+      ],
+      "detail": {
+        "energy": 20.9636
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-16T11:38:03.339Z",
+        "note": "no separable lettering in the crop; size by the region box"
+      }
+    },
+    {
+      "id": "footer",
+      "kind": "chrome",
+      "note": "shared shipped footer (same as homepage/services rebuild): brand column + Services / Free Tools / Academy & Regions columns + Dashboard + legal row",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0,
+        "y": 0.952,
+        "w": 1,
+        "h": 0.048
+      },
+      "px": {
+        "x": 0,
+        "y": 7926,
+        "w": 1440,
+        "h": 400
+      },
+      "aspect": 3.6,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.9663
+        },
+        {
+          "hex": "#8493a5",
+          "coverage": 0.0138
+        },
+        {
+          "hex": "#27281a",
+          "coverage": 0.0092
+        },
+        {
+          "hex": "#353b45",
+          "coverage": 0.0057
+        },
+        {
+          "hex": "#55606c",
+          "coverage": 0.005
+        }
+      ],
+      "detail": {
+        "energy": 8.7715
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "ambient-bg",
+      "kind": "chrome",
+      "note": "single fixed WebGL2 ambient silk-shader canvas + film grain shared with homepage/services rebuild, mounted once app-wide; one undivided full-bleed element",
+      "grid": null,
+      "codeDrawn": true,
+      "container": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 8326
+      },
+      "aspect": 0.173,
+      "palette": [
+        {
+          "hex": "#080a0c",
+          "coverage": 0.9699
+        },
+        {
+          "hex": "#f7e8e7",
+          "coverage": 0.0101
+        },
+        {
+          "hex": "#132038",
+          "coverage": 0.0077
+        },
+        {
+          "hex": "#85929f",
+          "coverage": 0.0063
+        },
+        {
+          "hex": "#272e26",
+          "coverage": 0.0059
+        }
+      ],
+      "detail": {
+        "energy": 12.5942
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    }
+  ],
+  "compSha256": "efebe4d8112844ebd3d8f9f677a0a878f544bf9e8446eba0b4d661c7794223c3",
+  "regionsSource": {
+    "path": ".impeccable/build/regions.json",
+    "sha256": "6a18ce8d14f735d520d864e7b0a3a747bcf3aef078d33dab1b46c59842b87277"
+  }
+}

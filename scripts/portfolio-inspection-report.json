@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "blog-to-social",
+    "url": "https://webgrowth.info/blog/how-we-automate-blog-to-social-content/",
+    "inspectedUrl": "https://webgrowth.info/blog/how-we-automate-blog-to-social-content/",
+    "finalUrl": "https://webgrowth.info/blog/how-we-automate-blog-to-social-content/",
+    "title": "Blog-to-Social Automation for Small Business | Web Growth",
+    "metaDescription": "How Web Growth turns one new blog post into Facebook, Instagram and TikTok video assets, with a human approval step before anything publishes.",
+    "h1": [
+      "How We Turn One Blog Post Into Facebook, Instagram and TikTok Content Automatically"
+    ],
+    "nav": [
+      "Academy",
+      "Free Tools",
+      "Services",
+      "Case Studies",
+      "About",
+      "Resourcesv",
+      "Pricing",
+      "FAQ",
+      "Editorial Policy",
+      "Disclaimer",
+      "Home",
+      "All Guides"
+    ],
+    "headings": [
+      "Strategy, implementation notes, and decision support",
+      "The problem: one idea becomes six manual jobs",
+      "What happens when a new Web Growth article goes live",
+      "1. The new article is detected",
+      "2. The article is reduced into short content beats",
+      "3. Remotion renders a real vertical video",
+      "Why we render separate Meta and TikTok versions",
+      "Facebook and Instagram",
+      "TikTok",
+      "What the system does after rendering",
+      "Why this matters for a small business",
+      "This pattern goes beyond blog content",
+      "What we would automate for your business",
+      "Where the human still matters"
+    ],
+    "paragraphs": [
+      "How Web Growth turns one new blog post into Facebook, Instagram and TikTok video assets, with a human approval step before anything publishes.",
+      "Commercial informational - automate blog content into social posts",
+      "Teams that need clearer website decisions before they spend.",
+      "Use the Academy for clarity, then bring in Web Growth when you need a scoped execution partner.",
+      "This article documents a first-hand Web Growth production system. The workflow has been verified through real Facebook and Instagram publication and an owner-approved TikTok Direct Post with a provider publication ID.",
+      "The system was implemented and tested end to end using GitHub Actions, Remotion, Supabase, Meta publishing integrations, and the existing TikTok scheduler. The workflow preserves platform-specific creative, idempotent job handling, creator approval, validation, and terminal publication-state checks."
+    ],
+    "rawScreenshots": [
+      "/images/portfolio/raw/blog-to-social-desktop.png",
+      "/images/portfolio/raw/blog-to-social-tablet.png",
+      "/images/portfolio/raw/blog-to-social-mobile.png"
+    ],
+    "coverImage": "/images/portfolio/blog-to-social-cover.webp"
+  }
+]

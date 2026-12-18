@@ -1,0 +1,125 @@
+{
+  "regions": [
+    {
+      "id": "header",
+      "kind": "chrome",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 81
+      },
+      "note": "shared shipped sticky glass header: real wordmark /images/brand/web-growth-logo.webp (owner decision), nav with Case Studies + Pricing, gold Start a Review CTA, reused verbatim from homepage/services/AI-Setup rebuild"
+    },
+    {
+      "id": "hero-text",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 108,
+        "y": 130,
+        "w": 480,
+        "h": 532
+      },
+      "note": "left hero column: kicker pill, H1 'Transparent Website and Business AI Pricing Without Hidden Lock-In.' with gold-silk spans, lead paragraph, primary 'Book a Scope & AI Review' + secondary 'Compare Packages' CTAs, three trust checks (Fixed Scope Before Build / Zero AI API Markup / Realistic 2 to 8 Week Delivery). Comp kicker pill prints debug prefix 'MOCKUP 04/14 /'; owner precedent (mock badges and inspector chrome are not product UI) governs: build renders the pill with 'TRANSPARENT PRICING' only"
+    },
+    {
+      "id": "hero-scope-studio",
+      "kind": "chrome",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 656,
+        "y": 212,
+        "w": 628,
+        "h": 326
+      },
+      "note": "right glass panel 'Interactive Scope & Investment Studio': small WebGL orb, 'Live Estimate' badge, subtitle line, four website build tier buttons (AI Only / Foundation / Growth selected / Platform), two add-on rows with Included and Optional chips, 'ESTIMATED STARTING SCORE' row with gold 'Confirm Exact Scope' CTA and typical timeline line; interactive client island, code-drawn"
+    },
+    {
+      "id": "starting-tiers",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 112,
+        "y": 920,
+        "w": 1216,
+        "h": 680
+      },
+      "note": "eyebrow 'CLEAR STARTING TIERS', H2 'Website Builds, AI Setup, and Ongoing Care', right-aligned track filter pill group (All Tracks selected / Website Builds / AI Setup & Automation / Audits & Monthly Care), 'Website Builds' label with '2 to 8 Weeks Delivery' note, then three package cards: Foundation 'From $1,500', Growth 'From $3,500' with Most Popular badge, Platform 'From $6,500'; each card carries kind label, price, description, timeline line, three bullets, quote CTA button"
+    },
+    {
+      "id": "ai-setup-tiers",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 112,
+        "y": 1632,
+        "w": 1216,
+        "h": 330
+      },
+      "note": "'AI Setup and Automation' label with 'Client Owns All API Accounts' note, then three service cards: 'Website & AI Readiness Audit' (kicker ENTRY DIAGNOSTIC, Low-Friction Entry Scope), 'Starter Single-Workflow AI Setup' (kicker FIRST-TIME AI ADOPTERS, 1 to 2 Weeks meta), 'Connected Website + AI System' (kicker UNIFIED STACK, Custom Fixed Scope); each with description, meta row, CTA button (Request Readiness Audit / Explore AI Setup gold / Scope Connected System)"
+    },
+    {
+      "id": "audits-care",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 112,
+        "y": 2032,
+        "w": 1216,
+        "h": 270
+      },
+      "note": "'Audits and Monthly Care' label with 'No Long-Term Lock-In' note, then two wide recurring-care cards: 'Monthly Website Maintenance & Support' (kicker ONGOING CARE, meta links View Maintenance Service / Read Maintenance Guide) and 'Technical SEO Retainer' (kicker SEARCH GROWTH, meta links View SEO Service / Read Monthly SEO Case Guide)"
+    },
+    {
+      "id": "value-comparison",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 112,
+        "y": 2512,
+        "w": 1216,
+        "h": 516
+      },
+      "note": "eyebrow 'VALUE COMPARISON', H2 'Cheap Template + Disconnected Tools vs. Web Growth Connected System', right-aligned stack toggle pills (Template Stack / 50/50 Split selected / Web Growth System), drag-compare panel with pill 'Cheaper Template = Disconnected Tools', three limitation columns (Bloated Page Builders / Manual Copy-Paste / 100% Ownership) split by a center handle, caption line about costs of lost sales and rebuilds"
+    },
+    {
+      "id": "pricing-faq",
+      "kind": "text",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 304,
+        "y": 3240,
+        "w": 832,
+        "h": 484
+      },
+      "note": "centered FAQ: eyebrow 'PRICING & OWNERSHIP FAQ', H2 'Clear Answers on Timelines, Billing, and Ownership', four-item single-open accordion; first item open showing the timelines answer, others collapsed with plus icons (API costs, code/domain/workflow ownership, no ranking guarantees)"
+    },
+    {
+      "id": "footer",
+      "kind": "chrome",
+      "codeDrawn": true,
+      "pixelBox": {
+        "x": 0,
+        "y": 3856,
+        "w": 1440,
+        "h": 244
+      },
+      "note": "shared shipped footer: brand column with wordmark, description, contact lines; SERVICES / FREE TOOLS / REGIONS & GUIDES / COMPANY link columns; legal row with copyright, Privacy, Terms, Editorial, Disclaimer and the footer-only Client Dashboard link"
+    },
+    {
+      "id": "ambient-bg",
+      "kind": "chrome",
+      "codeDrawn": true,
+      "container": true,
+      "pixelBox": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 4232
+      },
+      "note": "single fixed WebGL2 ambient silk-shader canvas plus film grain, shared site-wide with homepage/services/AI-Setup, code-drawn at runtime"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Portfolio card proof - all seven real projects as card backgrounds</title>
+<style>
+  :root {
+    --obsidian: #05070A;
+    --navy: #0A0F18;
+    --gold: #B89B62;
+    --gold-light: #DEC48E;
+    --ink: #F4F6F9;
+    --ink-2: #A9B4C6;
+  }
+  body {
+    margin: 0;
+    background: var(--obsidian);
+    font-family: Inter, system-ui, sans-serif;
+    padding: 40px;
+  }
+  h1 {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 389px);
+    gap: 24px;
+    justify-content: center;
+  }
+  .card {
+    position: relative;
+    width: 389px;
+    min-height: 470px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid rgba(184, 155, 98, 0.28);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    isolation: isolate;
+  }
+  .card .bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+  }
+  .card .scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgba(5, 7, 10, 0.5) 0%,
+      rgba(5, 7, 10, 0.68) 42%,
+      rgba(5, 7, 10, 0.95) 78%,
+      rgba(5, 7, 10, 0.99) 100%
+    );
+    z-index: -1;
+  }
+  .body { padding: 20px; }
+  .urlbar {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.02em;
+    color: var(--ink-2);
+    background: rgba(10, 15, 24, 0.78);
+    border: 1px solid rgba(244, 246, 249, 0.12);
+    border-radius: 8px;
+    padding: 5px 9px;
+    display: inline-block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-bottom: 12px;
+  }
+  .badge {
+    display: inline-block;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--gold-light);
+    border: 1px solid rgba(184, 155, 98, 0.45);
+    border-radius: 999px;
+    padding: 4px 10px;
+    margin-bottom: 10px;
+    background: rgba(5, 7, 10, 0.66);
+  }
+  h2 {
+    margin: 0 0 8px;
+    color: var(--ink);
+    font-size: 20px;
+    line-height: 1.15;
+    font-weight: 700;
+  }
+  p {
+    margin: 0 0 12px;
+    color: var(--ink-2);
+    font-size: 13px;
+    line-height: 1.55;
+  }
+  a {
+    color: var(--gold-light);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .src {
+    margin: 26px auto 0;
+    max-width: 1240px;
+    color: var(--ink-2);
+    font-size: 12px;
+    line-height: 1.7;
+  }
+  .src code { color: var(--gold-light); }
+</style>
+</head>
+<body>
+<h1>All seven portfolio cards with real project views as backgrounds</h1>
+<div class="grid">
+  <article class="card">
+    <div class="bg" style="background-image: url('../../../public/images/portfolio/jluxe-cover.webp')"></div>
+    <div class="scrim"></div>
+    <div class="body">
+      <span class="urlbar">jluxemedicalaesthetics.com</span><br />
+      <span class="badge">CLIENT BUILD</span>
+      <h2>J Luxe Medical Aesthetics</h2>
+      <p>Treatment-led clinic site with a premium trust presentation and a clearer booking path.</p>
+      <a href="#">Read case study -&gt;</a>
+    </div>
+  </article>
+  <article class="card">
+    <div class="bg" style="background-image: url('../../../public/images/portfolio/nouncompass-cover.webp')"></div>
+    <div class="scrim"></div>
+    <div class="body">
+      <span class="urlbar">nouncompass.me</span><br />
+      <span class="badge">IN-HOUSE PLATFORM</span>
+      <h2>NOUN Compass</h2>
+      <p>Independent course-material search, study tools and CGPA guides built for NOUN students.</p>
+      <a href="#">Visit platform -&gt;</a>
+    </div>
+  </article>
+  <article class="card">
+    <div class="bg" style="background-image: url('../../../public/images/portfolio/blog-to-social-cover.webp')"></div>
+    <div class="scrim"></div>
+    <div class="body">
+      <span class="urlbar">webgrowth.info/blog/how-we-automate-blog-to-social-content</span><br />
+      <span class="badge">AI &amp; AUTOMATION</span>
+      <h2>Blog-to-Social Automation Engine</h2>
+      <p>One blog post rendered into Facebook, Instagram and TikTok content automatically, with human approval before publish.</p>
+      <a href="#">Read workflow guide -&gt;</a>
+    </div>
+  </article>
+  <article class="card">
+    <div class="bg" style="background-image: url('../../../public/images/portfolio/tlc-interiors-cover.webp')"></div>
+    <div class="scrim"></div>
+    <div class="body">
+      <span class="urlbar">tlc-interiors-limited.vercel.app</span><br />
+      <span class="badge">CONCEPT PREVIEW</span>
+      <h2>TLC Interiors Limited</h2>
+      <p>Interior fit-out company site with a project gallery and a quote request path.</p>
+      <a href="#">Open preview -&gt;</a>
+    </div>
+  </article>
+  <article class="card">
+    <div class="bg" style="background-image: url('../../../public/images/portfolio/treats-by-ann-cover.webp')"></div>
+    <div class="scrim"></div>
+    <div class="body">
+      <span class="urlbar">treats-by-ann.vercel.app</span><br />
+      <span class="badge">CONCEPT PREVIEW</span>
+      <h2>Treats by Ann</h2>
+      <p>Home bakery storefront with a menu, order flow and brand-led presentation.</p>
+      <a href="#">Open preview -&gt;</a>
+    </div>
+  </article>
+  <article class="card">
+    <div class="bg" style="background-image: url('../../../public/images/portfolio/i-fitness-cover.webp')"></div>
+    <div class="scrim"></div>
+    <div class="body">
+      <span class="urlbar">i-fitness-preview.vercel.app</span><br />
+      <span class="badge">CONCEPT PREVIEW</span>
+      <h2>i-Fitness</h2>
+      <p>Gym and training platform preview with class schedules and membership pathways.</p>
+      <a href="#">Open preview -&gt;</a>
+    </div>
+  </article>
+  <article class="card">
+    <div class="bg" style="background-image: url('../../../public/images/portfolio/base-yield-cover.webp')"></div>
+    <div class="scrim"></div>
+    <div class="body">
+      <span class="urlbar">base-yield-eight.vercel.app</span><br />
+      <span class="badge">CONCEPT PREVIEW</span>
+      <h2>BaseYield</h2>
+      <p>Investment analytics product preview with data-led landing and sign-up flow.</p>
+      <a href="#">Open preview -&gt;</a>
+    </div>
+  </article>
+</div>
+<p class="src">
+  Every background above is a real capture of the live project, composited desktop / tablet / mobile exactly like the previous design's covers:<br />
+  <code>jluxe-cover.webp</code> <code>nouncompass-cover.webp</code> <code>blog-to-social-cover.webp</code> <code>tlc-interiors-cover.webp</code> <code>treats-by-ann-cover.webp</code> <code>i-fitness-cover.webp</code> <code>base-yield-cover.webp</code><br />
+  No generated or mock imagery is used on any card.
+</p>
+</body>
+</html>
