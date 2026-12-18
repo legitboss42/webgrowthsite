@@ -162,8 +162,10 @@ async function finishRun(runId: string, automation: WhatsAppAutomation, ctx: Wha
 async function candidateAutomations(event: WhatsAppAutomationEvent) { const filter = event.type === "NEW_MESSAGE" ? "trigger_type=in.(NEW_MESSAGE,KEYWORD)" : `trigger_type=eq.${event.type}`; const rows = await readWhatsAppRows<Record<string, unknown>>(`whatsapp_automations?status=eq.ACTIVE&${filter}&select=*&order=created_at.asc&limit=100`); return (rows || []).map(normalizeWhatsAppAutomationRow); }
 export async function dispatchWhatsAppAutomationEvent(event: WhatsAppAutomationEvent) {
   if ((event.depth || 0) > 10) return { started: 0, skipped: 1, failed: 0 }; const [ctx, automations] = await Promise.all([loadContext(event), candidateAutomations(event)]); let started = 0; let skipped = 0; let failed = 0;
+  console.log("[DEBUG-AUTO]", JSON.stringify({ event: event.type, key: event.eventKey, candidates: automations.length, contactFound: Boolean(ctx.contact), conversationFound: Boolean(ctx.conversation), ancestry: ctx.ancestry.length }));
   for (const automation of automations) {
     if (ctx.ancestry.includes(automation.id)) { skipped += 1; continue; } if (!automationMatchesEvent(automation, event, ctx)) continue;
+    console.log("[DEBUG-AUTO] matched", automation.name, automation.triggerType);
     const created = await mutateWhatsAppRest({ method: "POST", pathAndQuery: "whatsapp_automation_runs", body: { automation_id: automation.id, automation_version: automation.version, status: "QUEUED", trigger_type: automation.triggerType, trigger_event_key: event.eventKey, contact_id: ctx.contact?.id || null, conversation_id: ctx.conversation?.id || null, trigger_payload: event.payload || {}, context: ctx, next_action_index: 0 } });
     if (!created.ok) { if (created.code === POSTGRES_UNIQUE_VIOLATION) { skipped += 1; continue; } failed += 1; continue; }
     const runId = text(created.rows[0]?.id); if (!runId) { failed += 1; continue; }

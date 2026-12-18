@@ -93,7 +93,7 @@ export default function FaqSearchStudio() {
         </span>
         <button
           type="button"
-          className="font-mono text-[#DEC48E] hover:underline"
+          className="whitespace-nowrap font-mono text-[#DEC48E] hover:underline"
           onClick={toggleAllExpanded}
         >
           {allExpanded ? "Collapse All" : "Expand All"}
