@@ -193,6 +193,7 @@ async function repeatPendingQuestion(event: WhatsAppAutomationEvent): Promise<bo
         console.error("[DEBUG-AUTO] repeatPendingQuestion: send failed", text(job.id), sent.reason, JSON.stringify(sent.diagnostic || {}));
         return false;
       }
+      if (sent.messageId) await recordOutbound(ctx, { id: sent.messageId, text: question || "Please choose one of the options below:", type: "interactive" });
       await addEvent(text(job.run_id), text(job.automation_id), "question_repeated", "INFO", { reason: "customer_did_not_select", messageId: sent.messageId || null }, undefined, Number(job.action_index || 0));
       console.log("[DEBUG-AUTO] repeatPendingQuestion: re-sent choices for pending question", text(job.id), sent.messageId);
       return true;

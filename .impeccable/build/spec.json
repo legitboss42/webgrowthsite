@@ -267,6 +267,28 @@
       "surface": {
         "flat": false,
         "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 68,
+          "capHeightPx": 9.3,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5379,
+          "advTall": 0.5379,
+          "advX": null,
+          "gap": 0.1793,
+          "xRatio": 0.8045,
+          "stemW": 0.1771,
+          "contrast": 1.1525,
+          "serif": 0.7918,
+          "densTall": 0.578,
+          "densX": null,
+          "weight": 0.578
+        },
+        "widthClass": "condensed",
+        "weightClass": "bold"
       }
     },
     {
@@ -1854,6 +1876,11 @@
       "surface": {
         "flat": true,
         "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-18T15:11:07.588Z",
+        "note": "no separable lettering in the crop; size by the region box"
       }
     },
     {
@@ -3019,6 +3046,28 @@
       "surface": {
         "flat": false,
         "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 8,
+          "capHeightPx": 8.5,
+          "inkIsDark": false,
+          "allCaps": true,
+          "advance": 0.5448,
+          "advTall": 0.5448,
+          "advX": null,
+          "gap": 0.2061,
+          "xRatio": null,
+          "stemW": 0.1754,
+          "contrast": 1.0267,
+          "serif": null,
+          "densTall": 0.641,
+          "densX": null,
+          "weight": 0.641
+        },
+        "widthClass": "condensed",
+        "weightClass": "bold"
       }
     },
     {
@@ -3070,6 +3119,28 @@
       "surface": {
         "flat": false,
         "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 18,
+          "capHeightPx": 8.5,
+          "inkIsDark": false,
+          "allCaps": true,
+          "advance": 0.5896,
+          "advTall": 0.5896,
+          "advX": null,
+          "gap": 0.1769,
+          "xRatio": null,
+          "stemW": 0.1944,
+          "contrast": 1.1231,
+          "serif": null,
+          "densTall": 0.5911,
+          "densX": null,
+          "weight": 0.5911
+        },
+        "widthClass": "condensed",
+        "weightClass": "bold"
       }
     },
     {
@@ -3121,6 +3192,28 @@
       "surface": {
         "flat": false,
         "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 15,
+          "capHeightPx": 8.5,
+          "inkIsDark": false,
+          "allCaps": true,
+          "advance": 0.5891,
+          "advTall": 0.5891,
+          "advX": null,
+          "gap": 0.2062,
+          "xRatio": null,
+          "stemW": 0.1861,
+          "contrast": 1.079,
+          "serif": 0.2292,
+          "densTall": 0.6205,
+          "densX": null,
+          "weight": 0.6205
+        },
+        "widthClass": "condensed",
+        "weightClass": "bold"
       }
     },
     {
@@ -3528,6 +3621,11 @@
       "surface": {
         "flat": true,
         "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-18T15:11:08.525Z",
+        "note": "no separable lettering in the crop; size by the region box"
       }
     },
     {
