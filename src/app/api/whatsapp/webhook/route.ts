@@ -28,8 +28,10 @@ function pushBody(message: ReturnType<typeof parseWhatsAppWebhook>["messages"][n
 
 async function dispatchMessageAutomations(message: NormalizedIncomingMessage) {
   try {
+    console.log("[DEBUG] dispatchMessageAutomations called for:", message.messageId);
     if (message.interactiveReplyId) { const resumed = await resumeWhatsAppAutomationQuestion({ waId: message.waId, messageId: message.messageId, replyId: message.interactiveReplyId, replyTitle: message.interactiveReplyTitle, replyDescription: message.interactiveReplyDescription, timestamp: message.timestamp }); if (resumed.resumed > 0) return { started: resumed.resumed, skipped: 0, failed: 0 }; if ("failed" in resumed && resumed.failed) return { started: 0, skipped: 0, failed: 1 }; }
     const session = await ensureWhatsAppConversationOpenedByInbound({ waId: message.waId, messageId: message.messageId });
+    console.log("[DEBUG] Session:", { opened: session.opened, contactId: session.contactId, conversationId: session.conversationId });
     const contacts = await readWhatsAppRows<Record<string, unknown>>(`whatsapp_contacts?wa_id=eq.${encodeURIComponent(message.waId)}&select=id,created_at&limit=1`); const contact = contacts?.[0]; const contactId = session.contactId || (typeof contact?.id === "string" ? contact.id : undefined);
     let conversationId = session.conversationId;
     if (!conversationId && contactId) { const conversations = await readWhatsAppRows<Record<string, unknown>>(`whatsapp_conversations?contact_id=eq.${encodeURIComponent(contactId)}&select=id&order=last_message_at.desc&limit=1`); conversationId = typeof conversations?.[0]?.id === "string" ? conversations[0].id : undefined; }
@@ -80,7 +82,9 @@ export async function POST(request: Request) {
         },
         shouldUseSafeReply: async (message) => {
           const campaign = await recordWhatsAppCampaignInbound({ waId: message.waId, messageId: message.messageId, timestamp: message.timestamp, text: message.text }); if (campaign.optedOut || !legacyReplies) return false;
+          console.log("[DEBUG] About to dispatch automations for message:", message.messageId);
           const automation = await dispatchMessageAutomations(message);
+          console.log("[DEBUG] Automation dispatch result:", automation);
           try { await processWhatsAppAIAutomationTags({ waId: message.waId }); } catch (error) { console.error("WhatsApp AI automation bridge failed", error); }
           if (automation.started > 0) return false;
           try { const ai = await processWhatsAppAIInbound({ waId: message.waId, messageId: message.messageId, text: message.text, timestamp: message.timestamp }); if (ai.handled) return false; } catch (error) { console.error("WhatsApp AI inbound handling failed", error); }
