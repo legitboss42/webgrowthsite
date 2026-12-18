@@ -10,6 +10,8 @@ import AutomationManager from "../AutomationManager";
 import AIAutomationManager from "../AIAutomationManager";
 
 export const metadata: Metadata = { title: "WhatsApp Automations | Web Growth", robots: { index: false, follow: false } };
+export const dynamic = "force-dynamic";
+
 const AUTOMATION_SELECT = "id,name,description,status,trigger_type,trigger_config,condition_join,conditions,actions,version,created_by_member_id,updated_by_member_id,activated_at,paused_at,created_at,updated_at";
 
 async function getAutomations(): Promise<{ automations: WhatsAppAutomation[]; ready: boolean }> {
