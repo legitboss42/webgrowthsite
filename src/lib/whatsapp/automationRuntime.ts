@@ -147,7 +147,7 @@ async function executePlan(actions: WhatsAppAutomationAction[], automation: What
         const sent = await sendWhatsAppInteractiveQuestion({ to: ctx.contact.waId, question, mode: action.questionMode || "BUTTONS", choices, customerMessageTimestamp: ctx.latestInbound.timestamp, listButtonText: action.listButtonText });
         if (!sent.sent) throw new Error(sent.reason === "SERVICE_WINDOW_CLOSED" ? "The 24-hour service window is closed. Ask Question requires an open service window." : `Interactive question failed: ${sent.reason}`);
         await recordOutbound(ctx, { id: sent.messageId, text: question, type: "interactive" }); const expiresAt = new Date(Date.now() + 30 * 86400 * 1000).toISOString();
-        const job = await mutateWhatsAppRest({ method: "POST", pathAndQuery: "whatsapp_automation_jobs", body: { run_id: runId, automation_id: automation.id, status: "WAITING_INPUT", due_at: expiresAt, action_index: actionIndex, payload: { kind: "QUESTION", questionMessageId: sent.messageId, questionText: question, choices, saveAnswerTo: action.value2 || null, remainingActions: actions.slice(index + 1), context: ctx }, attempts: 0, max_attempts: 1 } }); if (!job.ok) throw new Error(job.message);
+        const job = await mutateWhatsAppRest({ method: "POST", pathAndQuery: "whatsapp_automation_jobs", body: { run_id: runId, automation_id: automation.id, status: "WAITING_INPUT", due_at: expiresAt, action_index: actionIndex, payload: { kind: "QUESTION", questionMessageId: sent.messageId, questionText: question, questionMode: action.questionMode || "BUTTONS", listButtonText: action.listButtonText || null, choices, saveAnswerTo: action.value2 || null, remainingActions: actions.slice(index + 1), context: ctx }, attempts: 0, max_attempts: 1 } }); if (!job.ok) throw new Error(job.message);
         await mutateWhatsAppRest({ method: "PATCH", pathAndQuery: `whatsapp_automation_runs?id=eq.${encodeURIComponent(runId)}`, body: { status: "WAITING", next_action_index: actionIndex + 1, updated_at: new Date().toISOString() } }); await addEvent(runId, automation.id, "question_sent", "SUCCESS", { question, mode: action.questionMode || "BUTTONS", choices, waitingFor: "customer_choice" }, undefined, actionIndex); return { status: "WAITING" };
       }
       if (action.type === "DELAY") { const dueAt = new Date(Date.now() + seconds(action.unit, action.amount) * 1000).toISOString(); const job = await mutateWhatsAppRest({ method: "POST", pathAndQuery: "whatsapp_automation_jobs", body: { run_id: runId, automation_id: automation.id, status: "PENDING", due_at: dueAt, action_index: actionIndex, payload: { remainingActions: actions.slice(index + 1), context: ctx }, attempts: 0, max_attempts: 5 } }); if (!job.ok) throw new Error(job.message); await mutateWhatsAppRest({ method: "PATCH", pathAndQuery: `whatsapp_automation_runs?id=eq.${encodeURIComponent(runId)}`, body: { status: "WAITING", next_action_index: actionIndex + 1, updated_at: new Date().toISOString() } }); await addEvent(runId, automation.id, "delay_scheduled", "SUCCESS", { dueAt, amount: action.amount, unit: action.unit }, undefined, actionIndex); return { status: "WAITING" }; }
@@ -178,10 +178,16 @@ async function repeatPendingQuestion(event: WhatsAppAutomationEvent): Promise<bo
     const choices = Array.isArray(payload.choices) ? payload.choices as WhatsAppAutomationQuestionOption[] : [];
     if (!choices.length) continue;
     const question = resolveWhatsAppAutomationText(typeof payload.questionText === "string" ? payload.questionText : "", ctx);
+    const mode = payload.questionMode === "LIST" || payload.questionMode === "BUTTONS" ? payload.questionMode : "LIST";
+    const listButtonText = typeof payload.listButtonText === "string" ? payload.listButtonText : undefined;
     try {
-      await sendWhatsAppInteractiveQuestion({ to: waId, question: question || "Please choose one of the options below:", mode: "BUTTONS", choices, customerMessageTimestamp: typeof event.message?.timestamp === "number" ? event.message.timestamp : Math.floor(Date.now() / 1000) });
-      await addEvent(text(job.run_id), text(job.automation_id), "question_repeated", "INFO", { reason: "customer_did_not_select" }, undefined, Number(job.action_index || 0));
-      console.log("[DEBUG-AUTO] repeatPendingQuestion: re-sent choices for pending question", text(job.id));
+      const sent = await sendWhatsAppInteractiveQuestion({ to: waId, question: question || "Please choose one of the options below:", mode, choices, customerMessageTimestamp: typeof event.message?.timestamp === "number" ? event.message.timestamp : Math.floor(Date.now() / 1000), listButtonText });
+      if (!sent.sent) {
+        console.error("[DEBUG-AUTO] repeatPendingQuestion: send failed", text(job.id), sent.reason, JSON.stringify(sent.diagnostic || {}));
+        return false;
+      }
+      await addEvent(text(job.run_id), text(job.automation_id), "question_repeated", "INFO", { reason: "customer_did_not_select", messageId: sent.messageId || null }, undefined, Number(job.action_index || 0));
+      console.log("[DEBUG-AUTO] repeatPendingQuestion: re-sent choices for pending question", text(job.id), sent.messageId);
       return true;
     } catch (error) {
       console.error("[DEBUG-AUTO] repeatPendingQuestion failed:", error instanceof Error ? error.message : String(error));

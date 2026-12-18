@@ -49,6 +49,8 @@
     { "id": "eco-card-1", "kind": "chrome", "pixelBox": { "x": 525, "y": 2242, "w": 390, "h": 268 }, "note": "ecosystem card 2 surface" },
     { "id": "eco-card-2", "kind": "chrome", "pixelBox": { "x": 939, "y": 2242, "w": 390, "h": 268 }, "note": "ecosystem card 3 surface" },
     { "id": "eco-card-glow", "kind": "chrome", "pixelBox": { "x": 104, "y": 2236, "w": 1232, "h": 302 }, "note": "ambient glow band behind, between, and below the eco card row; inter-card gaps carry the section's faint radial light" },
+    { "id": "hero-left-ambient", "kind": "chrome", "pixelBox": { "x": 0, "y": 398, "w": 144, "h": 398 }, "note": "navy ambient field behind the hero left column edge; carries the CTA glow spill and the hero's vertical gradient down the page margin" },
+    { "id": "eco-ambient-band", "kind": "chrome", "pixelBox": { "x": 720, "y": 1988, "w": 720, "h": 796 }, "note": "navy ambient transition field around the right half of the ecosystem card row: divider glow above, card gradient and under-card glow below" },
     { "id": "eco-eyebrow-0", "kind": "text", "pixelBox": { "x": 137, "y": 2274, "w": 339, "h": 14 }, "note": "card 1 mono eyebrow" },
     { "id": "eco-eyebrow-1", "kind": "text", "pixelBox": { "x": 550, "y": 2274, "w": 339, "h": 14 }, "note": "card 2 mono eyebrow" },
     { "id": "eco-eyebrow-2", "kind": "text", "pixelBox": { "x": 964, "y": 2274, "w": 339, "h": 14 }, "note": "card 3 mono eyebrow" },

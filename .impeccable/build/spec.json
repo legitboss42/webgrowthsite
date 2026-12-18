@@ -1,10 +1,14 @@
 {
   "tool": "comp-spec",
   "version": 1,
-  "createdAt": "2026-12-18T14:57:47.899Z",
+  "createdAt": "2026-12-18T15:01:38.454Z",
   "comp": ".impeccable/reference/service-1440-full.png",
   "warnings": [],
-  "uncoveredInkCells": [],
+  "uncoveredInkCells": [
+    "C6",
+    "D6",
+    "E6"
+  ],
   "compSize": {
     "width": 1440,
     "height": 3976
@@ -612,6 +616,28 @@
       "surface": {
         "flat": false,
         "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 45,
+          "capHeightPx": 9.3,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5727,
+          "advTall": 0.5727,
+          "advX": 0.5727,
+          "gap": 0.1432,
+          "xRatio": 0.6909,
+          "stemW": 0.1929,
+          "contrast": 1.2211,
+          "serif": 0.999,
+          "densTall": 0.5829,
+          "densX": 0.6778,
+          "weight": 0.5829
+        },
+        "widthClass": "condensed",
+        "weightClass": "bold"
       }
     },
     {
@@ -663,6 +689,28 @@
       "surface": {
         "flat": false,
         "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 4,
+          "glyphs": 62,
+          "capHeightPx": 34.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7123,
+          "advTall": 0.7397,
+          "advX": 0.6849,
+          "gap": 0.0822,
+          "xRatio": 0.7397,
+          "stemW": 0.2042,
+          "contrast": 1.1171,
+          "serif": null,
+          "densTall": 0.6084,
+          "densX": 0.6264,
+          "weight": 0.6084
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
       }
     },
     {
@@ -714,6 +762,28 @@
       "surface": {
         "flat": false,
         "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 119,
+          "capHeightPx": 13,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6127,
+          "advTall": 0.4217,
+          "advX": 0.6134,
+          "gap": 0.1532,
+          "xRatio": 0.755,
+          "stemW": 0.1633,
+          "contrast": 0.9871,
+          "serif": 0.796,
+          "densTall": 0.544,
+          "densX": 0.5777,
+          "weight": 0.544
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
       }
     },
     {
@@ -902,6 +972,11 @@
       "surface": {
         "flat": false,
         "rules": true
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-18T15:02:05.102Z",
+        "note": "no separable lettering in the crop; size by the region box"
       }
     },
     {
@@ -1580,6 +1655,28 @@
       "surface": {
         "flat": true,
         "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 17,
+          "capHeightPx": 9.4,
+          "inkIsDark": false,
+          "allCaps": true,
+          "advance": 0.6049,
+          "advTall": 0.6049,
+          "advX": null,
+          "gap": 0.427,
+          "xRatio": null,
+          "stemW": 0.1996,
+          "contrast": 1.3535,
+          "serif": null,
+          "densTall": 0.5354,
+          "densX": null,
+          "weight": 0.5354
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium"
       }
     },
     {
@@ -2249,6 +2346,28 @@
       "surface": {
         "flat": false,
         "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 28,
+          "capHeightPx": 26.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.717,
+          "advTall": 0.7925,
+          "advX": 0.717,
+          "gap": 0.0755,
+          "xRatio": 0.717,
+          "stemW": 0.192,
+          "contrast": 1.1426,
+          "serif": 1,
+          "densTall": 0.5316,
+          "densX": 0.6234,
+          "weight": 0.5316
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
       }
     },
     {
@@ -2446,6 +2565,108 @@
       ],
       "detail": {
         "energy": 18.9963
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "hero-left-ambient",
+      "kind": "chrome",
+      "note": "navy ambient field behind the hero left column edge; carries the CTA glow spill and the hero's vertical gradient down the page margin",
+      "grid": null,
+      "box": {
+        "x": 0,
+        "y": 0.1001,
+        "w": 0.1,
+        "h": 0.1001
+      },
+      "px": {
+        "x": 0,
+        "y": 398,
+        "w": 144,
+        "h": 398
+      },
+      "aspect": 0.3618,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.9396
+        },
+        {
+          "hex": "#f8f4f4",
+          "coverage": 0.028
+        },
+        {
+          "hex": "#d5b983",
+          "coverage": 0.0233
+        },
+        {
+          "hex": "#94a0ac",
+          "coverage": 0.0063
+        },
+        {
+          "hex": "#212111",
+          "coverage": 0.0027
+        }
+      ],
+      "detail": {
+        "energy": 5.2303
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "eco-ambient-band",
+      "kind": "chrome",
+      "note": "navy ambient transition field around the right half of the ecosystem card row: divider glow above, card gradient and under-card glow below",
+      "grid": null,
+      "box": {
+        "x": 0.5,
+        "y": 0.5,
+        "w": 0.5,
+        "h": 0.2002
+      },
+      "px": {
+        "x": 720,
+        "y": 1988,
+        "w": 720,
+        "h": 796
+      },
+      "aspect": 0.9045,
+      "palette": [
+        {
+          "hex": "#08080b",
+          "coverage": 0.9829
+        },
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.0062
+        },
+        {
+          "hex": "#332a23",
+          "coverage": 0.0053
+        },
+        {
+          "hex": "#8393a3",
+          "coverage": 0.0034
+        },
+        {
+          "hex": "#4d5161",
+          "coverage": 0.0023
+        }
+      ],
+      "detail": {
+        "energy": 7.2466
       },
       "medium": "semantic",
       "plate": null,
@@ -2974,6 +3195,11 @@
       "surface": {
         "flat": true,
         "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-18T15:02:06.500Z",
+        "note": "no separable lettering in the crop; size by the region box"
       }
     },
     {
@@ -3264,6 +3490,11 @@
       "surface": {
         "flat": false,
         "rules": true
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-18T15:02:07.227Z",
+        "note": "no separable lettering in the crop; size by the region box"
       }
     },
     {
@@ -3461,368 +3692,11 @@
         "flat": false,
         "rules": false
       }
-    },
-    {
-      "id": "probe-a1",
-      "kind": "chrome",
-      "note": "probe: full A1 cell ground plus glow, diagnostic only",
-      "grid": null,
-      "box": {
-        "x": 0,
-        "y": 0.1001,
-        "w": 0.1,
-        "h": 0.1001
-      },
-      "px": {
-        "x": 0,
-        "y": 398,
-        "w": 144,
-        "h": 398
-      },
-      "aspect": 0.3618,
-      "palette": [
-        {
-          "hex": "#080808",
-          "coverage": 0.9396
-        },
-        {
-          "hex": "#f8f4f4",
-          "coverage": 0.028
-        },
-        {
-          "hex": "#d5b983",
-          "coverage": 0.0233
-        },
-        {
-          "hex": "#94a0ac",
-          "coverage": 0.0063
-        },
-        {
-          "hex": "#212111",
-          "coverage": 0.0027
-        }
-      ],
-      "detail": {
-        "energy": 5.2303
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      }
-    },
-    {
-      "id": "probe-f5",
-      "kind": "chrome",
-      "note": "probe: full F5 cell, diagnostic only",
-      "grid": null,
-      "box": {
-        "x": 0.5,
-        "y": 0.5,
-        "w": 0.1,
-        "h": 0.0998
-      },
-      "px": {
-        "x": 720,
-        "y": 1988,
-        "w": 144,
-        "h": 397
-      },
-      "aspect": 0.3627,
-      "palette": [
-        {
-          "hex": "#08080d",
-          "coverage": 0.9534
-        },
-        {
-          "hex": "#f5f5f5",
-          "coverage": 0.0274
-        },
-        {
-          "hex": "#383126",
-          "coverage": 0.0114
-        },
-        {
-          "hex": "#bbbbbf",
-          "coverage": 0.004
-        },
-        {
-          "hex": "#555765",
-          "coverage": 0.0038
-        }
-      ],
-      "detail": {
-        "energy": 7.8601
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": true,
-        "rules": true
-      }
-    },
-    {
-      "id": "probe-h5",
-      "kind": "chrome",
-      "note": "probe: full H5 cell, diagnostic only",
-      "grid": null,
-      "box": {
-        "x": 0.7,
-        "y": 0.5,
-        "w": 0.1,
-        "h": 0.0998
-      },
-      "px": {
-        "x": 1008,
-        "y": 1988,
-        "w": 144,
-        "h": 397
-      },
-      "aspect": 0.3627,
-      "palette": [
-        {
-          "hex": "#08090d",
-          "coverage": 0.9583
-        },
-        {
-          "hex": "#f5f5f5",
-          "coverage": 0.0151
-        },
-        {
-          "hex": "#33272b",
-          "coverage": 0.0127
-        },
-        {
-          "hex": "#5b6573",
-          "coverage": 0.0076
-        },
-        {
-          "hex": "#8d9aaa",
-          "coverage": 0.0062
-        }
-      ],
-      "detail": {
-        "energy": 7.6928
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      }
-    },
-    {
-      "id": "probe-c6",
-      "kind": "chrome",
-      "note": "probe: full C6 cell, diagnostic only",
-      "grid": null,
-      "box": {
-        "x": 0.2,
-        "y": 0.5998,
-        "w": 0.1,
-        "h": 0.1001
-      },
-      "px": {
-        "x": 288,
-        "y": 2385,
-        "w": 144,
-        "h": 398
-      },
-      "aspect": 0.3618,
-      "palette": [
-        {
-          "hex": "#08080b",
-          "coverage": 0.9678
-        },
-        {
-          "hex": "#f6f6f6",
-          "coverage": 0.0156
-        },
-        {
-          "hex": "#3b3729",
-          "coverage": 0.0087
-        },
-        {
-          "hex": "#786858",
-          "coverage": 0.0058
-        },
-        {
-          "hex": "#a98959",
-          "coverage": 0.0021
-        }
-      ],
-      "detail": {
-        "energy": 4.697
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      }
-    },
-    {
-      "id": "probe-d6",
-      "kind": "chrome",
-      "note": "probe: full D6 cell, diagnostic only",
-      "grid": null,
-      "box": {
-        "x": 0.3,
-        "y": 0.5998,
-        "w": 0.1,
-        "h": 0.1001
-      },
-      "px": {
-        "x": 432,
-        "y": 2385,
-        "w": 144,
-        "h": 398
-      },
-      "aspect": 0.3618,
-      "palette": [
-        {
-          "hex": "#08080a",
-          "coverage": 0.9604
-        },
-        {
-          "hex": "#f7f8f8",
-          "coverage": 0.0183
-        },
-        {
-          "hex": "#362b26",
-          "coverage": 0.0106
-        },
-        {
-          "hex": "#786858",
-          "coverage": 0.0078
-        },
-        {
-          "hex": "#ccd1d1",
-          "coverage": 0.0029
-        }
-      ],
-      "detail": {
-        "energy": 6.1842
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      }
-    },
-    {
-      "id": "probe-e6",
-      "kind": "chrome",
-      "note": "probe: full E6 cell, diagnostic only",
-      "grid": null,
-      "box": {
-        "x": 0.4,
-        "y": 0.5998,
-        "w": 0.1,
-        "h": 0.1001
-      },
-      "px": {
-        "x": 576,
-        "y": 2385,
-        "w": 144,
-        "h": 398
-      },
-      "aspect": 0.3618,
-      "palette": [
-        {
-          "hex": "#08080c",
-          "coverage": 0.9561
-        },
-        {
-          "hex": "#f8f8f8",
-          "coverage": 0.0175
-        },
-        {
-          "hex": "#505c6a",
-          "coverage": 0.0093
-        },
-        {
-          "hex": "#766654",
-          "coverage": 0.009
-        },
-        {
-          "hex": "#383828",
-          "coverage": 0.008
-        }
-      ],
-      "detail": {
-        "energy": 9.1104
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      }
-    },
-    {
-      "id": "probe-f6",
-      "kind": "chrome",
-      "note": "probe: full F6 cell, diagnostic only",
-      "grid": null,
-      "box": {
-        "x": 0.5,
-        "y": 0.5998,
-        "w": 0.1,
-        "h": 0.1001
-      },
-      "px": {
-        "x": 720,
-        "y": 2385,
-        "w": 144,
-        "h": 398
-      },
-      "aspect": 0.3618,
-      "palette": [
-        {
-          "hex": "#08080a",
-          "coverage": 0.9611
-        },
-        {
-          "hex": "#f7f7f7",
-          "coverage": 0.016
-        },
-        {
-          "hex": "#35342b",
-          "coverage": 0.0093
-        },
-        {
-          "hex": "#786848",
-          "coverage": 0.0077
-        },
-        {
-          "hex": "#4a515b",
-          "coverage": 0.0061
-        }
-      ],
-      "detail": {
-        "energy": 7.4039
-      },
-      "medium": "semantic",
-      "plate": null,
-      "text": null,
-      "surface": {
-        "flat": false,
-        "rules": false
-      }
     }
   ],
   "compSha256": "52843cd6a4d05ddeb934aa80ff0a66e0406ce5adcb86ff99e0602faa574c67f3",
   "regionsSource": {
-    "path": "/tmp/opencode/full-plus-probe.json",
-    "sha256": "e2dd360d707ae0a8dab2259911f33ef7b4f30e117009c971dab9cc48af94be47"
+    "path": ".impeccable/build/regions.json",
+    "sha256": "f961d03907bea996d76f5e86847897a6d7b1480fa6ac07cbd86d59c3109c8d5b"
   }
 }
