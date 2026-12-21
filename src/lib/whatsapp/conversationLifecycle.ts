@@ -178,7 +178,16 @@ export async function ensureWhatsAppConversationOpenedByInbound(input: {
     `whatsapp_messages?conversation_id=eq.${encodeURIComponent(conversationId)}&message_timestamp=lt.${encodeURIComponent(myTimestamp)}&select=id&limit=1`,
   );
   const firstMessageOpenedSession = Boolean(earlier && earlier.length === 0);
+  // Idempotency guard: two same-second messages processed in parallel can both see
+  // "no earlier message". Before opening, confirm no FIRST_CUSTOMER_MESSAGE open was
+  // already recorded for this conversation, so the welcome fires at most once.
   if (firstMessageOpenedSession) {
+    const alreadyOpened = await readWhatsAppRows<Record<string, unknown>>(
+      `whatsapp_team_activity?conversation_id=eq.${encodeURIComponent(conversationId)}&event_type=eq.conversation_opened&select=id&limit=1`,
+    );
+    if (alreadyOpened && alreadyOpened.length > 0) {
+      return { opened: false, contactId, conversationId };
+    }
     await recordConversationActivity({
       conversationId,
       eventType: "conversation_opened",
