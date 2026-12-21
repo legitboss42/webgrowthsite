@@ -64,6 +64,9 @@ export function buildPageMetadata({
   };
 }
 
+// Emits the WebPage node for a route. Historical name: despite the name this
+// returns @type WebPage, not Service. Service routes attach a real Service
+// node via buildServiceSchema below.
 export function buildProfessionalServiceSchema(path: string, description: string) {
   const pageUrl = absoluteUrl(path);
   return {
@@ -80,6 +83,36 @@ export function buildProfessionalServiceSchema(path: string, description: string
       "@type": "ImageObject",
       url: absoluteUrl(DEFAULT_OG_IMAGE),
     },
+  };
+}
+
+export function buildServiceSchema({
+  path,
+  name,
+  description,
+  serviceType,
+}: {
+  path: string;
+  name: string;
+  description: string;
+  serviceType: string;
+}) {
+  const pageUrl = absoluteUrl(path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${pageUrl}#service`,
+    name,
+    description,
+    url: pageUrl,
+    serviceType,
+    provider: {
+      "@id": `${SITE_URL}#professional-service`,
+    },
+    areaServed: [
+      { "@type": "Country", name: "Nigeria" },
+      { "@type": "Country", name: "United Kingdom" },
+    ],
   };
 }
 

@@ -96,7 +96,7 @@ const priorityPages = [
   },
   {
     name: "Business Website Design",
-    file: "src/app/services/business-website-design/page.tsx",
+    file: "src/app/services/[slug]/page.tsx",
     title: "Business Website Design Service | Web Growth",
     description:
       "Get a fast, professional business website built to explain your offer clearly, create trust, and turn visitors into enquiries, bookings, or sales.",
@@ -119,7 +119,7 @@ const priorityPages = [
   },
   {
     name: "Website Redesign",
-    file: "src/app/services/website-redesign/page.tsx",
+    file: "src/app/services/[slug]/page.tsx",
     title: "Website Redesign Service in Nigeria | Web Growth",
     description:
       "Redesign your outdated business website into a faster, clearer, conversion-focused site built to improve trust, user experience, and enquiries.",
@@ -462,9 +462,11 @@ async function main() {
     ensureExcludes(source, '"@type":"Review"', `${page.name} fake schema`);
     ensureExcludes(source, "streetAddress", `${page.name} fake address schema`);
 
-    // The approved homepage comp (2026-12-14) mandates FAQPage schema for its
-    // comp-reviewed FAQ section; every other priority page stays prohibited.
-    if (source.includes("buildFaqSchema(") && page.path !== "/") {
+    // The approved homepage comp (2026-12-14) mandates FAQPage schema for
+    // its comp-reviewed FAQ section, and the approved service detail comp
+    // (2026-12-18, mockup 09) mandates a service-specific FAQPage on each
+    // designed service route; every other priority page stays prohibited.
+    if (source.includes("buildFaqSchema(") && !page.path.startsWith("/services/")) {
       fail(`${page.name}: FAQPage JSON-LD must not be emitted`);
     }
   }

@@ -1335,6 +1335,12 @@
       "reason": "Legacy service slug"
     },
     {
+      "path": "/services/[slug]/",
+      "status": "NOINDEX",
+      "sitemap": false,
+      "reason": "Dynamic service detail route template; concrete service routes are governed individually"
+    },
+    {
       "path": "/services/website-maintenance/",
       "status": "INDEX",
       "sitemap": true,

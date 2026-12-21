@@ -5,6 +5,8 @@ import DiagnosticStudio from "@/components/services/DiagnosticStudio";
    island whose first paint is also server rendered (preset 0, the frozen
    comp state). Copy is verbatim from the comp; height is content driven
    (padding plus content), never viewport units. */
+import Link from "next/link";
+
 export default function ServicesHero() {
   return (
     <section className="relative pb-20 pt-12 lg:pb-24 lg:pt-16">
@@ -37,12 +39,12 @@ export default function ServicesHero() {
               >
                 Request a Website and AI Review
               </a>
-              <a
+              <Link
                 href="/services/ai-setup-for-businesses/"
                 className="btn-glass inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3.5 text-center text-sm font-semibold"
               >
                 Explore AI Setup Flagship
-              </a>
+              </Link>
             </div>
 
             <div className="grid grid-cols-2 gap-3 border-t border-[#B89B62]/20 pt-5 text-xs text-[#A9B4C6]">

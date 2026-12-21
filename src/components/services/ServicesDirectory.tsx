@@ -275,12 +275,12 @@ export default function ServicesDirectory() {
                   </div>
                 </div>
                 <div className="flex flex-col justify-center gap-3 lg:col-span-4">
-                  <a
+                  <Link
                     href="/services/ai-setup-for-businesses/"
                     className="btn-gold inline-flex items-center justify-center rounded-xl px-6 py-4 text-center text-sm font-semibold"
                   >
                     Explore service -&gt;
-                  </a>
+                  </Link>
                   <span className="text-center font-mono text-[10.5px] text-[#A9B4C6]">
                     100% owned inside your private accounts
                   </span>
@@ -370,12 +370,12 @@ export default function ServicesDirectory() {
                     </ul>
                   </div>
                   <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/[0.07] pt-3">
-                    <a
+                    <Link
                       href="/services/website-maintenance/"
                       className="font-mono text-xs text-[#DEC48E] hover:underline"
                     >
                       Explore service -&gt;
-                    </a>
+                    </Link>
                     <Link
                       href="/blog/small-business-website-maintenance-plan/"
                       className="font-mono text-[10.5px] text-[#A9B4C6] hover:text-[#F4F6F9]"
