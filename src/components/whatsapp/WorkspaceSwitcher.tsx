@@ -41,8 +41,8 @@ export default function WorkspaceSwitcher({ currentWorkspaceId, workspaces, plat
           {workspaces.map((workspace) => {
             const current = workspace.id === currentWorkspaceId;
             return (
-              <button key={workspace.id} type="button" disabled={busy || current || workspace.status === "SUSPENDED"} onClick={() => void changeWorkspace(workspace.id)} className={`flex w-full items-center gap-2 rounded-lg px-2.5 py-2 text-left text-xs transition ${current ? "bg-[#103420] text-[#6ee59c]" : "text-white/72 hover:bg-white/[.055] hover:text-white"} disabled:cursor-default disabled:opacity-70`}>
-                <span className={`h-2 w-2 flex-none rounded-full ${current ? "bg-[#22c55e]" : "bg-white/20"}`} />
+              <button key={workspace.id} type="button" disabled={busy || current || workspace.status === "SUSPENDED"} onClick={() => void changeWorkspace(workspace.id)} className={`flex w-full items-center gap-2 rounded-lg px-2.5 py-2 text-left text-xs transition ${current ? "bg-[#16273D] text-[#DEC48E]" : "text-white/72 hover:bg-white/[.055] hover:text-white"} disabled:cursor-default disabled:opacity-70`}>
+                <span className={`h-2 w-2 flex-none rounded-full ${current ? "bg-[#B89B62]" : "bg-white/20"}`} />
                 <span className="min-w-0 flex-1 truncate">{workspace.name}</span>
                 {current ? <span className="text-[0.55rem] font-semibold uppercase tracking-[.1em]">Current</span> : null}
               </button>
