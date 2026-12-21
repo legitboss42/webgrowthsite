@@ -33,6 +33,36 @@ function customFields(value: unknown) { const raw = object(value); const result:
 function seconds(unit: string | undefined, amount: number | undefined) { const multiplier = unit === "DAYS" ? 86400 : unit === "HOURS" ? 3600 : 60; return Math.max(1, Number(amount) || 1) * multiplier; }
 function sameWaId(left: string, right: string) { return left.replace(/^\+/, "") === right.replace(/^\+/, ""); }
 
+/**
+ * Decide which pending ASK_QUESTION job (if any) should be re-sent for an inbound
+ * message. Pure so the repeat-until-selected logic is unit-testable without a DB.
+ *
+ * Picks the MOST RECENT eligible job, never the oldest: stale WAITING_INPUT jobs from
+ * earlier conversations must not resurrect and re-send an ancient question on every new
+ * message (the duplicate-question bug). A job is eligible when it belongs to this waId,
+ * is a QUESTION with choices, and was created strictly before the inbound message — a job
+ * created at/after the message is the one that message just triggered, so re-sending it
+ * would double-send on first contact.
+ */
+export function resolveRepeatableQuestionJob(jobs: Record<string, unknown>[] | null | undefined, waId: string, messageAtMs: number): Record<string, unknown> | null {
+  let best: Record<string, unknown> | null = null;
+  let bestCreatedAt = Number.NEGATIVE_INFINITY;
+  for (const job of jobs || []) {
+    const payload = object(job.payload); if (payload.kind !== "QUESTION") continue;
+    const ctx = payload.context as WhatsAppAutomationRuntimeContext;
+    if (!ctx?.contact?.waId || !sameWaId(ctx.contact.waId, waId)) continue;
+    const choices = Array.isArray(payload.choices) ? payload.choices : [];
+    if (!choices.length) continue;
+    const jobCreatedAt = typeof job.created_at === "string" ? Date.parse(job.created_at) : Number.NaN;
+    if (!Number.isFinite(jobCreatedAt)) continue;
+    // Only repeat for questions that were already waiting when this message arrived. A job
+    // created at/after the message is the one this message just triggered, so skip it.
+    if (jobCreatedAt >= messageAtMs) continue;
+    if (jobCreatedAt > bestCreatedAt) { best = job; bestCreatedAt = jobCreatedAt; }
+  }
+  return best;
+}
+
 export function createWhatsAppAutomationEventId() { return randomUUID(); }
 export function hashWhatsAppAutomationPayload(value: unknown) { return createHash("sha256").update(JSON.stringify(value ?? null)).digest("hex"); }
 export function secureAutomationSecretEqual(left: string, right: string) { if (!left || !right) return false; const a = Buffer.from(left); const b = Buffer.from(right); return a.length === b.length && timingSafeEqual(a, b); }
@@ -153,6 +183,9 @@ async function executePlan(actions: WhatsAppAutomationAction[], automation: What
         const sent = await sendWhatsAppInteractiveQuestion({ to: ctx.contact.waId, question, mode: action.questionMode || "BUTTONS", choices, customerMessageTimestamp: ctx.latestInbound.timestamp, listButtonText: action.listButtonText });
         if (!sent.sent) throw new Error(sent.reason === "SERVICE_WINDOW_CLOSED" ? "The 24-hour service window is closed. Ask Question requires an open service window." : `Interactive question failed: ${sent.reason}`);
         await recordOutbound(ctx, { id: sent.messageId, text: question, type: "interactive" }); const expiresAt = new Date(Date.now() + 30 * 86400 * 1000).toISOString();
+        // Supersede any earlier pending question for this contact so stale WAITING_INPUT jobs
+        // from prior conversations can never accumulate and re-send an old question.
+        await cancelStaleQuestionJobs(ctx.contact.waId, runId);
         const job = await mutateWhatsAppRest({ method: "POST", pathAndQuery: "whatsapp_automation_jobs", body: { run_id: runId, automation_id: automation.id, status: "WAITING_INPUT", due_at: expiresAt, action_index: actionIndex, payload: { kind: "QUESTION", questionMessageId: sent.messageId, questionText: question, questionMode: action.questionMode || "BUTTONS", listButtonText: action.listButtonText || null, choices, saveAnswerTo: action.value2 || null, remainingActions: actions.slice(index + 1), context: ctx }, attempts: 0, max_attempts: 1 } }); if (!job.ok) throw new Error(job.message);
         await mutateWhatsAppRest({ method: "PATCH", pathAndQuery: `whatsapp_automation_runs?id=eq.${encodeURIComponent(runId)}`, body: { status: "WAITING", next_action_index: actionIndex + 1, updated_at: new Date().toISOString() } }); await addEvent(runId, automation.id, "question_sent", "SUCCESS", { question, mode: action.questionMode || "BUTTONS", choices, waitingFor: "customer_choice" }, undefined, actionIndex); return { status: "WAITING" };
       }
@@ -168,6 +201,25 @@ async function finishRun(runId: string, automation: WhatsAppAutomation, ctx: Wha
 async function candidateAutomations(event: WhatsAppAutomationEvent) { const filter = event.type === "NEW_MESSAGE" ? "trigger_type=in.(NEW_MESSAGE,KEYWORD)" : `trigger_type=eq.${event.type}`; const rows = await readWhatsAppRows<Record<string, unknown>>(`whatsapp_automations?status=eq.ACTIVE&${filter}&select=*&order=created_at.asc&limit=100`); return (rows || []).map(normalizeWhatsAppAutomationRow); }
 
 /**
+ * Cancel every WAITING_INPUT QUESTION job for a contact except the one just created for
+ * `keepRunId`. Without this, jobs from old conversations linger forever (due_at is 30 days
+ * out) and repeatPendingQuestion can resurrect them. Best-effort: a failure here must not
+ * block sending the new question.
+ */
+async function cancelStaleQuestionJobs(waId: string, keepRunId: string) {
+  try {
+    const jobs = await readWhatsAppRows<Record<string, unknown>>("whatsapp_automation_jobs?status=eq.WAITING_INPUT&select=id,payload&limit=200");
+    for (const job of jobs || []) {
+      const payload = object(job.payload); if (payload.kind !== "QUESTION") continue;
+      const jobCtx = payload.context as WhatsAppAutomationRuntimeContext;
+      if (!jobCtx?.contact?.waId || !sameWaId(jobCtx.contact.waId, waId)) continue;
+      if (text(job.run_id) === keepRunId) continue;
+      await mutateWhatsAppRest({ method: "PATCH", pathAndQuery: `whatsapp_automation_jobs?id=eq.${encodeURIComponent(text(job.id))}&status=eq.WAITING_INPUT`, body: { status: "CANCELLED", completed_at: new Date().toISOString(), updated_at: new Date().toISOString() } });
+    }
+  } catch (error) { console.error("[DEBUG-AUTO] cancelStaleQuestionJobs failed:", error instanceof Error ? error.message : String(error)); }
+}
+
+/**
  * Repeat-until-selected: when a customer sends free text while an ASK_QUESTION job
  * is still WAITING_INPUT for them, re-send the same question + choices instead of
  * letting the question lapse. Returns true when a question was re-sent (so the caller
@@ -181,15 +233,12 @@ async function repeatPendingQuestion(event: WhatsAppAutomationEvent): Promise<bo
   // at/after this message, it's the opening message that triggered the question — not a
   // customer reply to an existing question — so we must NOT repeat in that case.
   const messageAt = typeof event.message?.timestamp === "number" ? event.message.timestamp * 1000 : Date.now();
-  for (const job of jobs || []) {
-    const payload = object(job.payload); if (payload.kind !== "QUESTION") continue;
+  const job = resolveRepeatableQuestionJob(jobs, waId, messageAt);
+  if (!job) return false;
+  {
+    const payload = object(job.payload);
     const ctx = payload.context as WhatsAppAutomationRuntimeContext;
-    if (!ctx?.contact?.waId || !sameWaId(ctx.contact.waId, waId)) continue;
-    // Only repeat for questions that were already waiting when this message arrived.
-    const jobCreatedAt = typeof job.created_at === "string" ? Date.parse(job.created_at) : Number.NaN;
-    if (Number.isFinite(jobCreatedAt) && jobCreatedAt >= messageAt - 1000) continue;
     const choices = Array.isArray(payload.choices) ? payload.choices as WhatsAppAutomationQuestionOption[] : [];
-    if (!choices.length) continue;
     const question = resolveWhatsAppAutomationText(typeof payload.questionText === "string" ? payload.questionText : "", ctx);
     const mode = payload.questionMode === "LIST" || payload.questionMode === "BUTTONS" ? payload.questionMode : "LIST";
     const listButtonText = typeof payload.listButtonText === "string" ? payload.listButtonText : undefined;
@@ -208,7 +257,6 @@ async function repeatPendingQuestion(event: WhatsAppAutomationEvent): Promise<bo
       return false;
     }
   }
-  return false;
 }
 
 export async function dispatchWhatsAppAutomationEvent(event: WhatsAppAutomationEvent) {

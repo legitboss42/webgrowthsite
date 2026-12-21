@@ -3,6 +3,7 @@ import test from "node:test";
 import {
   evaluateWhatsAppAutomationCondition,
   hashWhatsAppAutomationPayload,
+  resolveRepeatableQuestionJob,
   resolveWhatsAppAutomationText,
   secureAutomationSecretEqual,
 } from "./automationRuntime";
@@ -82,3 +83,64 @@ test("payload hashes are deterministic and processor-secret compare is exact", (
   assert.equal(secureAutomationSecretEqual("abc", "abcd"), false);
   assert.equal(secureAutomationSecretEqual("abc", "abd"), false);
 });
+
+function questionJob(id: string, waId: string, createdAt: string) {
+  return {
+    id,
+    status: "WAITING_INPUT",
+    created_at: createdAt,
+    run_id: `run-${id}`,
+    automation_id: `auto-${id}`,
+    action_index: 0,
+    payload: {
+      kind: "QUESTION",
+      questionText: "What would you like help with today?",
+      questionMode: "LIST",
+      choices: [{ id: "website", title: "Business website" }],
+      context: { contact: { waId }, ancestry: [], depth: 0 },
+    },
+  };
+}
+
+test("resolveRepeatableQuestionJob picks the MOST RECENT pending question, not the oldest", () => {
+  // Reproduces the duplicate-send bug: a stale Dec-18 job plus today's job both exist.
+  // The resolver must return today's (newest) job so we never re-send an ancient question.
+  const jobs = [
+    questionJob("old-dec18", "2348067089087", "2026-12-18T15:23:02.941815+00:00"),
+    questionJob("new-today", "2348067089087", "2026-12-21T10:22:19.920838+00:00"),
+  ];
+  const picked = resolveRepeatableQuestionJob(jobs as any, "2348067089087", Date.parse("2026-12-21T10:22:20+00:00"));
+  assert.equal(picked?.id, "new-today");
+});
+
+test("resolveRepeatableQuestionJob ignores jobs for a different waId", () => {
+  const jobs = [questionJob("other-contact", "2349999999999", "2026-12-21T10:00:00+00:00")];
+  const picked = resolveRepeatableQuestionJob(jobs as any, "2348067089087", Date.parse("2026-12-21T10:22:20+00:00"));
+  assert.equal(picked, null);
+});
+
+test("resolveRepeatableQuestionJob does not repeat the opening message that triggered the question", () => {
+  // The question job was created AFTER the inbound message arrived, so that message is the
+  // one that OPENED the conversation — repeating it would double-send on first contact.
+  const jobs = [questionJob("just-created", "2348067089087", "2026-12-21T10:22:19+00:00")];
+  const messageAt = Date.parse("2026-12-21T10:22:14+00:00"); // inbound arrived before job creation
+  const picked = resolveRepeatableQuestionJob(jobs as any, "2348067089087", messageAt);
+  assert.equal(picked, null);
+});
+
+test("resolveRepeatableQuestionJob repeats when the question predates the message by more than the grace window", () => {
+  // A genuine reply to an already-waiting question: job created well before the message.
+  const jobs = [questionJob("waiting", "2348067089087", "2026-12-21T10:00:00+00:00")];
+  const messageAt = Date.parse("2026-12-21T10:22:14+00:00");
+  const picked = resolveRepeatableQuestionJob(jobs as any, "2348067089087", messageAt);
+  assert.equal(picked?.id, "waiting");
+});
+
+test("resolveRepeatableQuestionJob skips non-QUESTION and choiceless jobs", () => {
+  const delayJob = { ...questionJob("delay", "2348067089087", "2026-12-21T10:00:00+00:00"), payload: { kind: "DELAY" } };
+  const emptyQuestion = questionJob("empty", "2348067089087", "2026-12-21T10:00:00+00:00");
+  emptyQuestion.payload.choices = [];
+  const picked = resolveRepeatableQuestionJob([delayJob, emptyQuestion] as any, "2348067089087", Date.parse("2026-12-21T10:22:14+00:00"));
+  assert.equal(picked, null);
+});
+
