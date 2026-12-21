@@ -7,6 +7,7 @@ import { sendWhatsAppInteractiveQuestion } from "./interactiveQuestion";
 import { sendWhatsAppMedia, sendWhatsAppText } from "./send";
 import { downloadWhatsAppSavedReplyMedia } from "./savedReplyMedia";
 import { createSupabaseWhatsAppStore } from "./store";
+import { getWhatsAppRuntimeWorkspaceId } from "./workspaceContext";
 import { fetchWhatsAppTemplates, sendWhatsAppTemplateMessage } from "./templates";
 import { isWhatsAppBusinessHoursOpen } from "./settings";
 import { loadWhatsAppSettings } from "./settingsStore";
@@ -105,7 +106,12 @@ async function updateContactField(ctx: WhatsAppAutomationRuntimeContext, key: st
   await patchContact(ctx, { [column]: value }, automation); if (key === "email") ctx.contact.email = value; if (key === "phone") ctx.contact.phone = value; if (key === "company") ctx.contact.company = value; if (key === "display_name") ctx.contact.displayName = value; if (key === "opt_in_status") ctx.contact.optInStatus = value;
 }
 async function recordOutbound(ctx: WhatsAppAutomationRuntimeContext, input: { id: string; text?: string; type?: string; mediaId?: string; mediaMimeType?: string; mediaFilename?: string }) {
-  if (!ctx.contact) return; const config = getWhatsAppSupabaseConfig(); if (!config) return; const store = createSupabaseWhatsAppStore({ url: config.url, serviceRoleKey: config.key }); await store.recordOutbound({ messageId: input.id, waId: ctx.contact.waId, conversationId: ctx.conversation?.id, text: input.text, type: input.type || "text", timestamp: Math.floor(Date.now() / 1000), mediaId: input.mediaId, mediaMimeType: input.mediaMimeType, mediaFilename: input.mediaFilename });
+  if (!ctx.contact) return; const config = getWhatsAppSupabaseConfig(); if (!config) return;
+  // Pass the runtime workspace explicitly: automation dispatch can run outside a
+  // request whose AsyncLocalStorage workspace context is set (e.g. admin conversation
+  // status route), and whatsapp_messages.workspace_id is NOT NULL.
+  const store = createSupabaseWhatsAppStore({ url: config.url, serviceRoleKey: config.key, workspaceId: getWhatsAppRuntimeWorkspaceId() });
+  await store.recordOutbound({ messageId: input.id, waId: ctx.contact.waId, conversationId: ctx.conversation?.id, text: input.text, type: input.type || "text", timestamp: Math.floor(Date.now() / 1000), mediaId: input.mediaId, mediaMimeType: input.mediaMimeType, mediaFilename: input.mediaFilename });
 }
 
 async function executeSingle(action: WhatsAppAutomationAction, automation: WhatsAppAutomation, runId: string, ctx: WhatsAppAutomationRuntimeContext, actionIndex: number): Promise<ExecutionResult | null> {

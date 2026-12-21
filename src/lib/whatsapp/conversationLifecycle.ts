@@ -164,12 +164,20 @@ export async function ensureWhatsAppConversationOpenedByInbound(input: {
     return { opened: opened.ok && opened.changed, contactId, conversationId };
   }
 
-  const messages = await readWhatsAppRows<Record<string, unknown>>(
-    `whatsapp_messages?conversation_id=eq.${encodeURIComponent(conversationId)}&select=whatsapp_message_id&order=message_timestamp.asc&limit=2`,
+  // Concurrency-safe first-message detection: a message opens the session when no
+  // EARLIER message exists in the conversation. Checking "exactly 1 message and it is
+  // mine" fails when Meta delivers several messages in parallel webhook calls (all see
+  // >=2 rows, none opens). With the timestamp guard exactly one concurrent call wins,
+  // and later inbound messages still never re-open a session that already has history.
+  const myMessage = await readWhatsAppRows<Record<string, unknown>>(
+    `whatsapp_messages?conversation_id=eq.${encodeURIComponent(conversationId)}&whatsapp_message_id=eq.${encodeURIComponent(input.messageId)}&select=message_timestamp&limit=1`,
   );
-  const firstMessageOpenedSession = Boolean(
-    messages?.length === 1 && text(messages[0]?.whatsapp_message_id) === input.messageId,
+  const myTimestamp = text(myMessage?.[0]?.message_timestamp);
+  if (!myTimestamp) return { opened: false, contactId, conversationId };
+  const earlier = await readWhatsAppRows<Record<string, unknown>>(
+    `whatsapp_messages?conversation_id=eq.${encodeURIComponent(conversationId)}&message_timestamp=lt.${encodeURIComponent(myTimestamp)}&select=id&limit=1`,
   );
+  const firstMessageOpenedSession = Boolean(earlier && earlier.length === 0);
   if (firstMessageOpenedSession) {
     await recordConversationActivity({
       conversationId,
