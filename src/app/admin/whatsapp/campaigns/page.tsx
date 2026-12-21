@@ -15,7 +15,7 @@ const CAMPAIGN_SELECT = "id,name,description,status,segment_id,audience_snapshot
 
 export default async function WhatsAppCampaignsPage() {
   const access = await getWhatsAppWorkspaceAccess(await cookies());
-  if (!access) return <div className="flex min-h-screen items-center justify-center bg-[#050806] px-4 py-16 text-white"><div className="w-full max-w-4xl"><GoogleAdminPrompt nextPath="/admin/whatsapp/campaigns/" adminEmail={getDefaultAdminGoogleEmail()} clientId={getGoogleClientId()} googleReady={isGoogleAuthConfigured()} workspaceTeamAccess /></div></div>;
+  if (!access) return <div className="flex min-h-screen items-center justify-center bg-[#05070A] px-4 py-16 text-white"><div className="w-full max-w-4xl"><GoogleAdminPrompt nextPath="/admin/whatsapp/campaigns/" adminEmail={getDefaultAdminGoogleEmail()} clientId={getGoogleClientId()} googleReady={isGoogleAuthConfigured()} workspaceTeamAccess /></div></div>;
   if (!canWhatsAppRoleSuperviseTeam(access.role)) return <div className="p-6 text-sm text-ink-faint">Campaigns are available to Owners and Managers.</div>;
 
   const [campaignProbe, segmentProbe, campaignRows, segmentRows, liveTemplates] = await Promise.all([

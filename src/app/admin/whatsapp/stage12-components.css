@@ -2,14 +2,15 @@
    This is intentionally scoped to .wg-whatsapp-app and changes presentation only. */
 
 .wg-whatsapp-app {
-  --wg-panel: #0a1118;
-  --wg-panel-2: #0d161f;
-  --wg-panel-3: #101b24;
-  --wg-border: #1b2933;
-  --wg-border-strong: #2b3b46;
-  --wg-green: #16c65a;
-  --wg-green-dark: #0b8f45;
-  --wg-green-soft: rgba(22, 198, 90, .11);
+  --wg-panel: #0a0f18;
+  --wg-panel-2: #0d1420;
+  --wg-panel-3: #101827;
+  --wg-border: #1a2432;
+  --wg-border-strong: #2a3a52;
+  /* Legacy --wg-green names now carry the brass/navy accent contract. */
+  --wg-green: #b89b62;
+  --wg-green-dark: #8a6e38;
+  --wg-green-soft: rgba(184, 155, 98, .11);
   --wg-danger: #f87171;
   --wg-warning: #f0b95a;
   --wg-info: #5aa7f0;
@@ -31,27 +32,28 @@
   border-radius: var(--wg-radius-lg) !important;
 }
 
-/* Primary application buttons. */
-.wg-whatsapp-app :where(button,a)[class*="bg-ledger"],
-.wg-whatsapp-app :where(button,a)[class*="bg-emerald-"],
+/* Primary application buttons. Gold fills always carry ink text; navy-wash
+   buttons (ledger-tint / emerald-50) are excluded so selected states stay washes. */
+.wg-whatsapp-app :where(button,a)[class*="bg-ledger"]:not([class*="bg-ledger-tint"]),
+.wg-whatsapp-app :where(button,a)[class*="bg-emerald-"]:not([class*="bg-emerald-50"]):not([class*="bg-emerald-100"]),
 .wg-whatsapp-app :where(button,a)[class*="bg-green-"],
-.wg-whatsapp-app :where(button,a)[class*="bg-purple-"],
-.wg-whatsapp-app :where(button,a)[class*="bg-indigo-"] {
+.wg-whatsapp-app :where(button,a)[class*="bg-purple-"]:not([class*="bg-purple-50"]),
+.wg-whatsapp-app :where(button,a)[class*="bg-indigo-"]:not([class*="bg-indigo-50"]) {
   min-height: 2.5rem;
   border-radius: 9px !important;
-  border: 1px solid rgba(49, 225, 112, .28) !important;
-  background: linear-gradient(180deg, #19cb5e, #0fa449) !important;
-  color: #031108 !important;
+  border: 1px solid rgba(184, 155, 98, .4) !important;
+  background: linear-gradient(180deg, #dec48e, #b89b62) !important;
+  color: #0a0f18 !important;
   font-weight: 700 !important;
   letter-spacing: -.01em;
-  box-shadow: 0 6px 18px rgba(22,198,90,.13), inset 0 1px 0 rgba(255,255,255,.18);
+  box-shadow: 0 6px 18px rgba(184,155,98,.15), inset 0 1px 0 rgba(255,255,255,.25);
 }
 
-.wg-whatsapp-app :where(button,a)[class*="bg-ledger"]:hover,
-.wg-whatsapp-app :where(button,a)[class*="bg-emerald-"]:hover,
+.wg-whatsapp-app :where(button,a)[class*="bg-ledger"]:not([class*="bg-ledger-tint"]):hover,
+.wg-whatsapp-app :where(button,a)[class*="bg-emerald-"]:not([class*="bg-emerald-50"]):not([class*="bg-emerald-100"]):hover,
 .wg-whatsapp-app :where(button,a)[class*="bg-green-"]:hover,
-.wg-whatsapp-app :where(button,a)[class*="bg-purple-"]:hover,
-.wg-whatsapp-app :where(button,a)[class*="bg-indigo-"]:hover {
+.wg-whatsapp-app :where(button,a)[class*="bg-purple-"]:not([class*="bg-purple-50"]):hover,
+.wg-whatsapp-app :where(button,a)[class*="bg-indigo-"]:not([class*="bg-indigo-50"]):hover {
   filter: brightness(1.07);
   transform: translateY(-1px);
 }
@@ -70,8 +72,8 @@
 .wg-whatsapp-app :where(button,a)[class*="border-rule"]:hover,
 .wg-whatsapp-app :where(button,a)[class*="border-slate-"]:hover,
 .wg-whatsapp-app :where(button,a)[class*="border-gray-"]:hover {
-  border-color: #3a4d59 !important;
-  background-color: #13202a !important;
+  border-color: #3a4a5e !important;
+  background-color: #121b29 !important;
   color: #fff !important;
 }
 
@@ -99,8 +101,8 @@
 }
 
 .wg-whatsapp-app :where(input,select,textarea):focus {
-  border-color: rgba(22,198,90,.72) !important;
-  box-shadow: 0 0 0 3px rgba(22,198,90,.09) !important;
+  border-color: rgba(184,155,98,.75) !important;
+  box-shadow: 0 0 0 3px rgba(184,155,98,.10) !important;
 }
 
 .wg-whatsapp-app input[type="checkbox"],
@@ -117,7 +119,7 @@
 .wg-whatsapp-app :where(.rounded-2xl)[class*="border"][class*="bg-slate"],
 .wg-whatsapp-app :where(.rounded-2xl)[class*="border"][class*="bg-white"] {
   border-radius: var(--wg-radius-lg) !important;
-  background: linear-gradient(180deg, rgba(15,25,34,.98), rgba(9,16,23,.98)) !important;
+  background: linear-gradient(180deg, rgba(13,19,29,.98), rgba(8,12,19,.98)) !important;
   box-shadow: 0 12px 32px rgba(0,0,0,.12) !important;
 }
 
@@ -139,7 +141,7 @@
 
 .wg-whatsapp-app :where([role="tab"])[aria-selected="true"] {
   color: #fff;
-  background: rgba(22,198,90,.08) !important;
+  background: rgba(184,155,98,.10) !important;
   box-shadow: inset 0 -2px 0 var(--wg-green);
 }
 
@@ -174,7 +176,7 @@
 }
 
 .wg-whatsapp-app tbody tr:hover td {
-  background: rgba(22,198,90,.025);
+  background: rgba(184,155,98,.03);
 }
 
 /* Status badges / chips. */
@@ -187,7 +189,7 @@
 .wg-whatsapp-app :where([role="menu"],[role="listbox"]) {
   border: 1px solid var(--wg-border-strong) !important;
   border-radius: 10px !important;
-  background: #0a1118 !important;
+  background: #0a0f18 !important;
   box-shadow: 0 22px 55px rgba(0,0,0,.42) !important;
 }
 
@@ -201,7 +203,7 @@
 
 /* Builder canvases: visibly separate tool rail, canvas, and inspector zones. */
 .wg-whatsapp-app :where([class*="canvas" i]) {
-  background-color: #070d12;
+  background-color: #070b12;
   background-image:
     radial-gradient(circle, rgba(138,157,169,.18) 1px, transparent 1px);
   background-size: 22px 22px;
@@ -225,7 +227,7 @@
 /* Scrollbars are deliberately slim throughout operational workspaces. */
 .wg-whatsapp-app * {
   scrollbar-width: thin;
-  scrollbar-color: #293842 transparent;
+  scrollbar-color: #2a3a52 transparent;
 }
 
 /* Mobile rebuild: controls become touch sized, cards flatten, tables scroll rather than explode width. */

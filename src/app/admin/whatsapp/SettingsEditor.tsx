@@ -227,7 +227,7 @@ export default function SettingsEditor({ settings, storageReady }: { settings: W
   return (
     <form onSubmit={handleSubmit} className="grid gap-4">
       {!storageReady ? (
-        <div className="rounded-2xl border border-brass/30 bg-brass-tint px-4 py-3 text-xs leading-5 text-ink-soft">
+        <div className="rounded-2xl border border-brass/30 bg-brass-tint px-4 py-3 text-xs leading-5 text-[#4a3410]">
           <span className="font-semibold text-ink">Settings storage is unavailable.</span> The console is using built-in defaults and saving is disabled until the WhatsApp settings table is available.
         </div>
       ) : null}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Suspense } from "react";
 import { cookies } from "next/headers";
 import GoogleAdminPrompt from "@/components/auth/GoogleAdminPrompt";
 import { getDefaultAdminGoogleEmail, getGoogleClientId, isGoogleAuthConfigured } from "@/lib/googleAuth";
@@ -32,33 +33,41 @@ export const metadata: Metadata = {
 const CHART_WIDTH = 640;
 const CHART_HEIGHT = 170;
 
-async function getConversationSummaries(): Promise<WhatsAppLeadRow[]> {
+/* Mono state word shared by the queue, the conversation rows and the
+   integration status. Status is never colour alone: every state carries a word. */
+const STATE_WORD =
+  "inline-flex flex-none items-center gap-1.5 rounded-md px-1.5 py-0.5 font-mono text-[0.6875rem] font-medium uppercase tracking-[.08em]";
+
+async function getConversationSummaries(): Promise<{ rows: WhatsAppLeadRow[]; ok: boolean }> {
   const rows = await readWhatsAppRows<Record<string, unknown>>(
     `whatsapp_conversations?select=id,status,intent,human_review_required,last_message_at,whatsapp_contacts!inner(wa_id,display_name,business_name,website,source,lead_temperature)&order=last_message_at.desc`,
   );
-  if (!rows) return [];
+  if (!rows) return { rows: [], ok: false };
 
-  return rows.map((row) => {
-    const contact = row.whatsapp_contacts as Record<string, unknown> | undefined;
-    return {
-      id: String(row.id),
-      status: String(row.status || "open"),
-      intent: typeof row.intent === "string" ? row.intent : undefined,
-      human_review_required: row.human_review_required === true,
-      last_message_at: typeof row.last_message_at === "string" ? row.last_message_at : undefined,
-      wa_id: String(contact?.wa_id || ""),
-      display_name: typeof contact?.display_name === "string" ? contact.display_name : undefined,
-      // Selected only so the fallback avatar here matches the one the conversations and
-      // contacts pages draw for the same person.
-      business_name: typeof contact?.business_name === "string" ? contact.business_name : undefined,
-      website: typeof contact?.website === "string" ? contact.website : undefined,
-      source: typeof contact?.source === "string" ? contact.source : undefined,
-      lead_temperature:
-        contact?.lead_temperature === "HOT" || contact?.lead_temperature === "WARM"
-          ? contact.lead_temperature
-          : "COLD",
-    };
-  });
+  return {
+    ok: true,
+    rows: rows.map((row) => {
+      const contact = row.whatsapp_contacts as Record<string, unknown> | undefined;
+      return {
+        id: String(row.id),
+        status: String(row.status || "open"),
+        intent: typeof row.intent === "string" ? row.intent : undefined,
+        human_review_required: row.human_review_required === true,
+        last_message_at: typeof row.last_message_at === "string" ? row.last_message_at : undefined,
+        wa_id: String(contact?.wa_id || ""),
+        display_name: typeof contact?.display_name === "string" ? contact.display_name : undefined,
+        // Selected only so the fallback avatar here matches the one the conversations and
+        // contacts pages draw for the same person.
+        business_name: typeof contact?.business_name === "string" ? contact.business_name : undefined,
+        website: typeof contact?.website === "string" ? contact.website : undefined,
+        source: typeof contact?.source === "string" ? contact.source : undefined,
+        lead_temperature:
+          contact?.lead_temperature === "HOT" || contact?.lead_temperature === "WARM"
+            ? contact.lead_temperature
+            : "COLD",
+      };
+    }),
+  };
 }
 
 async function getRecentActivity(sinceIso: string): Promise<WhatsAppActivityMessage[]> {
@@ -90,38 +99,100 @@ function formatRelative(value: string | undefined, now: number) {
   return new Date(parsed).toLocaleDateString();
 }
 
-function MetricCard({
-  label,
-  value,
-  icon,
-  note,
+/* Rows, not cards: avatar, name, second line, time, state word. The queue
+   brightens its hairline; the main list keeps it at rest. */
+function ConversationRow({
+  lead,
+  now,
+  accent = false,
 }: {
-  label: string;
-  value: string;
-  icon: WhatsAppIconName;
-  note: string;
+  lead: WhatsAppLeadRow;
+  now: number;
+  accent?: boolean;
 }) {
   return (
-    <div className="rounded-xl border border-rule bg-paper-raised p-4">
-      <div className="flex items-start justify-between gap-2">
-        <p className="text-[0.65rem] font-medium uppercase tracking-[.14em] text-ink-faint">{label}</p>
-        <span className="grid h-8 w-8 flex-none place-items-center rounded-lg bg-ledger-tint text-ledger">
-          <WhatsAppIcon name={icon} className="h-4 w-4" />
+    <li className={accent ? "border-t border-rule-strong first:border-t-0" : "border-t border-rule first:border-t-0"}>
+      <Link
+        href={`/admin/whatsapp/conversations/?lead=${encodeURIComponent(lead.id)}`}
+        className="flex items-center gap-3 rounded-md px-2 py-2.5 transition hover:bg-ledger-tint/40"
+      >
+        <ContactAvatar
+          identity={{
+            displayName: lead.display_name,
+            businessName: lead.business_name,
+            waId: lead.wa_id,
+          }}
+          size="sm"
+        />
+        <span className="min-w-0 flex-1">
+          <span className="flex min-w-0 items-center gap-2">
+            {accent ? (
+              <span aria-hidden="true" className="h-1.5 w-1.5 flex-none rounded-full bg-brass shadow-[0_0_0_3px_rgba(184,155,98,.12)]" />
+            ) : null}
+            <span className="truncate text-[0.8125rem] font-medium text-ink">
+              {lead.display_name || "Unknown"}
+            </span>
+          </span>
+          <span className="mt-0.5 block truncate text-[0.75rem] text-ink-faint">
+            {lead.intent || lead.wa_id}
+          </span>
         </span>
+        <span className="flex flex-none flex-col items-end gap-1">
+          <span className="text-[0.6875rem] tabular-nums text-ink-faint">
+            {formatRelative(lead.last_message_at, now)}
+          </span>
+          <ConversationState lead={lead} />
+        </span>
+      </Link>
+    </li>
+  );
+}
+
+function ConversationState({ lead }: { lead: WhatsAppLeadRow }) {
+  if (lead.human_review_required) {
+    return <span className={`${STATE_WORD} bg-brass-tint text-[#4a3410]`}>Needs you</span>;
+  }
+  if (lead.status === "open") {
+    return <span className={`${STATE_WORD} bg-ledger-tint text-ink`}>Open</span>;
+  }
+  return <span className={`${STATE_WORD} text-ink-faint`}>Closed</span>;
+}
+
+/* Streaming fallback for the queue and list while the server renders. */
+function OverviewSkeleton() {
+  const rows = (count: number, tone: string) => (
+    <div className="mt-3 space-y-2">
+      {Array.from({ length: count }, (_, index) => (
+        <div key={index} className={`h-11 animate-pulse rounded-lg ${tone}`} />
+      ))}
+    </div>
+  );
+
+  return (
+    <div className="px-4 py-5 sm:px-6 sm:py-6">
+      <div className="flex items-center justify-between gap-3">
+        <div className="h-4 w-24 animate-pulse rounded bg-rule" />
+        <div className="h-3 w-64 animate-pulse rounded bg-rule" />
       </div>
-      <p className="mt-2.5 font-display text-3xl font-semibold leading-none tabular-nums text-ink">{value}</p>
-      <p className="mt-1.5 text-xs text-ink-faint">{note}</p>
+      <section className="mt-4 rounded-xl border border-rule bg-paper-sunk p-3 sm:p-4">
+        <div className="h-3 w-28 animate-pulse rounded bg-rule" />
+        {rows(3, "bg-rule/60")}
+      </section>
+      <section className="mt-4 rounded-xl border border-rule bg-paper-raised p-3 sm:p-4">
+        <div className="h-3 w-40 animate-pulse rounded bg-rule" />
+        {rows(4, "bg-rule/40")}
+      </section>
     </div>
   );
 }
 
-export default async function WhatsAppOverviewPage() {
+async function OverviewContent() {
   const cookieStore = await cookies();
   const unlocked = hasWhatsAppAdminAccess(cookieStore);
 
   if (!unlocked) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-[#050806] px-4 py-16 text-white">
+      <div className="flex min-h-screen items-center justify-center bg-[#05070A] px-4 py-16 text-white">
         <div className="w-full max-w-4xl">
           <GoogleAdminPrompt
             nextPath="/admin/whatsapp/"
@@ -142,13 +213,15 @@ export default async function WhatsAppOverviewPage() {
   const sinceIso = new Date(now - (activityDays - 1) * 24 * 60 * 60 * 1000).toISOString();
   const sender = getWhatsAppSenderConfig();
 
-  const [leads, activityMessages, contacts, messagesSent, messagesReceived] = await Promise.all([
-    getConversationSummaries(),
-    getRecentActivity(sinceIso),
-    countWhatsAppRows("whatsapp_contacts?select=id"),
-    countWhatsAppRows("whatsapp_messages?select=id&direction=eq.outbound"),
-    countWhatsAppRows("whatsapp_messages?select=id&direction=eq.inbound"),
-  ]);
+  const [conversationResult, activityMessages, contacts, messagesSent, messagesReceived] =
+    await Promise.all([
+      getConversationSummaries(),
+      getRecentActivity(sinceIso),
+      countWhatsAppRows("whatsapp_contacts?select=id"),
+      countWhatsAppRows("whatsapp_messages?select=id&direction=eq.outbound"),
+      countWhatsAppRows("whatsapp_messages?select=id&direction=eq.inbound"),
+    ]);
+  const leads = conversationResult.rows;
 
   // Quality rating, messaging limit, and the display number live at Meta, not in our
   // database. Cached briefly so the overview does not hit the Graph API on every load.
@@ -174,27 +247,17 @@ export default async function WhatsAppOverviewPage() {
     { width: CHART_WIDTH, height: CHART_HEIGHT, max: activityMax },
   );
   const hasActivity = activityMax > 0;
-  const recentConversations = leads.slice(0, 5);
+  const needsYou = leads.filter((lead) => lead.human_review_required);
+  const recentConversations = leads.slice(0, 6);
 
-  const quickActions: Array<{ label: string; description: string; href: string; icon: WhatsAppIconName }> = [
-    {
-      label: "Open the inbox",
-      description: "Read threads and reply",
-      href: "/admin/whatsapp/conversations/",
-      icon: "conversations",
-    },
-    {
-      label: `Needs review (${metrics.needsReview})`,
-      description: "Conversations flagged for a human",
-      href: "/admin/whatsapp/conversations/?filter=REVIEW",
-      icon: "automations",
-    },
-    {
-      label: `Hot leads (${metrics.hotLeads})`,
-      description: "Highest-intent conversations",
-      href: "/admin/whatsapp/conversations/?filter=HOT",
-      icon: "campaigns",
-    },
+  // Ambient counts live beside the title in mono, so the page still answers
+  // "how are we doing" without promoting any number to a hero metric.
+  const ambient = [
+    { label: "Conv", value: metrics.conversations },
+    { label: "Open", value: metrics.openConversations },
+    { label: "Sent", value: metrics.messagesSent },
+    { label: "Rec", value: metrics.messagesReceived },
+    { label: "Hot", value: metrics.hotLeads },
   ];
 
   const configRows = [
@@ -204,44 +267,103 @@ export default async function WhatsAppOverviewPage() {
   ];
 
   return (
-    <div className="px-4 py-5 sm:px-6 sm:py-6">
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-        <MetricCard
-          label="Connected numbers"
-          value={formatWhatsAppMetric(metrics.connectedNumbers)}
-          icon="phoneNumbers"
-          note={sender.senderConnected ? "Sender credentials present" : "Add credentials to send"}
-        />
-        <MetricCard
-          label="Conversations"
-          value={formatWhatsAppMetric(metrics.conversations)}
-          icon="conversations"
-          note={`${metrics.openConversations} open`}
-        />
-        <MetricCard
-          label="Messages sent"
-          value={formatWhatsAppMetric(metrics.messagesSent)}
-          icon="campaigns"
-          note={`${formatWhatsAppMetric(metrics.messagesReceived)} received`}
-        />
-        <MetricCard
-          label="Unique contacts"
-          value={formatWhatsAppMetric(metrics.contacts)}
-          icon="contacts"
-          note={`${metrics.hotLeads} hot · ${metrics.warmLeads} warm`}
-        />
-      </div>
+    <div className="wg-rise px-4 py-5 sm:px-6 sm:py-6">
+      <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
+        <h1 className="text-[0.94rem] font-semibold text-ink">Overview</h1>
+        <p className="font-mono text-[0.6875rem] uppercase tracking-[.08em] tabular-nums text-ink-faint">
+          {ambient.map((item, index) => (
+            <span key={item.label}>
+              {index > 0 ? (
+                <span aria-hidden="true" className="mx-1.5 text-rule-strong">
+                  ·
+                </span>
+              ) : null}
+              {item.label} {formatWhatsAppMetric(item.value)}
+            </span>
+          ))}
+        </p>
+      </header>
 
-      <div className="mt-5 grid gap-5 xl:grid-cols-[minmax(0,1.6fr)_minmax(300px,1fr)]">
-        <section className="min-w-0 rounded-xl border border-rule bg-paper-raised p-5">
+      {conversationResult.ok ? null : (
+        <div
+          role="alert"
+          className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs text-rose-700"
+        >
+          <span>Conversations could not be loaded — the queue below may be incomplete.</span>
+          <Link
+            href="/admin/whatsapp/"
+            className="font-mono text-[0.6875rem] uppercase tracking-[.08em] underline underline-offset-4"
+          >
+            Retry
+          </Link>
+        </div>
+      )}
+
+      {/* The page opens on the queue, not on numbers. */}
+      <section aria-labelledby="needs-you-heading" className="mt-4 rounded-xl border border-rule bg-paper-sunk p-3 sm:p-4">
+        <div className="flex items-center justify-between gap-3 px-1">
+          <h2 id="needs-you-heading" className="text-[0.8125rem] font-semibold text-ink">
+            Needs you
+          </h2>
+          <span
+            className={
+              needsYou.length
+                ? `${STATE_WORD} bg-brass-tint text-[#4a3410]`
+                : `${STATE_WORD} text-ink-faint`
+            }
+          >
+            {formatWhatsAppMetric(needsYou.length)} {needsYou.length === 1 ? "thread" : "threads"}
+          </span>
+        </div>
+        {needsYou.length ? (
+          <ul className="mt-2">
+            {needsYou.map((lead) => (
+              <ConversationRow key={lead.id} lead={lead} now={now} accent />
+            ))}
+          </ul>
+        ) : (
+          <p className="mt-2 rounded-lg border border-dashed border-rule-strong px-4 py-6 text-center text-xs text-ink-faint">
+            Queue clear — nothing needs you right now.
+          </p>
+        )}
+      </section>
+
+      <section aria-labelledby="recent-heading" className="mt-4 rounded-xl border border-rule bg-paper-raised p-3 sm:p-4">
+        <div className="flex items-center justify-between gap-3 px-1">
+          <h2 id="recent-heading" className="text-[0.8125rem] font-semibold text-ink">
+            Recent conversations
+          </h2>
+          <Link
+            href="/admin/whatsapp/conversations/"
+            className="text-xs font-medium text-brass underline decoration-brass/30 underline-offset-4 hover:text-brass-tint"
+          >
+            View all
+          </Link>
+        </div>
+        {recentConversations.length ? (
+          <ul className="mt-2">
+            {recentConversations.map((lead) => (
+              <ConversationRow key={lead.id} lead={lead} now={now} />
+            ))}
+          </ul>
+        ) : (
+          <p className="mt-2 rounded-lg border border-dashed border-rule-strong px-4 py-8 text-center text-sm text-ink-faint">
+            No WhatsApp conversations stored yet.
+          </p>
+        )}
+      </section>
+
+      {/* System health is checked once, so it sits below the fold and stays quiet. */}
+      <div className="mt-4 grid gap-4 xl:grid-cols-[minmax(0,1.6fr)_minmax(300px,1fr)]">
+        <section className="min-w-0 rounded-xl border border-rule bg-paper-raised p-4 sm:p-5">
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
-              <h2 className="text-sm font-semibold text-ink">Messages performance</h2>
+              <h2 className="text-[0.8125rem] font-semibold text-ink">Messages performance</h2>
               <p className="mt-0.5 text-xs text-ink-faint">
                 Sent vs received · last {activityDays} days (UTC)
               </p>
             </div>
-            <div className="flex items-center gap-4 text-[0.7rem] text-ink-faint">
+            <div className="flex items-center gap-4 font-mono text-[0.6875rem] uppercase tracking-[.08em] text-ink-faint">
               <span className="inline-flex items-center gap-1.5">
                 <span aria-hidden="true" className="h-0.5 w-4 rounded-full bg-ledger-bright" />
                 Sent
@@ -305,7 +427,7 @@ export default async function WhatsAppOverviewPage() {
                   ) : null}
                 </svg>
               </div>
-              <div className="mt-2 flex justify-between text-[0.65rem] tabular-nums text-ink-faint">
+              <div className="mt-2 flex justify-between font-mono text-[0.6875rem] tabular-nums text-ink-faint">
                 <span>{series[0]?.label}</span>
                 <span>{series[Math.floor(series.length / 2)]?.label}</span>
                 <span>{series[series.length - 1]?.label}</span>
@@ -324,8 +446,8 @@ export default async function WhatsAppOverviewPage() {
           )}
         </section>
 
-        <section className="min-w-0 rounded-xl border border-rule bg-paper-raised p-5">
-          <h2 className="text-sm font-semibold text-ink">Integration status</h2>
+        <section className="min-w-0 rounded-xl border border-rule bg-paper-raised p-4 sm:p-5">
+          <h2 className="text-[0.8125rem] font-semibold text-ink">Integration status</h2>
           <p className="mt-0.5 text-xs text-ink-faint">Read from server configuration</p>
 
           <dl className="mt-3">
@@ -336,13 +458,19 @@ export default async function WhatsAppOverviewPage() {
               >
                 <dt className="text-ink-faint">{row.label}</dt>
                 <dd
-                  className={`inline-flex items-center gap-1.5 font-medium ${
-                    row.ok ? "text-ledger" : "text-ink-faint"
-                  }`}
+                  className={
+                    row.ok
+                      ? `${STATE_WORD} text-brass`
+                      : `${STATE_WORD} text-ink-faint`
+                  }
                 >
                   <span
                     aria-hidden="true"
-                    className={`h-2 w-2 rounded-full ${row.ok ? "bg-ledger-bright" : "bg-rule-strong"}`}
+                    className={
+                      row.ok
+                        ? "h-2 w-2 rounded-full bg-brass shadow-[0_0_0_3px_rgba(184,155,98,.12)]"
+                        : "h-2 w-2 rounded-full border border-rule-strong bg-transparent"
+                    }
                   />
                   {row.ok ? row.okText : row.badText}
                 </dd>
@@ -354,7 +482,9 @@ export default async function WhatsAppOverviewPage() {
             </div>
             <div className="flex items-center justify-between gap-3 border-t border-rule py-2.5 text-sm">
               <dt className="text-ink-faint">Last activity</dt>
-              <dd className="text-ink">{formatRelative(metrics.lastActivityAt, now)}</dd>
+              <dd className="font-mono text-xs tabular-nums text-ink">
+                {formatRelative(metrics.lastActivityAt, now)}
+              </dd>
             </div>
 
             {/* Live from Meta. Absent only when the Graph API is unreachable. */}
@@ -371,7 +501,7 @@ export default async function WhatsAppOverviewPage() {
                   <dd
                     className={`font-medium ${
                       senderNumber.qualityRating === "GREEN"
-                        ? "text-ledger"
+                        ? "text-brass"
                         : senderNumber.qualityRating === "RED"
                           ? "text-rose-700"
                           : "text-ink"
@@ -392,110 +522,20 @@ export default async function WhatsAppOverviewPage() {
 
           <Link
             href="/admin/whatsapp/phone-numbers/"
-            className="mt-3 inline-flex text-xs font-medium text-ledger underline decoration-ledger/30 underline-offset-4 hover:text-ledger-bright"
+            className="mt-3 inline-flex text-xs font-medium text-brass underline decoration-brass/30 underline-offset-4 hover:text-brass-tint"
           >
             {senderNumber ? "All phone number details" : "Check phone number status"}
           </Link>
         </section>
       </div>
-
-      <div className="mt-5 grid gap-5 lg:grid-cols-2 xl:grid-cols-3">
-        <section className="min-w-0 rounded-xl border border-rule bg-paper-raised p-5">
-          <div className="flex items-center justify-between gap-3">
-            <h2 className="text-sm font-semibold text-ink">Recent conversations</h2>
-            <Link
-              href="/admin/whatsapp/conversations/"
-              className="text-xs font-medium text-ledger underline decoration-ledger/30 underline-offset-4 hover:text-ledger-bright"
-            >
-              View all
-            </Link>
-          </div>
-
-          {recentConversations.length ? (
-            <ul className="mt-1">
-              {recentConversations.map((lead) => (
-                <li key={lead.id} className="border-t border-rule first:border-t-0">
-                  <Link
-                    href={`/admin/whatsapp/conversations/?lead=${encodeURIComponent(lead.id)}`}
-                    className="flex items-center gap-3 py-2.5"
-                  >
-                    <ContactAvatar
-                      identity={{
-                        displayName: lead.display_name,
-                        businessName: lead.business_name,
-                        waId: lead.wa_id,
-                      }}
-                      size="sm"
-                    />
-                    <span className="min-w-0 flex-1">
-                      <span className="block truncate text-sm font-medium text-ink">
-                        {lead.display_name || "Unknown"}
-                      </span>
-                      <span className="block truncate text-xs text-ink-faint">
-                        {lead.intent || lead.wa_id}
-                      </span>
-                    </span>
-                    <span className="flex-none text-right">
-                      <span className="block text-[0.7rem] tabular-nums text-ink-faint">
-                        {formatRelative(lead.last_message_at, now)}
-                      </span>
-                      {lead.lead_temperature !== "COLD" ? (
-                        <span
-                          className={`mt-0.5 inline-flex rounded-full px-1.5 py-0.5 text-[0.6rem] font-semibold ${
-                            lead.lead_temperature === "HOT"
-                              ? "bg-rose-50 text-rose-700"
-                              : "bg-brass-tint text-[#6f4f16]"
-                          }`}
-                        >
-                          {lead.lead_temperature}
-                        </span>
-                      ) : null}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <div className="mt-3 rounded-lg border border-dashed border-rule-strong px-4 py-8 text-center text-sm text-ink-faint">
-              No WhatsApp conversations stored yet.
-            </div>
-          )}
-        </section>
-
-        <section className="min-w-0 rounded-xl border border-rule bg-paper-raised p-5">
-          <h2 className="text-sm font-semibold text-ink">Quick actions</h2>
-          <p className="mt-0.5 text-xs text-ink-faint">Jump straight into the inbox</p>
-          <div className="mt-3 space-y-2">
-            {quickActions.map((action) => (
-              <Link
-                key={action.label}
-                href={action.href}
-                className="flex items-center gap-3 rounded-lg border border-rule bg-paper px-3 py-2.5 transition hover:border-ledger hover:bg-ledger-tint/40"
-              >
-                <span className="grid h-8 w-8 flex-none place-items-center rounded-lg bg-ledger-tint text-ledger">
-                  <WhatsAppIcon name={action.icon} className="h-4 w-4" />
-                </span>
-                <span className="min-w-0">
-                  <span className="block truncate text-sm font-medium text-ink">{action.label}</span>
-                  <span className="block truncate text-xs text-ink-faint">{action.description}</span>
-                </span>
-              </Link>
-            ))}
-          </div>
-        </section>
-
-        <section className="min-w-0 rounded-xl border border-rule bg-paper-raised p-5 lg:col-span-2 xl:col-span-1">
-          <h2 className="text-sm font-semibold text-ink">Campaigns</h2>
-          <p className="mt-0.5 text-xs text-ink-faint">Outbound template broadcasts</p>
-          <div className="mt-3 rounded-lg border border-dashed border-rule-strong px-4 py-8 text-center">
-            <p className="text-sm text-ink-soft">Not built yet.</p>
-            <p className="mt-1 text-xs leading-5 text-ink-faint">
-              Campaigns come after the inbox, contacts, and templates are solid — so broadcasts can
-              only ever go out on approved templates.
-            </p>
-          </div>
-        </section>
-      </div>
     </div>
+  );
+}
+
+export default function WhatsAppOverviewPage() {
+  return (
+    <Suspense fallback={<OverviewSkeleton />}>
+      <OverviewContent />
+    </Suspense>
   );
 }

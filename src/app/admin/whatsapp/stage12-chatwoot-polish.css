@@ -14,20 +14,20 @@
   font-weight: 650;
 }
 .wg-whatsapp-app .wg-report-tab:hover { background: rgba(255,255,255,.035); color: #f5f7f8; }
-.wg-whatsapp-app .wg-report-tab[data-active="true"] { border-color: rgba(24,201,100,.18); background: #0d2d1c; color: #71e6a2; }
+.wg-whatsapp-app .wg-report-tab[data-active="true"] { border-color: rgba(184,155,98,.22); background: #16273d; color: #dec48e; }
 
 /* Overview remains a dashboard, but uses the same compact product language. */
 .wg-whatsapp-app .wg-app-content > div[class*="px-4"][class*="py-5"] { max-width: none; }
 .wg-whatsapp-app .wg-app-content > div[class*="px-4"][class*="py-5"] > div.grid:first-child > div {
   border-radius: .7rem;
   background: linear-gradient(180deg,#0c131a,#090f15);
-  border-color: #14202a;
+  border-color: #151e2b;
   box-shadow: none;
 }
 .wg-whatsapp-app .wg-app-content > div[class*="px-4"][class*="py-5"] section {
   border-radius: .75rem;
-  border-color: #14202a;
-  background: #0b1118;
+  border-color: #151e2b;
+  background: #0a0f18;
 }
 
 /* Contact CRM child page slots naturally into the new left rail. */
@@ -38,7 +38,7 @@
   min-height: 3.65rem;
   align-items: center;
   padding-bottom: .75rem;
-  border-bottom: 1px solid #14202a;
+  border-bottom: 1px solid #151e2b;
 }
 .wg-whatsapp-app .wg-crm-workspace main > div > div:first-child h1 { font-size: .95rem; }
 .wg-whatsapp-app .wg-crm-workspace main > div > div:first-child p { font-size: .7rem; }
@@ -69,12 +69,12 @@
   min-height: 3.7rem;
   margin-bottom: .75rem;
   padding: 0 0 .7rem;
-  border-bottom: 1px solid #14202a;
+  border-bottom: 1px solid #151e2b;
 }
 .wg-whatsapp-app .wg-settings-workspace > div:has(> header) > header h1 { font-size: 1rem; }
 .wg-whatsapp-app .wg-settings-workspace > div:has(> header) > header p { font-size: .68rem; }
 .wg-whatsapp-app .wg-settings-workspace nav:has(a[href="#business"]) {
-  border-color: #14202a;
+  border-color: #151e2b;
   background: #080d13;
   box-shadow: none;
 }
@@ -87,8 +87,8 @@
 .wg-whatsapp-app .wg-settings-workspace section[id] > div[class*="grid"] > section,
 .wg-whatsapp-app .wg-settings-workspace details {
   border-radius: .7rem;
-  border-color: #14202a;
-  background: #0b1118;
+  border-color: #151e2b;
+  background: #0a0f18;
 }
 .wg-whatsapp-app .wg-settings-workspace section[id] > section { padding: 1rem; }
 
@@ -106,7 +106,7 @@
 .wg-whatsapp-app :where(.wg-campaign-workspace,.wg-template-workspace,.wg-replies-workspace) [role="dialog"],
 .wg-whatsapp-app :where(.wg-campaign-workspace,.wg-template-workspace,.wg-replies-workspace) dialog {
   border: 1px solid #1b2732;
-  background: #0a1118;
+  background: #0a0f18;
   box-shadow: 0 28px 80px rgba(0,0,0,.55);
 }
 
@@ -130,7 +130,7 @@
   .wg-whatsapp-app .wg-cw-section-rail {
     padding: .45rem .6rem;
     border-right: 0 !important;
-    border-bottom: 1px solid #14202a;
+    border-bottom: 1px solid #151e2b;
     overflow: hidden;
   }
   .wg-whatsapp-app .wg-cw-section-rail .wg-cw-rail-label { display: none; }
@@ -146,10 +146,10 @@
     min-height: 2.4rem;
     flex: none;
     padding: .4rem .65rem;
-    border: 1px solid #14202a;
-    background: #0b1118;
+    border: 1px solid #151e2b;
+    background: #0a0f18;
   }
-  .wg-whatsapp-app .wg-cw-section-rail .wg-cw-rail-link[data-active="true"] { border-color: rgba(24,201,100,.22); }
+  .wg-whatsapp-app .wg-cw-section-rail .wg-cw-rail-link[data-active="true"] { border-color: rgba(184,155,98,.25); }
   .wg-whatsapp-app .wg-cw-section-rail .wg-cw-rail-icon { width: 1.55rem; height: 1.55rem; }
   .wg-whatsapp-app .wg-cw-section-rail .wg-cw-rail-link span:nth-child(2) > span:last-child { display: none; }
   .wg-whatsapp-app .wg-cw-section-rail .wg-cw-rail-footer { display: none; }

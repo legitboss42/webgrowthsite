@@ -1,109 +1,112 @@
 /* Stage 12 — WhatsApp application experience
-   Scoped to the WhatsApp console so the public Web Growth website is untouched. */
+   Scoped to the WhatsApp console so the public Web Growth website is untouched.
+   Obsidian Ledger: obsidian ground, brass accent, navy washes, full-strength ink. */
 
 .wg-whatsapp-app {
-  --color-paper: #070b10;
-  --color-paper-raised: #0a1118;
-  --color-paper-sunk: #0d161f;
-  --color-ink: #f5f7f8;
-  --color-ink-soft: #c4ccd2;
-  --color-ink-faint: #7f8b95;
-  --color-ledger: #0b8f45;
-  --color-ledger-deep: #05090d;
-  --color-ledger-bright: #16c65a;
-  --color-ledger-tint: #0d2919;
-  --color-brass: #c79a48;
-  --color-brass-tint: #2a2111;
-  --color-rule: #18242d;
-  --color-rule-strong: #263640;
-  --color-ink-ground: #030609;
-  --color-on-dark: #f5f7f8;
-  --color-on-dark-soft: #8d99a3;
-  --color-bg-ink: #030609;
-  --color-bg-midnight: #05090d;
-  --color-bg-canvas: #070b10;
-  --color-bg-editorial: #0a1118;
-  --color-accent-gold: #c79a48;
-  --color-accent-teal: #0b8f45;
-  --color-accent-electric: #16c65a;
-  --color-text-primary: #f5f7f8;
-  --color-text-muted: #8d99a3;
-  --color-text-ink: #f5f7f8;
-  --color-border-hairline: #18242d;
+  --color-paper: #05070a;
+  --color-paper-raised: #0a0f18;
+  --color-paper-sunk: #070b12;
+  --color-ink: #f4f6f9;
+  --color-ink-soft: #a9b4c6;
+  --color-ink-faint: #7c8798;
+  --color-ledger: #b89b62;
+  --color-ledger-deep: #8a6e38;
+  --color-ledger-bright: #dec48e;
+  --color-ledger-tint: #16273d;
+  --color-brass: #b89b62;
+  --color-brass-tint: #dec48e;
+  --color-rule: #1a2432;
+  --color-rule-strong: #2a3a52;
+  --color-ink-ground: #05070a;
+  --color-on-dark: #f4f6f9;
+  --color-on-dark-soft: #a9b4c6;
+  --color-bg-ink: #05070a;
+  --color-bg-midnight: #05070a;
+  --color-bg-canvas: #05070a;
+  --color-bg-editorial: #0a0f18;
+  --color-accent-gold: #b89b62;
+  --color-accent-teal: #16273d;
+  --color-accent-electric: #dec48e;
+  --color-text-primary: #f4f6f9;
+  --color-text-muted: #a9b4c6;
+  --color-text-ink: #f4f6f9;
+  --color-border-hairline: #1a2432;
 
   /* Existing modules still use stock Tailwind ramps. Re-scope those ramps here
      instead of touching working feature components one by one. */
-  --color-slate-50: #0a1118;
-  --color-slate-100: #0d161f;
-  --color-slate-200: #18242d;
-  --color-slate-300: #263640;
+  --color-slate-50: #0a0f18;
+  --color-slate-100: #0d1420;
+  --color-slate-200: #1a2432;
+  --color-slate-300: #2a3a52;
   --color-slate-400: #687680;
-  --color-slate-500: #7f8b95;
+  --color-slate-500: #7c8798;
   --color-slate-600: #9aa5ad;
   --color-slate-700: #c4ccd2;
   --color-slate-800: #e0e5e8;
-  --color-slate-900: #f5f7f8;
+  --color-slate-900: #f4f6f9;
   --color-slate-950: #ffffff;
-  --color-gray-50: #0a1118;
-  --color-gray-100: #0d161f;
-  --color-gray-200: #18242d;
-  --color-gray-300: #263640;
+  --color-gray-50: #0a0f18;
+  --color-gray-100: #0d1420;
+  --color-gray-200: #1a2432;
+  --color-gray-300: #2a3a52;
   --color-gray-400: #687680;
-  --color-gray-500: #7f8b95;
+  --color-gray-500: #7c8798;
   --color-gray-600: #9aa5ad;
   --color-gray-700: #c4ccd2;
   --color-gray-800: #e0e5e8;
-  --color-gray-900: #f5f7f8;
-  --color-zinc-50: #0a1118;
-  --color-zinc-100: #0d161f;
-  --color-zinc-200: #18242d;
-  --color-zinc-300: #263640;
+  --color-gray-900: #f4f6f9;
+  --color-zinc-50: #0a0f18;
+  --color-zinc-100: #0d1420;
+  --color-zinc-200: #1a2432;
+  --color-zinc-300: #2a3a52;
   --color-zinc-400: #687680;
-  --color-zinc-500: #7f8b95;
+  --color-zinc-500: #7c8798;
   --color-zinc-600: #9aa5ad;
   --color-zinc-700: #c4ccd2;
   --color-zinc-800: #e0e5e8;
-  --color-zinc-900: #f5f7f8;
+  --color-zinc-900: #f4f6f9;
 
-  /* Purple/indigo/violet are deliberately not recurring brand accents in Stage 12. */
-  --color-purple-50: #0d2919;
-  --color-purple-100: #0d2919;
-  --color-purple-200: #12452a;
-  --color-purple-300: #0f7d3e;
-  --color-purple-400: #12a94d;
-  --color-purple-500: #16c65a;
-  --color-purple-600: #13ae4e;
-  --color-purple-700: #0b8f45;
-  --color-purple-800: #086c34;
-  --color-purple-900: #064c26;
-  --color-indigo-50: #0d2919;
-  --color-indigo-100: #0d2919;
-  --color-indigo-200: #12452a;
-  --color-indigo-300: #0f7d3e;
-  --color-indigo-400: #12a94d;
-  --color-indigo-500: #16c65a;
-  --color-indigo-600: #13ae4e;
-  --color-indigo-700: #0b8f45;
-  --color-indigo-800: #086c34;
-  --color-indigo-900: #064c26;
-  --color-violet-50: #0d2919;
-  --color-violet-100: #0d2919;
-  --color-violet-200: #12452a;
-  --color-violet-300: #0f7d3e;
-  --color-violet-400: #12a94d;
-  --color-violet-500: #16c65a;
-  --color-violet-600: #13ae4e;
-  --color-violet-700: #0b8f45;
-  --color-violet-800: #086c34;
-  --color-violet-900: #064c26;
+  /* Purple/indigo/violet are not brand accents in the console; they fold into
+     the navy ramp. Washes at 50/100, borders at 200, emphasis at 400-600, and
+     — per the inverted-ramp convention — light text colors at 700/800. */
+  --color-purple-50: #16273d;
+  --color-purple-100: #16273d;
+  --color-purple-200: #2a3a52;
+  --color-purple-300: #a9b4c6;
+  --color-purple-400: #dec48e;
+  --color-purple-500: #b89b62;
+  --color-purple-600: #8a6e38;
+  --color-purple-700: #dec48e;
+  --color-purple-800: #f4f6f9;
+  --color-purple-900: #f4f6f9;
+  --color-indigo-50: #16273d;
+  --color-indigo-100: #16273d;
+  --color-indigo-200: #2a3a52;
+  --color-indigo-300: #a9b4c6;
+  --color-indigo-400: #dec48e;
+  --color-indigo-500: #b89b62;
+  --color-indigo-600: #8a6e38;
+  --color-indigo-700: #dec48e;
+  --color-indigo-800: #f4f6f9;
+  --color-indigo-900: #f4f6f9;
+  --color-violet-50: #16273d;
+  --color-violet-100: #16273d;
+  --color-violet-200: #2a3a52;
+  --color-violet-300: #a9b4c6;
+  --color-violet-400: #dec48e;
+  --color-violet-500: #b89b62;
+  --color-violet-600: #8a6e38;
+  --color-violet-700: #dec48e;
+  --color-violet-800: #f4f6f9;
+  --color-violet-900: #f4f6f9;
 
   color-scheme: dark;
   min-width: 0;
   width: 100%;
   max-width: 100vw;
   background:
-    radial-gradient(circle at 78% -20%, rgba(22, 198, 90, 0.07), transparent 32rem),
-    #070b10;
+    radial-gradient(circle at 78% -20%, rgba(184, 155, 98, 0.06), transparent 32rem),
+    #05070a;
 }
 
 .wg-whatsapp-app *,
@@ -117,7 +120,7 @@
 }
 
 .wg-whatsapp-app :where(button, a, input, textarea, select):focus-visible {
-  outline: 2px solid #16c65a;
+  outline: 2px solid #dec48e;
   outline-offset: 2px;
 }
 
@@ -148,21 +151,29 @@
 
 /* Hard-coded light utilities left in older modules are normalized here. */
 .wg-whatsapp-app .bg-white {
-  background-color: #0a1118 !important;
+  background-color: #0a0f18 !important;
 }
 
 .wg-whatsapp-app .bg-white\/90,
 .wg-whatsapp-app .bg-white\/95,
 .wg-whatsapp-app .bg-white\/80 {
-  background-color: rgba(10, 17, 24, 0.94) !important;
+  background-color: rgba(10, 15, 24, 0.94) !important;
 }
 
 .wg-whatsapp-app .text-black {
-  color: #f5f7f8 !important;
+  color: #f4f6f9 !important;
 }
 
 .wg-whatsapp-app .border-white {
-  border-color: #263640 !important;
+  border-color: #2a3a52 !important;
+}
+
+/* Obsidian Ledger contract: every gold fill carries ink text. */
+.wg-whatsapp-app .bg-ledger,
+.wg-whatsapp-app .bg-ledger-bright,
+.wg-whatsapp-app .bg-ledger-bright\/85,
+.wg-whatsapp-app .bg-ledger-bright\/40 {
+  color: #0a0f18 !important;
 }
 
 .wg-whatsapp-app .shadow-sm,
@@ -176,14 +187,14 @@
 
 .wg-whatsapp-app .wg-app-sidebar {
   background:
-    linear-gradient(180deg, rgba(13, 41, 25, 0.24), transparent 16rem),
-    #05090d;
-  border-right: 1px solid #152129;
+    linear-gradient(180deg, rgba(22, 39, 61, 0.28), transparent 16rem),
+    #070b12;
+  border-right: 1px solid #1a2432;
 }
 
 .wg-whatsapp-app .wg-app-topbar {
-  background: rgba(7, 11, 16, 0.92);
-  border-bottom: 1px solid #18242d;
+  background: rgba(7, 11, 18, 0.92);
+  border-bottom: 1px solid #1a2432;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
 }
 
@@ -208,7 +219,7 @@
 
 .wg-whatsapp-app .wg-sidebar-scroll {
   scrollbar-width: thin;
-  scrollbar-color: #25323b transparent;
+  scrollbar-color: #2a3a52 transparent;
 }
 
 .wg-whatsapp-app .wg-nav-row {
@@ -216,13 +227,13 @@
 }
 
 .wg-whatsapp-app .wg-nav-row[data-active="true"] {
-  box-shadow: inset 3px 0 0 #16c65a;
+  box-shadow: inset 3px 0 0 #b89b62;
 }
 
 .wg-whatsapp-app .wg-mobile-nav {
   padding-bottom: max(0.45rem, env(safe-area-inset-bottom));
-  background: rgba(5, 9, 13, 0.96);
-  border-top: 1px solid #18242d;
+  background: rgba(5, 7, 10, 0.96);
+  border-top: 1px solid #1a2432;
   backdrop-filter: blur(16px);
 }
 
@@ -238,24 +249,24 @@
 }
 
 .wg-whatsapp-app :where(input, select, textarea)[class*="border-rule"] {
-  border-color: #263640;
+  border-color: #2a3a52;
 }
 
 .wg-whatsapp-app :where(input, select, textarea)[class*="bg-paper"] {
-  background-color: #070d13;
+  background-color: #070b12;
 }
 
 /* Tables and data grids keep app-like density instead of website spacing. */
 .wg-whatsapp-app table {
-  border-color: #18242d;
+  border-color: #1a2432;
 }
 
 .wg-whatsapp-app thead {
-  background: #0a1118;
+  background: #0a0f18;
 }
 
 .wg-whatsapp-app tbody tr {
-  border-color: #18242d;
+  border-color: #1a2432;
 }
 
 .wg-whatsapp-app tbody tr:hover {
@@ -265,7 +276,7 @@
 /* WhatsApp-style message preview backgrounds that were light in Stage 5/7 must
    remain legible inside the dark application. */
 .wg-whatsapp-app .bg-\[\#e8f5ef\] {
-  background-color: #0d2919 !important;
+  background-color: #16273d !important;
 }
 
 @media (max-width: 1023px) {
@@ -280,7 +291,7 @@
 
 @media (max-width: 639px) {
   .wg-whatsapp-app {
-    background: #070b10;
+    background: #05070a;
   }
 
   .wg-whatsapp-app .wg-app-topbar {
@@ -302,4 +313,23 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+}
+
+/* The one authored moment: incoming content rises 14px out of a 4px blur.
+   The reduced-motion rule above already collapses it to instant. */
+@keyframes wg-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.wg-whatsapp-app .wg-rise {
+  animation: wg-rise-in 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }

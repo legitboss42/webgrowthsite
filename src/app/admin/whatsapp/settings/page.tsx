@@ -29,7 +29,7 @@ function SectionHeading({ eyebrow, title, description }: { eyebrow: string; titl
 export default async function WhatsAppSettingsPage() {
   const cookieStore = await cookies();
   const access = await getWhatsAppWorkspaceAccess(cookieStore);
-  if (!access) return <div className="flex min-h-screen items-center justify-center bg-[#050806] px-4 py-16 text-white"><div className="w-full max-w-4xl"><GoogleAdminPrompt nextPath="/admin/whatsapp/settings/" adminEmail={getDefaultAdminGoogleEmail()} clientId={getGoogleClientId()} googleReady={isGoogleAuthConfigured()} workspaceTeamAccess /></div></div>;
+  if (!access) return <div className="flex min-h-screen items-center justify-center bg-[#05070A] px-4 py-16 text-white"><div className="w-full max-w-4xl"><GoogleAdminPrompt nextPath="/admin/whatsapp/settings/" adminEmail={getDefaultAdminGoogleEmail()} clientId={getGoogleClientId()} googleReady={isGoogleAuthConfigured()} workspaceTeamAccess /></div></div>;
   if (access.role !== "owner") return <div className="px-4 py-12 sm:px-6"><div className="mx-auto max-w-xl rounded-xl border border-rose-200 bg-rose-50 px-5 py-6 text-sm text-rose-800">Owner access is required for workspace settings.</div></div>;
 
   const rows = buildWhatsAppSettingRows(process.env); const capabilities = buildWhatsAppCapabilities(process.env); const summary = summarizeWhatsAppCapabilities(capabilities); const missingRequired = countMissingRequiredWhatsAppSettings(rows); const verifySource = resolveWhatsAppVerifyTokenSource(process.env); const webhookUrl = buildWhatsAppWebhookUrl(SITE_URL);

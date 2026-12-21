@@ -110,9 +110,9 @@ function SidebarContent({ senderConnected, senderNumber, role, memberName, works
 
       <div className={`wg-sidebar-footer flex-none border-t border-white/[.055] pb-1 pt-2.5 ${compact ? "px-3" : "px-2"}`}>
         <div className={`flex items-center rounded-lg py-2 ${compact ? "justify-center" : "gap-2.5 px-2"}`} title={compact ? `${memberName} · ${getWhatsAppSenderStatusText(senderConnected)}` : undefined}>
-          <span className="relative grid h-8 w-8 flex-none place-items-center rounded-full bg-[#143423] text-[0.65rem] font-bold text-[#55dc8d]">
+          <span className="relative grid h-8 w-8 flex-none place-items-center rounded-full bg-[#16273D] text-[0.65rem] font-bold text-[#DEC48E]">
             {initials(memberName)}
-            {compact ? <span aria-label={senderConnected ? "Sender connected" : "Sender offline"} className={`absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full ring-2 ring-[#07110d] ${senderConnected ? "bg-[#22c55e]" : "bg-white/20"}`} /> : null}
+            {compact ? <span aria-label={senderConnected ? "Sender connected" : "Sender offline"} className={`absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full ring-2 ring-[#070B12] ${senderConnected ? "bg-[#B89B62]" : "border border-white/25 bg-transparent"}`} /> : null}
           </span>
           {!compact ? (
             <>
@@ -120,7 +120,7 @@ function SidebarContent({ senderConnected, senderNumber, role, memberName, works
                 <p className="truncate text-xs font-medium text-white/82">{memberName}</p>
                 <p className="mt-0.5 truncate text-[0.6rem] text-white/32">{role} · {getWhatsAppSenderStatusText(senderConnected)}{senderNumber ? ` · ${senderNumber}` : ""}</p>
               </div>
-              <span aria-label={senderConnected ? "Sender connected" : "Sender offline"} className={`h-2 w-2 flex-none rounded-full ${senderConnected ? "bg-[#22c55e] shadow-[0_0_0_3px_rgba(34,197,94,.1)]" : "bg-white/20"}`} />
+              <span aria-label={senderConnected ? "Sender connected" : "Sender offline"} className={`h-2 w-2 flex-none rounded-full ${senderConnected ? "bg-[#B89B62] shadow-[0_0_0_3px_rgba(184,155,98,.12)]" : "border border-white/25 bg-transparent"}`} />
             </>
           ) : null}
         </div>
@@ -178,7 +178,7 @@ export default function WhatsAppShell({ children, senderConnected, senderNumber,
   return (
     <div className={`wg-whatsapp-app flex min-w-0 text-ink ${fillsViewport ? "h-dvh overflow-hidden" : "min-h-dvh"}`}>
       <aside className={`wg-app-sidebar relative sticky top-0 hidden h-dvh flex-none flex-col py-3 transition-[width] duration-200 lg:flex ${sidebarCollapsed ? "w-[4.5rem]" : "w-[14.5rem]"}`}>
-        <button type="button" onClick={() => setSidebarCollapsed((value) => !value)} aria-label={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"} title={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"} className="absolute -right-3 top-4 z-20 grid h-7 w-7 place-items-center rounded-full border border-white/[.09] bg-[#0b1511] text-white/55 shadow-lg transition hover:bg-[#12231b] hover:text-white">
+        <button type="button" onClick={() => setSidebarCollapsed((value) => !value)} aria-label={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"} title={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"} className="absolute -right-3 top-4 z-20 grid h-7 w-7 place-items-center rounded-full border border-white/[.09] bg-[#0A0F18] text-white/55 shadow-lg transition hover:bg-[#16273D] hover:text-white">
           <WhatsAppIcon name="chevronLeft" className={`h-3.5 w-3.5 transition-transform ${sidebarCollapsed ? "rotate-180" : ""}`} />
         </button>
         <SidebarContent compact={sidebarCollapsed} senderConnected={senderConnected} senderNumber={senderNumber} role={role} memberName={memberName} workspaceControl={workspaceControl} />
@@ -204,7 +204,7 @@ export default function WhatsAppShell({ children, senderConnected, senderNumber,
               <p className="mt-0.5 hidden truncate text-[0.68rem] text-white/30 md:block">{pageMeta.description}</p>
             </div>
             <div className="wg-topbar-status flex flex-none items-center gap-2">
-              {presenceControl ?? <span className={`hidden items-center gap-1.5 rounded-md border px-2 py-1 text-[0.65rem] sm:inline-flex ${senderConnected ? "border-[#1d5f3a] bg-[#0d2919] text-[#67e59b]" : "border-white/[.07] bg-white/[.025] text-white/35"}`}><span className={`h-1.5 w-1.5 rounded-full ${senderConnected ? "bg-[#22c55e]" : "bg-white/25"}`} />{senderConnected ? "Active" : "Offline"}</span>}
+              {presenceControl ?? <span className={`hidden items-center gap-1.5 rounded-md border px-2 py-1 font-mono text-[0.6rem] uppercase tracking-[.08em] sm:inline-flex ${senderConnected ? "border-[#B89B62]/30 bg-[#16273D] text-[#DEC48E]" : "border-white/[.07] bg-white/[.025] text-white/35"}`}><span className={`h-1.5 w-1.5 rounded-full ${senderConnected ? "bg-[#B89B62]" : "border border-white/25 bg-transparent"}`} />{senderConnected ? "Sender live" : "Sender off"}</span>}
               {toolbar ? <div className="min-w-0 flex-none">{toolbar}</div> : null}
             </div>
             <div id="wg-whatsapp-topbar-actions" className="wg-topbar-actions order-4 flex min-w-0 basis-full items-center justify-end gap-1.5 overflow-x-auto border-t border-white/[.06] pt-2 empty:hidden lg:order-none lg:basis-auto lg:border-0 lg:pt-0" aria-label="Conversation actions" />

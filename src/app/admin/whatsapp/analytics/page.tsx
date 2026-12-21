@@ -205,7 +205,7 @@ export default async function WhatsAppAnalyticsPage({
 
   if (!unlocked) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-[#050806] px-4 py-16 text-white">
+      <div className="flex min-h-screen items-center justify-center bg-[#05070A] px-4 py-16 text-white">
         <div className="w-full max-w-4xl">
           <GoogleAdminPrompt
             nextPath="/admin/whatsapp/analytics/"

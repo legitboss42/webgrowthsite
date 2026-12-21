@@ -1,16 +1,18 @@
 /* Stage 12 compatibility layer for feature components built before the dark app shell.
-   Presentation only. No selectors here alter visibility, routing, data or interaction state. */
+   Presentation only. No selectors here alter visibility, routing, data or interaction state.
+   Obsidian Ledger: status chips are navy washes with full-strength ink text;
+   emphasis and presence carry brass. */
 
 .wg-whatsapp-app {
-  --color-emerald-50: #0b2418;
-  --color-emerald-100: #0d3320;
-  --color-emerald-200: #14532d;
-  --color-emerald-300: #22c55e;
-  --color-emerald-400: #34d399;
-  --color-emerald-500: #22c55e;
-  --color-emerald-600: #16a34a;
-  --color-emerald-700: #86efac;
-  --color-emerald-800: #bbf7d0;
+  --color-emerald-50: #16273d;
+  --color-emerald-100: #16273d;
+  --color-emerald-200: #2a3a52;
+  --color-emerald-300: #dec48e;
+  --color-emerald-400: #dec48e;
+  --color-emerald-500: #b89b62;
+  --color-emerald-600: #b89b62;
+  --color-emerald-700: #f4f6f9;
+  --color-emerald-800: #f4f6f9;
   --color-amber-50: #2a2111;
   --color-amber-100: #3a2d12;
   --color-amber-200: #5d4515;
@@ -70,29 +72,25 @@
 /* Old visual-builder canvas and preview literals. */
 .wg-whatsapp-app .bg-\[\#f6f7f4\],
 .wg-whatsapp-app .bg-\[\#f7f8f5\] {
-  background-color: #070b10 !important;
-}
-
-.wg-whatsapp-app .text-\[\#6f4f16\] {
-  color: #fcd34d !important;
+  background-color: #05070a !important;
 }
 
 /* Some components compile semantic utilities before scoped variables can win.
    Explicit declarations keep chips legible in dark mode. */
-.wg-whatsapp-app .bg-emerald-50 { background-color: #0b2418 !important; }
+.wg-whatsapp-app .bg-emerald-50 { background-color: #16273d !important; }
 .wg-whatsapp-app .bg-amber-50 { background-color: #2a2111 !important; }
 .wg-whatsapp-app .bg-rose-50 { background-color: #2b1118 !important; }
 .wg-whatsapp-app .bg-red-50 { background-color: #2b1111 !important; }
 .wg-whatsapp-app .bg-blue-50 { background-color: #0d1d31 !important; }
 .wg-whatsapp-app .bg-cyan-50 { background-color: #09252a !important; }
 .wg-whatsapp-app .bg-orange-50 { background-color: #2d1b0c !important; }
-.wg-whatsapp-app .border-emerald-200 { border-color: #14532d !important; }
+.wg-whatsapp-app .border-emerald-200 { border-color: #2a3a52 !important; }
 .wg-whatsapp-app .border-amber-200 { border-color: #5d4515 !important; }
 .wg-whatsapp-app .border-rose-200 { border-color: #5f1c2d !important; }
 .wg-whatsapp-app .border-red-200 { border-color: #651d1d !important; }
 .wg-whatsapp-app .border-blue-200 { border-color: #153c68 !important; }
 .wg-whatsapp-app .text-emerald-700,
-.wg-whatsapp-app .text-emerald-800 { color: #86efac !important; }
+.wg-whatsapp-app .text-emerald-800 { color: #f4f6f9 !important; }
 .wg-whatsapp-app .text-amber-700,
 .wg-whatsapp-app .text-amber-800 { color: #fcd34d !important; }
 .wg-whatsapp-app .text-rose-700,
@@ -104,11 +102,11 @@
 
 /* App-like drawers, details and dialogs should never reveal a white browser-default surface. */
 .wg-whatsapp-app :where(dialog, [role="dialog"], details) {
-  color: #f5f7f8;
+  color: #f4f6f9;
 }
 
 .wg-whatsapp-app :where(dialog, [role="dialog"]) {
-  background-color: #0a1118;
+  background-color: #0a0f18;
 }
 
 /* Settings becomes a two-pane application workspace on desktop. */
@@ -136,7 +134,7 @@
     margin: 0;
     padding: 0.5rem;
     border-radius: 0.75rem;
-    background: #0a1118;
+    background: #0a0f18;
     overflow: visible;
   }
 
@@ -145,14 +143,14 @@
     justify-content: flex-start;
     border-radius: 0.5rem;
     border-left: 2px solid transparent;
-    color: #8d99a3;
+    color: #a9b4c6;
   }
 
   .wg-whatsapp-app .whatsapp-settings-tabs-root > div:has(> nav a[href="#business"]) > nav a:hover,
   .wg-whatsapp-app .whatsapp-settings-tabs-root > div:has(> nav a[href="#business"]) > nav a:focus-visible {
-    border-left-color: #16c65a;
-    background: #0d2919;
-    color: #f5f7f8;
+    border-left-color: #b89b62;
+    background: #16273d;
+    color: #f4f6f9;
   }
 
   .wg-whatsapp-app .whatsapp-settings-tabs-root > div:has(> nav a[href="#business"]) > section {
@@ -172,7 +170,7 @@
     flex-wrap: nowrap;
     overflow-x: auto;
     border-radius: 0;
-    background: rgba(7, 11, 16, 0.96);
+    background: rgba(7, 11, 18, 0.96);
     backdrop-filter: blur(14px);
   }
 

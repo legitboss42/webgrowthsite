@@ -26,7 +26,7 @@ function liveErrorCopy(reason: "NOT_CONFIGURED" | "PERMISSION_DENIED" | "API_ERR
 
 export default async function WhatsAppTemplatesPage() {
   const access = await getWhatsAppWorkspaceAccess(await cookies());
-  if (!access) return <div className="flex min-h-screen items-center justify-center bg-[#050806] px-4 py-16 text-white"><div className="w-full max-w-4xl"><GoogleAdminPrompt nextPath="/admin/whatsapp/templates/" adminEmail={getDefaultAdminGoogleEmail()} clientId={getGoogleClientId()} googleReady={isGoogleAuthConfigured()} workspaceTeamAccess /></div></div>;
+  if (!access) return <div className="flex min-h-screen items-center justify-center bg-[#05070A] px-4 py-16 text-white"><div className="w-full max-w-4xl"><GoogleAdminPrompt nextPath="/admin/whatsapp/templates/" adminEmail={getDefaultAdminGoogleEmail()} clientId={getGoogleClientId()} googleReady={isGoogleAuthConfigured()} workspaceTeamAccess /></div></div>;
 
   const canManage = canWhatsAppRoleSuperviseTeam(access.role);
   const [live, local] = await Promise.all([fetchWhatsAppTemplates(), canManage ? getDrafts() : Promise.resolve({ drafts: [] as WhatsAppTemplateDraft[], ready: true })]);
