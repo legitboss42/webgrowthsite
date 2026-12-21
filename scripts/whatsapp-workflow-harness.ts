@@ -114,6 +114,7 @@ async function recordInbound(messageId: string, text: string) {
       conversation_id: (await rest<{ id: string }>(`whatsapp_conversations?contact_id=eq.${await contactId()}&select=id&order=last_message_at.desc&limit=1`)).rows[0]?.id,
       direction: "inbound", message_text: text, whatsapp_message_id: messageId,
       message_type: "text", delivery_status: "delivered", message_timestamp: new Date().toISOString(), created_at: new Date().toISOString(),
+      workspace_id: WORKSPACE_ID,
     }),
   });
   if (!res.ok) console.warn("recordInbound:", res.status, (await res.text()).slice(0, 200));
