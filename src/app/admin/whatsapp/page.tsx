@@ -268,8 +268,9 @@ async function OverviewContent() {
 
   return (
     <div className="wg-rise px-4 py-5 sm:px-6 sm:py-6">
-      <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
-        <h1 className="text-[0.94rem] font-semibold text-ink">Overview</h1>
+      {/* Ambient counts beside the top-bar title: the page still answers
+          "how are we doing" without promoting any number to a hero metric. */}
+      <div className="flex justify-end">
         <p className="font-mono text-[0.6875rem] uppercase tracking-[.08em] tabular-nums text-ink-faint">
           {ambient.map((item, index) => (
             <span key={item.label}>
@@ -282,7 +283,7 @@ async function OverviewContent() {
             </span>
           ))}
         </p>
-      </header>
+      </div>
 
       {conversationResult.ok ? null : (
         <div

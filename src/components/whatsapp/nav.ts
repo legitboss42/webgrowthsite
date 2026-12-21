@@ -13,7 +13,7 @@ export const WHATSAPP_NAV_SECTIONS: WhatsAppNavSection[] = [
   {
     label: "Workspace",
     items: [
-      { label: "Overview", href: `${WHATSAPP_CONSOLE_ROOT}`, icon: "overview", description: "Connection health and message activity at a glance.", status: "live", roles: OWNER },
+      { label: "Overview", href: `${WHATSAPP_CONSOLE_ROOT}`, icon: "overview", description: "The queue that needs you, plus recent threads and sender health.", status: "live", roles: OWNER },
       { label: "Conversations", href: `${WHATSAPP_CONSOLE_ROOT}/conversations`, icon: "conversations", description: "Inbound WhatsApp leads, full threads, and replies.", status: "live", layout: "fill" },
       { label: "Calls", href: `${WHATSAPP_CONSOLE_ROOT}/calls`, icon: "phoneNumbers", description: "Incoming and outgoing WhatsApp call history.", status: "live" },
       { label: "Contacts", href: `${WHATSAPP_CONSOLE_ROOT}/contacts`, icon: "contacts", description: "CRM profiles, lead details, and conversation links.", status: "live" },

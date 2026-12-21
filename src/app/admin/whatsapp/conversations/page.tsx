@@ -397,7 +397,7 @@ export default async function WhatsAppConversationsPage({
             <div className="flex w-max gap-1.5 pb-1">
               {scopes.map((item) => {
                 const active = scope === item.value;
-                return <Link key={item.value} href={buildHref({ filter, scope: item.value, lifecycle })} aria-current={active ? "page" : undefined} className={`rounded-full px-2.5 py-1 text-[0.7rem] font-semibold transition ${active ? "bg-ink text-white" : "border border-rule bg-paper-raised text-ink-soft"}`}>{item.label}</Link>;
+                return <Link key={item.value} href={buildHref({ filter, scope: item.value, lifecycle })} aria-current={active ? "page" : undefined} className={`rounded-full px-2.5 py-1 text-[0.7rem] font-semibold transition ${active ? "bg-ledger-tint text-ledger-bright ring-1 ring-ledger-bright/25" : "border border-rule bg-paper-raised text-ink-soft"}`}>{item.label}</Link>;
               })}
             </div>
           </nav>
